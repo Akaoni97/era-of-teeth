@@ -1,0 +1,1 @@
+{"description":"ERA OF TEETH — Evolve or be eaten. PC-first survivors where your civilization evolves through eras and the horde evolves against your tactics.","license":"MIT","name":"era-of-teeth","private":true,"scripts":{"simulate":"node tools/simulate.mjs"},"type":"module","version":"0.1.0"}
