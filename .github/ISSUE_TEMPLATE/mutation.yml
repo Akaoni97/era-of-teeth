@@ -1,0 +1,29 @@
+name: New Horde DNA Mutation
+description: Propose a horde mutation that adapts to player tactics
+title: "[Mutation] "
+labels: ["content", "horde-dna"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Mutation name (IT / EN)
+    validations:
+      required: true
+  - type: textarea
+    id: trigger
+    attributes:
+      label: Trigger — what player behavior causes it?
+    validations:
+      required: true
+  - type: textarea
+    id: effect
+    attributes:
+      label: Effect — how does it change horde tactics (not just HP)?
+    validations:
+      required: true
+  - type: input
+    id: counters
+    attributes:
+      label: Counter Discoveries (at least one, required)
+    validations:
+      required: true

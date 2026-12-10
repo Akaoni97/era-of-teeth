@@ -1,0 +1,26 @@
+name: New Discovery Card
+description: Propose a Discovery Card for ERA OF TEETH
+title: "[Discovery] "
+labels: ["content", "discovery"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Card name (IT / EN)
+    validations:
+      required: true
+  - type: dropdown
+    id: era
+    attributes:
+      label: Era
+      options: [stone, bronze, neon]
+  - type: textarea
+    id: effect
+    attributes:
+      label: What does it do? How does it change play?
+    validations:
+      required: true
+  - type: input
+    id: counters
+    attributes:
+      label: What does it counter? (enemy or mutation ids)
