@@ -1,0 +1,12 @@
+{
+  "version": "0.2.0",
+  "released": "2026-12-10",
+  "notes": "Prototipo con numeri di danno e grafica dettagliata",
+  "files": {
+    "index": {
+      "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
+      "sha256": "24a94a22e1f31ab1f329a8a96fe7204ce962915c19c18c6aed6f9e3303a12026",
+      "size": 1298106
+    }
+  }
+}
