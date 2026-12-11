@@ -1,12 +1,12 @@
 {
-  "version": "0.5.0",
+  "version": "0.6.0",
   "released": "2026-12-11",
-  "notes": "Audio vero: 40 effetti CC0 (colpi, creature, voci, momenti epici) e Carte Scoperta premium con cornici per era.",
+  "notes": "Primo impatto: intro cinematografica, menù materiale con sfondo 3D vivo e 4 ere storiche vere (Pietra, Bronzo, Ferro, Feudale) al posto del Neon.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "37207c120e3ae4ac9d8cff01165bfcc0ce6dc3c3ea2e426e6aa8f9ef336221d2",
-      "size": 3906922
+      "sha256": "f0c9fb0e6068ebb1a6b6dfcf27ff23edc557bd8262ce5020dca5e7309e548339",
+      "size": 3950895
     }
   }
 }
