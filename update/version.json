@@ -1,12 +1,12 @@
 {
-  "version": "0.6.0",
+  "version": "0.6.1",
   "released": "2026-12-11",
-  "notes": "Primo impatto: intro cinematografica, menù materiale con sfondo 3D vivo e 4 ere storiche vere (Pietra, Bronzo, Ferro, Feudale) al posto del Neon.",
+  "notes": "Hotfix: il gioco non si blocca più quando il browser vieta il gamepad (siti incorporati/iframe). Tastiera, mouse e touch sempre attivi.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "f0c9fb0e6068ebb1a6b6dfcf27ff23edc557bd8262ce5020dca5e7309e548339",
-      "size": 3950895
+      "sha256": "bb3ac021e3c4483cdd0446044b3b7298a2f25a64acd137ea5cc8c2b4db751bf6",
+      "size": 3951570
     }
   }
 }
