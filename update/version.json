@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "released": "2026-12-11",
-  "notes": "Menù principale con musica e opzioni + direzione artistica realismo primitivo: terreno con foglie e oggetti a terra, texture materiche, animali e nemici ridisegnati, villaggio con totem e props",
+  "notes": "Audio vero: 40 effetti CC0 (colpi, creature, voci, momenti epici) e Carte Scoperta premium con cornici per era.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "c7ff132a17f032dfbd9a8414b40c3ef3ab155b48ce462b4182ff8434674d2bce",
-      "size": 1379328
+      "sha256": "37207c120e3ae4ac9d8cff01165bfcc0ce6dc3c3ea2e426e6aa8f9ef336221d2",
+      "size": 3906922
     }
   }
 }
