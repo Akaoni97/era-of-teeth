@@ -1,12 +1,12 @@
 {
-  "version": "0.2.0",
-  "released": "2026-12-10",
-  "notes": "Prototipo con numeri di danno e grafica dettagliata",
+  "version": "0.4.0",
+  "released": "2026-12-11",
+  "notes": "Menù principale con musica e opzioni + direzione artistica realismo primitivo: terreno con foglie e oggetti a terra, texture materiche, animali e nemici ridisegnati, villaggio con totem e props",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "24a94a22e1f31ab1f329a8a96fe7204ce962915c19c18c6aed6f9e3303a12026",
-      "size": 1298106
+      "sha256": "c7ff132a17f032dfbd9a8414b40c3ef3ab155b48ce462b4182ff8434674d2bce",
+      "size": 1379328
     }
   }
 }
