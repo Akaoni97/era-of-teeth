@@ -12,7 +12,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | Movimento del campione: niente più "pattinamento" (corpo che segue la direzione di corsa, rotazione morbida, passo legato alla velocità) + cursore personalizzato | `src/index.html`: aggiornamento del giocatore (`qHeroUpdate`, orientamento del campione), CSS del cursore | 12/12 14:30 | Build di prova per Nicholas stasera |
 | Codex | Correzione key art: via la fabbrica dalla copertina itch.io, slogan staccato dalla cresta, torre con ruota nella orizzontale | `assets/keyart/` (PR #2) | 12/12 13:25 | |
 
 ## In attesa / da decidere
@@ -26,4 +25,5 @@
 |---|---|---|
 | Bubu | v0.9.0 «Il Campione» (modelli Quaternius CC0) | Pubblicata 12/12 12:26 |
 | Codex | 29 illustrazioni delle carte della Pietra + key art | PR #2 (carte approvate) |
+| Claude | Movimento: corpo verso la direzione di corsa (verso la mira quando attacca, lancia o è fermo), rotazione morbida, passo sincronizzato con la velocità reale (Walk ~0,9 m/s, Sprint ~6,8 m/s misurati sulle animazioni) + cursore di mira osso/ambra | In `src/index.html` dal 12/12 15:10 · MANUAL TEST REQUIRED da Nicholas |
 | Claude | Slot (Scintilla garantita, contromosse senza fuoco sotto Cenere), layout carte «Reliquia», 29 illustrazioni integrate, testo Barricata | In `src/index.html` dal 12/12, non ancora pubblicato |
