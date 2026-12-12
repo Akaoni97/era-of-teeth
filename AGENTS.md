@@ -18,7 +18,8 @@ Tu crei **illustrazioni delle carte, key art, texture e altri asset visivi** per
 
 ## Stile obbligatorio
 
-- **Maturo e materico**, realistico e dettagliato: pietra, osso, pelle, bronzo inciso, ferro battuto, legno, fuoco. **Niente cartoon**, niente forme semplici, niente horror o gore.
+- **Pittorico e stilizzato, non fotorealistico** (approvato da Nicholas il 12/12/2026): pennellate visibili, silhouette nette, masse di colore larghe, circa tre toni per forma, materiali riconoscibili (pietra, osso, pelle, bronzo inciso, ferro battuto, legno, fuoco). Maturo: **niente cartoon** o chibi, niente horror o gore.
+- **Riferimento di stile:** le prime 3 carte approvate (`assets/cards/clava`, `torre`, `falo`) e i loro prompt in `assets/ASSETS.md`. Tutte le carte nuove devono sembrare dello stesso mazzo.
 - **Solo ere storiche vere:** niente neon, fantascienza o tecnologia moderna.
 - **Palette per era:** Pietra ocra, osso e verde scuro · Bronzo bronzo, argilla e verde acqua · Ferro grigio ferro e blu freddo · Feudale pietra da castello e rosso stendardo.
 - **Campione** (sempre riconoscibile): cresta di zanne, cicatrice rossa diagonale, mantello asimmetrico sulla spalla sinistra, occhi ambra. Percorso mago: cresta con runa ambra.
@@ -41,6 +42,8 @@ Tu crei **illustrazioni delle carte, key art, texture e altri asset visivi** per
 | Texture terreno | `assets/textures/<era>.webp` | 512×512, tileable senza cuciture, WebP |
 
 Il gioco è **un unico file HTML** con gli asset incorporati: il peso conta, rispetta i limiti.
+
+**Zona sicura delle carte:** nel gioco l'illustrazione è mostrata intera in 4:3, ma in basso a destra c'è un'etichetta ("Nuova scoperta" / "Lv 1 → 2") che copre circa il 40% della larghezza e il 12% dell'altezza. Tieni il soggetto al centro, con margine, e niente di importante in quell'angolo. Layout di riferimento: `docs/proposte/2026-12-12-carte-layout.md`.
 
 **Ogni asset va registrato in `assets/ASSETS.md`:** file, a cosa serve, dimensioni, peso, modello usato, data, prompt. Senza questa riga l'asset non viene integrato.
 

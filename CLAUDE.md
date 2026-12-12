@@ -23,7 +23,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 1. **Ere storiche vere**, niente Neon/fantascienza: Pietra (fuoco, Apex Lupo di Pietra), Bronzo (forgia, Toro di Bronzo), Ferro (acciaio/balestre, Cinghiale di Ferro), Feudale (castello, archibugio primitivo, Cavaliere Nero).
 2. **Danno subito inequivocabile**: numeri flottanti a ogni colpo, sempre.
-3. **Grafica matura e materica**: niente forme semplici, niente cartoon, niente horror. Texture e illustrazioni dettagliate e realistiche; carte come oggetti preziosi.
+3. **Grafica matura e materica**: niente cartoon, niente horror. Illustrazioni **pittoriche e stilizzate, non fotorealistiche** (pennellate visibili, silhouette nette, pochi toni ben scelti, materiali riconoscibili: pietra, osso, pelle, bronzo, ferro); carte come oggetti preziosi. *(Aggiornata il 12/12/2026: Nicholas ha approvato lo stile delle prime illustrazioni di Codex.)*
 4. **Campione iconico** con firma visiva costante in ogni era: cresta di zanne, cicatrice rossa diagonale, mantello asimmetrico sulla spalla sinistra, occhi ambra. Percorso mago: cresta con runa ambra.
 5. **Nemici leggibili** con siluette distinte per tipo; l'unico lupo è l'Apex Lupo di Pietra.
 6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
