@@ -1,12 +1,12 @@
 {
-  "version": "0.11.0",
+  "version": "0.11.1",
   "released": "2026-12-12",
-  "notes": "Ciclo Ancestrale: di giorno costruisci e ti fortifichi, di notte combatti; l'orda osserva le tue fortificazioni e si evolve contro di esse",
+  "notes": "Ciclo Ancestrale + Le Lingue: bandiere all'avvio e transizione intro sul fuoco (Claude), modalità giorno/notte (Bubu)",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "e56dc5ba1f9b3818ecf25f42725cd8c3254c92aba67f047ca666a66c7c4cc9e2",
-      "size": 18564991
+      "sha256": "9aaed110fe43bc6ee132477c2a520d90c7541e097a399fbe4e243748e22985a9",
+      "size": 18569710
     }
   }
 }
