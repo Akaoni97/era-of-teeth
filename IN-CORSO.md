@@ -1,6 +1,8 @@
 # IN CORSO — chi sta lavorando su cosa
 
+
 **Regola per tutti (Bubu, Claude, Codex): leggi questo file PRIMA di iniziare qualsiasi lavoro.**
+
 
 1. `git pull`, poi leggi la tabella qui sotto.
 2. Se qualcuno sta già lavorando sulla stessa cosa (stessa area del gioco o stessi file), **non lavorarci in parallelo**: scegli un'altra cosa, oppure scrivi nella colonna "Note" della sua riga come puoi aiutare e avvisa Nicholas.
@@ -8,21 +10,29 @@
 4. Quando finisci, **sposta la riga in "Finito di recente"** con il risultato (commit, build di prova, PR) e fai push.
 5. Il sorgente del gioco è **`src/index.html`**: si modifica solo lì, mai `update/payload/` a mano. Le release si pubblicano da `src/index.html` con `tools/publish-update.mjs --html src/index.html`, solo dopo il "pubblica" di Nicholas.
 
+
 ## In corso adesso
+
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 002: tre prove del Bronzo e tre texture | `assets/cards/`, `assets/textures/`, `assets/ASSETS.md` | 12/12 | Solo asset. Revisione di Nicholas prima delle altre 21 carte |
 | Claude | Prototipo **stile visivo della mappa**: luce, nebbia e colori sulla palette delle carte, terreno dipinto, campione più leggibile (screenshot prima/dopo per Nicholas) | `src/index.html`: scena 3D (luci, nebbia, materiali del terreno e degli oggetti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
+
 ## In attesa / da decidere
 
+
 - **Codex — richiesta 002** (`docs/richieste/codex-002.md`): 24 illustrazioni delle carte del Bronzo + texture dipinte (legno, pietra, rune, terreno della Pietra).
+
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
+
 ## Finito di recente
+
 
 | Chi | Cosa | Risultato |
 |---|---|---|
