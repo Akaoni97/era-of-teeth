@@ -66,3 +66,4 @@ Nicholas sta costruendo questo gioco la sera, dopo il lavoro da dipendente, con 
 - Repo: https://github.com/Akaoni97/era-of-teeth
 - Manifest live: https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/version.json
 - Sito: https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
+- Email ufficiale del gioco: eraofteeth.game@gmail.com (creata da Nicholas il 12/12/2026)
