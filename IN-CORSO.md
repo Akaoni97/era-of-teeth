@@ -13,11 +13,11 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Codex | Correzione key art: via la fabbrica dalla copertina itch.io, slogan staccato dalla cresta, torre con ruota nella orizzontale | `assets/keyart/` (PR #2) | 12/12 13:25 | |
+| Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; nessuna release senza «pubblica» di Nicholas |
 
 ## In attesa / da decidere
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude, decisione di Nicholas su data di lancio 18 o 26 dicembre.
-- **Bubu:** confermare che `src/index.html` è la base giusta (v0.9.0 + modifiche approvate) o portare qui il suo sorgente.
 
 ## Finito di recente
 
