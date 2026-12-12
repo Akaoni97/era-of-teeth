@@ -12,7 +12,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Correzione key art: via la fabbrica dalla copertina itch.io, slogan staccato dalla cresta, torre con ruota nella orizzontale | `assets/keyart/` (PR #2) | 12/12 13:25 | |
+| Claude | Stile delle carte: cornice di **legno** o **tessera di pietra** (richiesta di Nicholas), due varianti da confrontare nel gioco | `src/index.html`: solo CSS delle carte (`.card`, `#lvlPanel`), in fondo al foglio di stile | 12/12 14:45 | Nessuna modifica al menù (lo sta facendo Bubu) |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
@@ -25,6 +25,6 @@
 | Chi | Cosa | Risultato |
 |---|---|---|
 | Bubu | v0.9.0 «Il Campione» (modelli Quaternius CC0) | Pubblicata 12/12 12:26 |
-| Codex | 29 illustrazioni delle carte della Pietra + key art | PR #2 (carte approvate) |
+| Codex | 29 illustrazioni delle carte della Pietra + key art (con correzioni Barricata, Pozzo, slogan, livello del Ferro) | PR #2 unita in main il 12/12 14:45 |
 | Claude | Movimento: corpo verso la direzione di corsa (verso la mira quando attacca, lancia o è fermo), rotazione morbida, passo sincronizzato con la velocità reale (Walk ~0,9 m/s, Sprint ~6,8 m/s misurati sulle animazioni) + cursore di mira osso/ambra | In `src/index.html` dal 12/12 15:10 · MANUAL TEST REQUIRED da Nicholas |
 | Claude | Slot (Scintilla garantita, contromosse senza fuoco sotto Cenere), layout carte «Reliquia», 29 illustrazioni integrate, testo Barricata | In `src/index.html` dal 12/12, non ancora pubblicato |
