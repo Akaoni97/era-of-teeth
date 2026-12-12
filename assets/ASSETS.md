@@ -164,3 +164,10 @@ Ritocco localizzato sul master senza testo. La variante con titolo deriva dallo 
 Targeted inpainting of this 4:3 crop from a painted game key art. Edit only the blue middle ridge settlement. Completely erase the tall industrial headframe and the large spoked wheel at right and any scaffold-like industrial lifting arms in the middle; replace with a low, historically grounded Iron Age log palisade and ONE simple timber watchtower with a pitched wooden roof, chunky legs and a small dark opening. Optional small low clay furnace dome against the palisade, zero dark smoke. All new elements stay subdued in the same blue-gray distance, not silhouetted against the higher castle. Preserve the exact existing slope and composition, the stone castle above, its banners if visible, and the turquoise smoke and bronze forge below. Same hand-painted brush strokes and palette. Do not pan, zoom, add lettering, gears, wheels, machinery, or other architecture. Preserve all four perimeter edges of the crop to allow it to fit the original image.
 
 Ritocco localizzato sul master senza testo. La variante con titolo deriva dallo stesso master e aggiunge “ERA OF TEETH” in Playfair Display Bold e “Evolve or be eaten.” in Playfair Display Bold Italic.
+
+
+## Audio
+
+| File | Uso | Formato | Peso | Autore / modello | Data | Prompt |
+|---|---|---|---|---|---|---|
+| `assets/audio/menu-the-sleeping-bastion.ogg` | Colonna sonora del menù principale («The Sleeping Bastion»), incorporata in `src/index.html` (`#menuTrackOgg`) | Opus 96 kbps, 48 kHz stereo, 3:00, normalizzata a -18 LUFS (originale MP3 192 kbps, -12,7 LUFS) | 2.263.301 byte | Nicholas, generata con Google Gemini (abbonamento a pagamento) | 2026-12-12 | *Da fornire da Nicholas* |
