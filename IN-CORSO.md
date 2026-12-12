@@ -14,6 +14,8 @@
 |---|---|---|---|---|
 | Claude | **Intro dipinta a strati** (scelta di Nicholas): motore di parallasse con braci, fumo e luce del fuoco; storia «il primo fuoco» + «le ere che passano»; quadri da Codex (richiesta 003) | `src/index.html`: sola area intro — **non** menù né partita | 12/12 19:40 | Prima build di prova con segnaposto, poi i quadri di Codex |
 
+| Bubu | Prototipo **Ciclo Ancestrale** Giorno/Notte (modalità aggiuntiva, run classica intatta) su richiesta di Nicholas | `src/index.html`: nuova modalità (giorno costruzione a tempo, tramonto annuncio Horde DNA, notte ondata) — non intro/menù | 12/12 19:40 | Build di prova sopra src v0.10.1; nessuna release senza «pubblica» |
+
 ## In attesa / da decidere
 
 - **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): 7 quadri dipinti a strati per l'intro (prima solo i quadri 2 e 3).
