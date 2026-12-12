@@ -12,7 +12,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | Prototipo **stile visivo della mappa**: luce, nebbia e colori sulla palette delle carte, terreno dipinto, campione più leggibile (screenshot prima/dopo per Nicholas) | `src/index.html`: scena 3D (luci, nebbia, materiali del terreno e degli oggetti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
+| Claude | Prototipo **stile visivo della mappa e del villaggio**: luce, terreno realistico, materiali (corteccia, legno, pietra, paglia, foglie), ciuffi d'erba, **abitanti** con modello umano animato (Quaternius) | `src/index.html`: scena 3D (luci, terreno, materiali, oggetti, abitanti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
