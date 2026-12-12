@@ -1,12 +1,12 @@
 {
-  "version": "0.10.2",
+  "version": "0.10.3",
   "released": "2026-12-12",
-  "notes": "Le Carte del Bronzo: 24 illustrazioni dipinte per tutte le carte dell'Età del Bronzo",
+  "notes": "Il Fuoco Eterno: nuova intro dipinta a strati (selce, primo fuoco, le ere che passano) con musica, braci e fumo; testi in IT/EN/FR/ES",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "01e20c9ffdb34391f2a920b1b74ec3d4b16ac68d83abc5e74e1136cca0d581cd",
-      "size": 17787098
+      "sha256": "146ea52c59f40d59f2dc86aeeb1f5ac0d1fd11da1dc7635d7dc510232a9469a6",
+      "size": 18550507
     }
   }
 }
