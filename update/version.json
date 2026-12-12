@@ -1,12 +1,12 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "released": "2026-12-12",
-  "notes": "Menù Premium sulla key art di Codex; musica vera: The Sleeping Bastion (menù) e Weight of the Fallen Realm (partita); slot a rune di pietra 3D; carte legno/pietra; 29 illustrazioni Pietra",
+  "notes": "Il Villaggio Vivo: mappa di giorno con terreno e materiali realistici, falò rifatto, abitanti umani animati, villaggio che cresce (capanne, nascite, vita del villaggio)",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "c0d9ebb2e3f32fe9ff285d9172c1f17991ff4b6c019e129e9963b0cf0a41fbd0",
-      "size": 15150286
+      "sha256": "2bf33938936d66b73ff8e3dc062bbcef93d92036ba1c70f05fec3e1f212712f3",
+      "size": 16564396
     }
   }
 }
