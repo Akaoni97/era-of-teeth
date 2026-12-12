@@ -1,12 +1,12 @@
 {
-  "version": "0.7.0",
+  "version": "0.8.0",
   "released": "2026-12-11",
-  "notes": "Ondate e Slot: run a 12 ondate con pause per costruire, Slot delle Scoperte, posizionamento edifici libero, respawn protetto, 20 carte illustrate, icone e banner materici.",
+  "notes": "Combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago con 20 incantesimi, roster 100 carte in 5 categorie, slot con sinergie, nemici leggibili per era, cambio era cinematografico.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "36656915a37566204089849b3b4f9a7ce211a59ffd166cec27353f1f588af674",
-      "size": 4022324
+      "sha256": "948ea6a5e00da45d25621724df99c259ae239fa7902ef30f33209553560c0c02",
+      "size": 4164793
     }
   }
 }
