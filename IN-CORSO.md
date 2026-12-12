@@ -12,14 +12,13 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 003: prova dei quadri 2 e 3 dell’intro | `assets/intro/02-fiamma/`, `assets/intro/03-pietra/`, `assets/ASSETS.md` | 12/12 | Strati e anteprime per l’approvazione dello stile |
 | Claude | **Intro dipinta a strati** (scelta di Nicholas): motore di parallasse con braci, fumo e luce del fuoco; storia «il primo fuoco» + «le ere che passano»; quadri da Codex (richiesta 003) | `src/index.html`: sola area intro — **non** menù né partita | 12/12 19:40 | Prima build di prova con segnaposto, poi i quadri di Codex |
 
 | Bubu | Prototipo **Ciclo Ancestrale** Giorno/Notte (modalità aggiuntiva, run classica intatta) su richiesta di Nicholas | `src/index.html`: nuova modalità (giorno costruzione a tempo, tramonto annuncio Horde DNA, notte ondata) — non intro/menù | 12/12 19:40 | Build di prova sopra src v0.10.1; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
 
-- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): 7 quadri dipinti a strati per l'intro (prima solo i quadri 2 e 3).
+- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): i quadri 1, 4, 5, 6 e 7 attendono l’approvazione dello stile dei quadri 2 e 3.
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
@@ -28,6 +27,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
 | Codex | Richiesta 002 completata: 21 carte del Bronzo | Consegnate per revisione nella [PR #5](https://github.com/Akaoni97/era-of-teeth/pull/5), dopo l’approvazione delle tre prove della PR #4. Verificate le 42 copie WebP da archivio e da gioco |
 | Claude | **Release v0.10.1 «Il Villaggio Vivo»**: mappa di giorno, terreno e materiali realistici, falò rifatto, abitanti animati, crescita del villaggio | Pubblicata 12/12 su «pubblica» di Nicholas · manifest e hash del payload verificati live · MANUAL TEST REQUIRED (FPS, bilanciamento) |
 | Bubu | **Release v0.10.0 «Menù Premium»**: menù premium su key art Codex (banner ambra, niente pietre/villaggio dietro), ribasato sopra src con musica vera e rune | Pubblicata 12/12 su «pubblica tutti gli ultimi lavori» di Nicholas |
