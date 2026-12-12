@@ -34,6 +34,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.10.4 «Le Lingue»**: bandiere IT/EN/FR/ES all'avvio (lingua salvata, per ora vale per l'intro), via i suoni a sirena, transizione intro→menù attraverso il fuoco | Pubblicata 12/12 · verificata live · MANUAL TEST REQUIRED (audio e transizione sul PC di Nicholas) |
 | Claude | **Release v0.10.3 «Il Fuoco Eterno»**: intro dipinta a strati sui quadri di Nicholas, audio dal primo tasto, testi IT/EN/FR/ES secondo la lingua del sistema | Pubblicata 12/12 22:20 · verificata live · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
 | Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
