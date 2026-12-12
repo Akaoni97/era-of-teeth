@@ -2,47 +2,28 @@
 
 **Evolve or be eaten.**
 
-A PC-first survivors game where your civilization evolves through the eras — Stone, Bronze, Neon — while the horde evolves against *your* tactics.
-
-> In 10 minutes your civilization goes from club to laser. The horde knows. And it evolves against you.
+A PC-first survivors game: defend the fire at the heart of your village through **4 real historical eras** — Stone, Bronze, Iron, Feudal — while **the horde learns how you play and evolves to stop you**.
 
 ## The hook: two evolutions at war
 
-Most survivors games evolve only the player. In ERA OF TEETH, both sides evolve:
-
-- **You evolve through eras.** Level up and choose 1 of 3 **Discovery Cards** — Fire, Bronze Spear, Forge, Gunpowder, Tesla Tower. Your villagers build what you discover. Your village, weapons and lights transform era by era.
-- **The horde evolves against you (Horde DNA).** The game tracks how you kill. Burn everything? The next wave grows **Ash Skin**. Hide behind area damage? **Shieldbearers** arrive in wide formation. Camp near the village? **Burrowers** ignore you and hunt your buildings. Every mutation is announced — and your next Discovery can counter it.
-
-Defend the village heart, not just your health bar. Survive the Apex. Share your **Civilization Card**: same daily seed for everyone, same horde, your build against your friends'.
+- **You evolve through history.** 12 waves, 3 per era, an Apex every third wave: the Stone Wolf, the Bronze Bull, the Iron Boar and the Black Knight. Between waves, spin the **Discovery Slot**: 3 cards from a roster of **100** in 5 categories (Buildings, Weapons, Magic, Allies & Defenses, Upgrades). You choose where to build; your villagers raise it piece by piece. Learn the **Arcane Spark** in the Bronze Age and you become a mage.
+- **The horde evolves against you (Horde DNA).** Burn everything? It grows **Ash Skin**. Rely on projectiles? **Shieldbearers** lead a wide formation. Fight far from home? Half the horde goes straight for your village. Every mutation is announced, and the next slot always holds a counter.
+- **Manual combat.** Left click to strike, right click to dash or cast. Every hit shows its damage.
 
 ## Status
 
-Prototype in development. The first playable PC prototype (one arena, 3 compressed eras, 9 Discovery Cards, 5 enemy types, 2 Horde DNA mutations, 1 Apex) is being playtested before the native PC build.
+**v0.8.0** — playable on Windows (auto-updating app) and in the browser on the official site. Public launch planned for December 2026, only if the build passes its quality gates.
 
-## Contribute a Discovery in 5 minutes
+## Game data
 
-All game content is data. Add a card, a mutation or an era by editing JSON — no engine code needed:
+Design data lives in `content/` and is **generated from the live build** (`node tools/extract-content.mjs`), so it always matches what players get:
 
-- `content/discoveries.json` — Discovery Cards
-- `content/horde-dna.json` — horde mutations and their counters
-- `content/eras.json` — eras and Apex bosses
+- `content/cards.json` — the 100 Discovery cards
+- `content/horde-dna.json` — mutations, triggers and counters
+- `content/eras.json` — eras, waves and Apex bosses
 - `content/enemies.json` — enemy roster
 
-Run the balance harness before opening a PR:
-
-```bash
-node tools/simulate.mjs
-```
-
-It simulates 1,000 runs and reports time-to-era, DPS curves and whether every mutation has a reachable counter. Contributors are credited in-game.
-
-## Roadmap
-
-1. PC prototype playtest (fun in the first 2 minutes, readable mutations, stable FPS)
-2. Native PC build (Godot 4) with 800+ enemies, controller support, Steam Deck target
-3. Free demo on itch.io + GitHub Releases
-4. Steam page, Next Fest demo, Early Access
-5. Online co-op 2–4, Steam Workshop content
+`node tools/simulate-slot.mjs` simulates thousands of runs and reports what the Discovery Slot actually offers (which cards players see, how often the mage path appears, whether counters work).
 
 ## License
 
@@ -52,4 +33,4 @@ Code and content: MIT (see `LICENSE`). The name ERA OF TEETH and the Horde DNA s
 
 ## In italiano
 
-ERA OF TEETH è un survivors per PC in cui la tua civiltà evolve per ere — Pietra, Bronzo, Neon — difendendo un villaggio-cuore, mentre l'orda evolve contro le tue tattiche grazie al sistema Horde DNA. Ogni giorno un seed condiviso, stessa orda per tutti: a fine run condividi la tua Carta Civiltà e sfida gli amici sullo stesso scenario.
+**ERA OF TEETH** — *Evolvi o vieni divorato.* Un survivors per PC in cui difendi il falò al centro del villaggio attraverso **4 ere storiche vere** (Pietra, Bronzo, Ferro, Feudale) mentre **l'orda impara come giochi e si evolve per fermarti** (Horde DNA). 12 ondate, un Apex ogni tre, la Slot delle Scoperte con 100 carte in 5 categorie, combattimento manuale e percorso mago dal Bronzo. Ogni mutazione è annunciata e la contromossa è sempre garantita nella slot successiva.

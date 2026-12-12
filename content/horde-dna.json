@@ -1,1 +1,68 @@
-{"mutations":[{"banner_it":"HORDE DNA: L'ORDA HA IMPARATO — PELLE DI CENERE","counters":["bronze_spear","tesla","gunpowder"],"effect":"Enemies take 70% less fire damage; Brutes split into 2 Runners on death.","id":"ash_skin","name_en":"Ash Skin","name_it":"Pelle di Cenere","trigger":"fire damage share > 45% of total damage in the last 60s"},{"banner_it":"HORDE DNA: L'ORDA HA IMPARATO — FORMAZIONE LARGA","counters":["bronze_spear","tesla","tower"],"effect":"Shieldbearers lead every wave; enemies spawn spread out, reducing area value.","id":"wide_formation","name_en":"Wide Formation","name_it":"Formazione Larga","trigger":"area damage share > 40% of total damage in the last 60s"},{"banner_it":"HORDE DNA: L'ORDA HA IMPARATO — FOSSORI","counters":["wall","tower","boots"],"effect":"Burrowers ignore the champion and attack village buildings and the heart.","id":"burrowers","name_en":"Burrowers","name_it":"Fossori","trigger":"player spends > 65% of the last 60s within village radius"}],"rules":["Every mutation is announced with a banner and explained in the HUD.","The next level-up after a mutation always offers at least one counter Discovery.","Mutations never stack the same resistance twice; the horde adapts, it does not become immune to everything."]}
+{
+  "_meta": {
+    "source": "update/payload/index.html",
+    "game_version": "0.8.0",
+    "generated_by": "tools/extract-content.mjs",
+    "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
+  },
+  "mutations": [
+    {
+      "id": "ash",
+      "name_it": "PELLE DI CENERE",
+      "effect_it": "L'orda è resistente al fuoco (−70%) e i Divisori si dividono più spesso.",
+      "counters": [
+        "lancia",
+        "spadaBronzo",
+        "balestra",
+        "archibugio",
+        "novaGelo",
+        "catenaFulmini",
+        "spadaFerro"
+      ]
+    },
+    {
+      "id": "wide",
+      "name_it": "FORMAZIONE LARGA",
+      "effect_it": "Portascudo in prima fila e orda più sparsa: i proiettili frontali non passano.",
+      "counters": [
+        "clavaFuoco",
+        "fossa",
+        "trabucchino",
+        "archibugio",
+        "pallaFuoco",
+        "meteoriti",
+        "olioBollente",
+        "alabarda"
+      ]
+    },
+    {
+      "id": "dig",
+      "name_it": "FOSSORI",
+      "effect_it": "Metà delle nuove bestie ignora il campione e punta dritta al cuore del villaggio.",
+      "counters": [
+        "muro",
+        "torre",
+        "trappola",
+        "falo",
+        "muroPietra",
+        "guardiaCuore",
+        "radici",
+        "lanciere"
+      ]
+    }
+  ],
+  "trigger_order": [
+    "Fuoco magico usato >= 3 volte -> ash",
+    "Magie ad area >= 3 -> wide",
+    "Campeggio/teletrasporto >= 4 -> dig",
+    "Danno dominante fuoco -> ash",
+    "Più del 50% del tempo lontano dal villaggio -> dig",
+    "Danno dominante proiettili -> wide",
+    "Altrimenti una mutazione non ancora attiva a caso"
+  ],
+  "rules": [
+    "Annunciata con banner",
+    "Contromossa garantita nella prossima slot (scelta tra le carte del pool)",
+    "Ogni mutazione al massimo una volta per run"
+  ]
+}
