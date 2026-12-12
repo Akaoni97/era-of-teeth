@@ -13,7 +13,6 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Claude | Prototipo **stile visivo della mappa e del villaggio**: luce, terreno realistico, materiali (corteccia, legno, pietra, paglia, foglie), ciuffi d'erba, **abitanti** con modello umano animato (Quaternius) | `src/index.html`: scena 3D (luci, terreno, materiali, oggetti, abitanti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
-| Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
 
@@ -26,6 +25,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Release v0.10.0 «Menù Premium»**: menù premium su key art Codex (banner ambra, niente pietre/villaggio dietro), ribasato sopra src con musica vera e rune | Pubblicata 12/12 su «pubblica tutti gli ultimi lavori» di Nicholas |
 | Codex | Richiesta 002: tre carte di prova del Bronzo e tre texture dipinte | Forgia da Campo, Spada di Bronzo e Scintilla Arcana, con legno, arenaria e terreno ripetibile. WebP verificati e consegnati per revisione sul branch `codex/bronze-age-cards` |
 | Claude | Musiche di Nicholas (Gemini): «The Sleeping Bastion» nel menù, «Weight of the Fallen Realm» durante ondate e pause, al posto della musica procedurale (resta come riserva); dissolvenze tra menù e partita, ripartenza a fine brano, rispettano volume/muto | In `src/index.html` dal 12/12 16:50, non pubblicata · MANUAL TEST REQUIRED · **Bubu: nel menù ancestrale tieni il modulo `Music` e i blocchi `#menuTrackOgg` / `#gameTrackOgg`** |
 | Claude | **Release v0.9.2 «Le Rune»**: rune di pietra nella slot, carte di legno/pietra irregolari (tasto M), 29 illustrazioni, movimento senza pattinamento, cursore, slot A/C | Pubblicata 12/12 su «pubblica» di Nicholas. **Bubu: il tuo menù va riportato sopra questa `src/index.html` prima della prossima release** |
