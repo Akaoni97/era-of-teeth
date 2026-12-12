@@ -1,12 +1,12 @@
 {
-  "version": "0.9.2",
+  "version": "0.10.0",
   "released": "2026-12-12",
-  "notes": "Le Rune: la Slot gira su tre rune di pietra 3D; carte incastonate in legno o pietra (tasto M nella slot); 29 illustrazioni dipinte per l'Età della Pietra; il campione non pattina più; cursore di mira; Scintilla Arcana garantita nel Bronzo; niente contromosse di fuoco sotto Pelle di Cenere.",
+  "notes": "Menù Premium sulla key art di Codex; musica vera: The Sleeping Bastion (menù) e Weight of the Fallen Realm (partita); slot a rune di pietra 3D; carte legno/pietra; 29 illustrazioni Pietra",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "00cca2c51863727adc00aa7e41b52de6f12f27711541af0471916cab1bdfaa22",
-      "size": 7215528
+      "sha256": "c0d9ebb2e3f32fe9ff285d9172c1f17991ff4b6c019e129e9963b0cf0a41fbd0",
+      "size": 15150286
     }
   }
 }
