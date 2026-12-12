@@ -67,3 +67,4 @@ Nicholas sta costruendo questo gioco la sera, dopo il lavoro da dipendente, con 
 - Manifest live: https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/version.json
 - Sito: https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
 - Email ufficiale del gioco: eraofteeth.game@gmail.com (creata da Nicholas il 12/12/2026)
+- TikTok: @eraofteeth prenotato vuoto il 12/12/2026 (nome posseduto, pubblicazione rimandata al lancio 2027)
