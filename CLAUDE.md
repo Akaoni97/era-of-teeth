@@ -17,7 +17,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 - Il gioco è **un unico file HTML** (Three.js/WebGL, audio incorporato base64) servito come payload: `update/payload/index.html`. Il manifest `update/version.json` dichiara versione, URL, SHA-256 e dimensione.
 - L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release si pubblicano solo con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub). Possono pubblicarle Bubu o Claude, sempre e solo dopo il via libera di Nicholas (vedi "Come si collabora").
-- `content/*.json` contiene i dati di design (scoperte, nemici, ere, regole Horde DNA) — è la fonte leggibile per proposte e bilanciamento. `tools/simulate.mjs` è il harness di bilanciamento. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
+- `content/*.json` contiene i dati di design (100 carte, nemici, ere, regole Horde DNA), generati dal gioco live con `tools/extract-content.mjs`: non si modificano a mano. `tools/simulate-slot.mjs` simula cosa offre la Slot delle Scoperte. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
 
 ## Leggi di design (decisioni di Nicholas: non negoziabili)
 
@@ -29,7 +29,9 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
 7. **Horde DNA leale**: mutazioni sempre annunciate, contromossa sempre garantita, niente resistenze doppie impilate. La fortuna (slot) aiuta ma non sostituisce il lavoro né salta le ere.
 8. **Il giocatore decide dove costruire**; edifici con ingombro e respiro, abitanti che costruiscono in fasi visibili.
-9. **Si esce ## Come si collabora (ruoli)
+9. **Si esce solo con un prototipo ben fatto**, poi aggiornamenti pubblici progressivi. Niente lancio "perché è la data".
+
+## Come si collabora (ruoli)
 
 *Regole aggiornate il 12/12/2026 su decisione di Nicholas.*
 
@@ -38,7 +40,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 - **Claude** ha accesso in scrittura alla repo: ricerche, analisi, proposte di design/bilanciamento, revisione di testi e dati, idee di contenuti, **e anche codice del gioco e release**. Può fare push direttamente su `main` e pubblicare release con `tools/publish-update.mjs`.
 - **Codex** (OpenAI) crea gli **asset visivi** (illustrazioni delle carte, key art, texture). Lavora solo su branch `codex/...` con pull request, non tocca `main`, `update/` né il codice del gioco; Nicholas approva ogni asset guardandolo, poi Claude lo integra nel gioco. Le sue istruzioni operative sono in `AGENTS.md`.
 
-### Regole per tutti (Bubu e Claude)
+### Regole per tutti (Bubu, Claude e Codex)
 
 1. **Nessuna release senza il via libera di Nicholas.** Chi pubblica prepara prima una build di prova, Nicholas la gioca sul suo PC e dice "pubblica": solo allora si pubblica. Dopo la pubblicazione si fa sempre la verifica live (manifest + hash del payload scaricato da GitHub).
 2. **Un solo sorgente.** Il sorgente del gioco vive in questa repo ed è l'unica fonte: chi modifica il gioco lo fa qui, e le release si costruiscono sempre dalla repo, mai da copie locali. *(Da completare: Bubu deve caricare il sorgente; finché non c'è, le modifiche al gioco passano da Bubu.)*
@@ -51,8 +53,6 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
    - **Asset di terzi:** solo CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
    - **Asset generati con l'IA** (es. da Codex): sono del progetto, ma ognuno va registrato in `assets/ASSETS.md` con file, uso, dimensioni, modello, data e prompt. Serve anche per dichiarare l'uso dell'IA dove è richiesto (es. pagina Steam).
    - Mai imitare lo stile di artisti viventi, né personaggi, marchi o giochi esistenti.
-
-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
 
 ## Contesto umano (perché conta)
 
