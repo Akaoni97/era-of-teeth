@@ -36,6 +36,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 - **Nicholas** decide: direzione, design, playtest sul suo PC, approvazioni (pubblicazioni, account, spese). Il suo giudizio visivo e i suoi screenshot valgono più di qualsiasi test automatico.
 - **Bubu** (Muse) costruisce le versioni del gioco, pubblica sul canale GitHub e sul sito, verifica live, prepara materiali di lancio.
 - **Claude** ha accesso in scrittura alla repo: ricerche, analisi, proposte di design/bilanciamento, revisione di testi e dati, idee di contenuti, **e anche codice del gioco e release**. Può fare push direttamente su `main` e pubblicare release con `tools/publish-update.mjs`.
+- **Codex** (OpenAI) crea gli **asset visivi** (illustrazioni delle carte, key art, texture). Lavora solo su branch `codex/...` con pull request, non tocca `main`, `update/` né il codice del gioco; Nicholas approva ogni asset guardandolo, poi Claude lo integra nel gioco. Le sue istruzioni operative sono in `AGENTS.md`.
 
 ### Regole per tutti (Bubu e Claude)
 
@@ -46,7 +47,10 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 5. **Mai sovrascrivere il lavoro dell'altro:** se un commit rompe qualcosa o va in conflitto, ci si ferma e si avvisa Nicholas.
 6. Modifiche di design grandi o da valutare passano prima da un documento in `docs/proposte/` con stato (PROPOSTA / APPROVATA / IN ATTESA).
 7. Ogni proposta dice: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas (MANUAL TEST REQUIRED).
-8. Licenze: solo asset CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
+8. Licenze e provenienza degli asset:
+   - **Asset di terzi:** solo CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
+   - **Asset generati con l'IA** (es. da Codex): sono del progetto, ma ognuno va registrato in `assets/ASSETS.md` con file, uso, dimensioni, modello, data e prompt. Serve anche per dichiarare l'uso dell'IA dove è richiesto (es. pagina Steam).
+   - Mai imitare lo stile di artisti viventi, né personaggi, marchi o giochi esistenti.
 
 BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
 
