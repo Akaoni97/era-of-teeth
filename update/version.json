@@ -1,12 +1,12 @@
 {
-  "version": "0.10.1",
+  "version": "0.10.2",
   "released": "2026-12-12",
-  "notes": "Il Villaggio Vivo: mappa di giorno con terreno e materiali realistici, falò rifatto, abitanti umani animati, villaggio che cresce (capanne, nascite, vita del villaggio)",
+  "notes": "Le Carte del Bronzo: 24 illustrazioni dipinte per tutte le carte dell'Età del Bronzo",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "2bf33938936d66b73ff8e3dc062bbcef93d92036ba1c70f05fec3e1f212712f3",
-      "size": 16564396
+      "sha256": "01e20c9ffdb34391f2a920b1b74ec3d4b16ac68d83abc5e74e1136cca0d581cd",
+      "size": 17787098
     }
   }
 }
