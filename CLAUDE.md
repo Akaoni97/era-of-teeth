@@ -8,15 +8,17 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 ## Stato attuale (12 dicembre 2026)
 
-- **v0.8.0 live** sul canale di aggiornamento GitHub (vedi sotto): combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago (carta Scintilla Arcana → 20 incantesimi, Mana), roster di **100 carte** in 5 categorie da 20 (Edifici, Armi, Magie, Alleati e Difese, Potenziamenti), run a **12 ondate** con pause per costruire, Slot delle Scoperte con sinergie e pity, posizionamento edifici libero con abitanti che costruiscono in fasi, respawn protetto, nemici leggibili per era, cambio era cinematografico, intro e menù materiale, 40 effetti audio CC0 incorporati, numeri di danno flottanti.
+- **v0.9.0 live** («Il Campione», modelli 3D Quaternius CC0, pubblicata da Bubu il 12/12); prima: **v0.8.0** sul canale di aggiornamento GitHub (vedi sotto): combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago (carta Scintilla Arcana → 20 incantesimi, Mana), roster di **100 carte** in 5 categorie da 20 (Edifici, Armi, Magie, Alleati e Difese, Potenziamenti), run a **12 ondate** con pause per costruire, Slot delle Scoperte con sinergie e pity, posizionamento edifici libero con abitanti che costruiscono in fasi, respawn protetto, nemici leggibili per era, cambio era cinematografico, intro e menù materiale, 40 effetti audio CC0 incorporati, numeri di danno flottanti.
 - Sito ufficiale con gioco incorporato giocabile e 4 lingue (IT/EN/FR/ES): https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
-- In valutazione: asset 3D CC0 (KayKit vs Quaternius) per campione iconico e nemici — prototipo comparativo in corso, decisione di Nicholas dopo screenshot.
+- Modelli 3D: scelti **Quaternius CC0** (v0.9.0). Aperto: lo stile della mappa e del campione stona con le carte dipinte (vedi `IN-CORSO.md`, "In attesa").
 - Obiettivo proposto: lancio pubblico **venerdì 18 dicembre 2026** (riserva 26 dicembre) solo se passano 6 cancelli di qualità (divertimento primi 3 minuti, mutazione Horde DNA capita al volo, FPS stabili a ondata piena, audio equilibrato, zero blocchi in una run intera, prima impressione che regge lo sguardo di uno sconosciuto). Social bilingui: **inglese primario, italiano secondario** (TikTok motore, Reels/Shorts moltiplicatori, Discord casa, sito+itch.io destinazione).
 
 ## Come è fatto (architettura)
 
 - Il gioco è **un unico file HTML** (Three.js/WebGL, audio incorporato base64) servito come payload: `update/payload/index.html`. Il manifest `update/version.json` dichiara versione, URL, SHA-256 e dimensione.
 - L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release si pubblicano solo con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub). Possono pubblicarle Bubu o Claude, sempre e solo dopo il via libera di Nicholas (vedi "Come si collabora").
+- `src/index.html` è il **sorgente del gioco** (un unico file HTML): si modifica solo lì e da lì si pubblicano le release.
+- `IN-CORSO.md` dice chi sta lavorando su cosa: leggilo prima di iniziare.
 - `content/*.json` contiene i dati di design (100 carte, nemici, ere, regole Horde DNA), generati dal gioco live con `tools/extract-content.mjs`: non si modificano a mano. `tools/simulate-slot.mjs` simula cosa offre la Slot delle Scoperte. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
 
 ## Leggi di design (decisioni di Nicholas: non negoziabili)
@@ -43,13 +45,14 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 ### Regole per tutti (Bubu, Claude e Codex)
 
 1. **Nessuna release senza il via libera di Nicholas.** Chi pubblica prepara prima una build di prova, Nicholas la gioca sul suo PC e dice "pubblica": solo allora si pubblica. Dopo la pubblicazione si fa sempre la verifica live (manifest + hash del payload scaricato da GitHub).
-2. **Un solo sorgente.** Il sorgente del gioco vive in questa repo ed è l'unica fonte: chi modifica il gioco lo fa qui, e le release si costruiscono sempre dalla repo, mai da copie locali. *(Da completare: Bubu deve caricare il sorgente; finché non c'è, le modifiche al gioco passano da Bubu.)*
-3. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
-4. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".
-5. **Mai sovrascrivere il lavoro dell'altro:** se un commit rompe qualcosa o va in conflitto, ci si ferma e si avvisa Nicholas.
-6. Modifiche di design grandi o da valutare passano prima da un documento in `docs/proposte/` con stato (PROPOSTA / APPROVATA / IN ATTESA).
-7. Ogni proposta dice: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas (MANUAL TEST REQUIRED).
-8. Licenze e provenienza degli asset:
+2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(Dal 12/12/2026: `src/index.html` = v0.9.0 di Bubu + modifiche approvate da Nicholas non ancora pubblicate.)*
+3. **Leggi `IN-CORSO.md` prima di ogni lavoro.** Prima di iniziare aggiungi la tua riga (chi, cosa, area/file) e fai push; quando finisci spostala in "Finito di recente". Se qualcuno sta già lavorando sulla stessa area, non lavorarci in parallelo: scegli altro, oppure offri aiuto nella sua riga e avvisa Nicholas.
+4. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
+5. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".
+6. **Mai sovrascrivere il lavoro dell'altro:** se un commit rompe qualcosa o va in conflitto, ci si ferma e si avvisa Nicholas.
+7. Modifiche di design grandi o da valutare passano prima da un documento in `docs/proposte/` con stato (PROPOSTA / APPROVATA / IN ATTESA).
+8. Ogni proposta dice: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas (MANUAL TEST REQUIRED).
+9. Licenze e provenienza degli asset:
    - **Asset di terzi:** solo CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
    - **Asset generati con l'IA** (es. da Codex): sono del progetto, ma ognuno va registrato in `assets/ASSETS.md` con file, uso, dimensioni, modello, data e prompt. Serve anche per dichiarare l'uso dell'IA dove è richiesto (es. pagina Steam).
    - Mai imitare lo stile di artisti viventi, né personaggi, marchi o giochi esistenti.

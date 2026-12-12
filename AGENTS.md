@@ -1,6 +1,6 @@
 # AGENTS.md — istruzioni per Codex su ERA OF TEETH
 
-**Leggi prima `CLAUDE.md`:** contiene cos'è il gioco, le leggi di design (non negoziabili) e le regole di collaborazione. Questo file aggiunge solo il tuo ruolo.
+**Prima di ogni lavoro leggi `IN-CORSO.md`** (chi sta facendo cosa: aggiungi la tua riga prima di iniziare, spostala in "Finito di recente" quando finisci). **Poi leggi `CLAUDE.md`:** contiene cos'è il gioco, le leggi di design (non negoziabili) e le regole di collaborazione. Questo file aggiunge solo il tuo ruolo.
 
 ## Il tuo ruolo: asset visivi
 
