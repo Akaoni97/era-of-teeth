@@ -60,12 +60,12 @@
 | `assets/cards/secondaPossibilita@game.webp` | Seconda Possibilità, copia di gioco | 400 × 300 | 39594 | OpenAI ImageGen | 2026-12-12 | [secondaPossibilita](#secondaPossibilita) |
 | `assets/cards/passoLeggero.webp` | Passo Leggero, archivio | 800 × 600 | 111840 | OpenAI ImageGen | 2026-12-12 | [passoLeggero](#passoLeggero) |
 | `assets/cards/passoLeggero@game.webp` | Passo Leggero, copia di gioco | 400 × 300 | 29408 | OpenAI ImageGen | 2026-12-12 | [passoLeggero](#passoLeggero) |
-| `assets/keyart/launch-landscape.webp` | Key art orizzontale, senza titolo | 1920 × 1080 | 600704 | OpenAI ImageGen | 2026-12-12 | [key_land](#key_land) |
-| `assets/keyart/launch-landscape-title.webp` | Key art orizzontale, con titolo | 1920 × 1080 | 551102 | OpenAI ImageGen | 2026-12-12 | [key-land-titolo-revisione](#key-land-titolo-revisione) |
+| `assets/keyart/launch-landscape.webp` | Key art orizzontale, senza titolo | 1920 × 1080 | 568768 | OpenAI ImageGen | 2026-12-12 | [Ferro, landscape](#ferro-landscape) |
+| `assets/keyart/launch-landscape-title.webp` | Key art orizzontale, con titolo | 1920 × 1080 | 555010 | OpenAI ImageGen | 2026-12-12 | [Ferro, landscape](#ferro-landscape) |
 | `assets/keyart/launch-portrait.webp` | Key art TikTok verticale, senza titolo | 1080 × 1920 | 697978 | OpenAI ImageGen | 2026-12-12 | [key_portrait](#key_portrait) |
 | `assets/keyart/launch-portrait-title.webp` | Key art TikTok verticale, con titolo | 1080 × 1920 | 655072 | OpenAI ImageGen | 2026-12-12 | [key-portrait-titolo-revisione](#key-portrait-titolo-revisione) |
-| `assets/keyart/launch-itch.webp` | Key art itch.io, senza titolo | 630 × 500 | 130252 | OpenAI ImageGen | 2026-12-12 | [key_itch](#key_itch) |
-| `assets/keyart/launch-itch-title.webp` | Key art itch.io, con titolo | 630 × 500 | 130266 | OpenAI ImageGen | 2026-12-12 | [key-itch-titolo-revisione](#key-itch-titolo-revisione) |
+| `assets/keyart/launch-itch.webp` | Key art itch.io, senza titolo | 630 × 500 | 122994 | OpenAI ImageGen | 2026-12-12 | [Ferro, itch](#ferro-itch) |
+| `assets/keyart/launch-itch-title.webp` | Key art itch.io, con titolo | 630 × 500 | 131656 | OpenAI ImageGen | 2026-12-12 | [Ferro, itch](#ferro-itch) |
 
 ## Prompt di generazione
 
@@ -152,3 +152,15 @@ Illustrazione e titolo dal master già approvato. Prompt di composizione del mas
 ### key-itch-titolo-revisione
 
 Illustrazione e titolo dal master già approvato. Prompt di composizione del master in [key_itch](#key_itch). Indicazione per il lettering della revisione: aggiungere la dicitura esatta “Evolve or be eaten.” sotto “ERA OF TEETH”, in corpo ridotto, Playfair Display Bold Italic, avorio con ombra scura. Composizione tipografica applicata dopo la generazione.
+
+### Ferro itch
+
+Targeted inpainting of this 4:3 crop from a painted game key art. Change ONLY the dark silhouette on the middle cool blue ridge: remove the whole factory, the large spoked wheel, any factory framework, the stacks and entire black plume. In precisely the same location and scale place one low rounded clay bloomery dome with a small opening, faint pale gray smoke kept low and diffuse, and a simple open wooden smith's lean-to beside it. Distant late Iron Age technology, dark desaturated slate-blue and a subtle muted fire glow. Preserve the existing adjacent ridge contours, snow-blue mountain and lower teal transparent bronze smoke, warm bronze forge and buildings, upper right castle and edge of wolf at far right. Match the precise existing crop, lighting, texture and angular dry brush. Do not pan or zoom. No black plume, factory, gear, wheel, spoked shape, tall chimney or letters. Keep all four perimeter edges visually stable for matching to the original painting.
+
+Ritocco localizzato sul master senza testo. La variante con titolo deriva dallo stesso master e aggiunge “ERA OF TEETH” in Playfair Display Bold e “Evolve or be eaten.” in Playfair Display Bold Italic. Il blocco tipografico è stato alzato per separarlo dalla cresta.
+
+### Ferro landscape
+
+Targeted inpainting of this 4:3 crop from a painted game key art. Edit only the blue middle ridge settlement. Completely erase the tall industrial headframe and the large spoked wheel at right and any scaffold-like industrial lifting arms in the middle; replace with a low, historically grounded Iron Age log palisade and ONE simple timber watchtower with a pitched wooden roof, chunky legs and a small dark opening. Optional small low clay furnace dome against the palisade, zero dark smoke. All new elements stay subdued in the same blue-gray distance, not silhouetted against the higher castle. Preserve the exact existing slope and composition, the stone castle above, its banners if visible, and the turquoise smoke and bronze forge below. Same hand-painted brush strokes and palette. Do not pan, zoom, add lettering, gears, wheels, machinery, or other architecture. Preserve all four perimeter edges of the crop to allow it to fit the original image.
+
+Ritocco localizzato sul master senza testo. La variante con titolo deriva dallo stesso master e aggiunge “ERA OF TEETH” in Playfair Display Bold e “Evolve or be eaten.” in Playfair Display Bold Italic.
