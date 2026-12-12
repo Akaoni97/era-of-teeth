@@ -1,12 +1,12 @@
 {
-  "version": "0.9.2",
+  "version": "0.10.1",
   "released": "2026-12-12",
-  "notes": "Le Rune: la Slot gira su tre rune di pietra 3D; carte incastonate in legno o pietra (tasto M nella slot); 29 illustrazioni dipinte per l'Età della Pietra; il campione non pattina più; cursore di mira; Scintilla Arcana garantita nel Bronzo; niente contromosse di fuoco sotto Pelle di Cenere.",
+  "notes": "Il Villaggio Vivo: mappa di giorno con terreno e materiali realistici, falò rifatto, abitanti umani animati, villaggio che cresce (capanne, nascite, vita del villaggio)",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "00cca2c51863727adc00aa7e41b52de6f12f27711541af0471916cab1bdfaa22",
-      "size": 7215528
+      "sha256": "2bf33938936d66b73ff8e3dc062bbcef93d92036ba1c70f05fec3e1f212712f3",
+      "size": 16564396
     }
   }
 }
