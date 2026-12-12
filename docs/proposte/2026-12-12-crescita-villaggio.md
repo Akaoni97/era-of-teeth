@@ -1,6 +1,6 @@
 # Crescita del villaggio e della popolazione
 
-**Stato:** PROPOSTA (Claude, 12/12/2026) — in attesa della scelta di Nicholas
+**Stato:** APPROVATA opzione C (Nicholas, 12/12/2026: «C ma con più particolarità oltre le capanne, voglio vedere il villaggio crescere») — prototipo in build di prova, non ancora in `src/index.html`
 **Classe:** STRUCTURAL (cambia la progressione di una run)
 
 ## Da dove partiamo
@@ -53,3 +53,29 @@ Il primo minuto è più intimo: un fuoco, due persone. Alla fine della run vede 
 1. Opzione A, B o C?
 2. Se C: la Capanna sostituisce una carta della Pietra (quale?) oppure si sblocca dopo l'ondata 1 fuori dalla slot?
 3. Bonus per abitante: sì o no?
+
+## Prototipo (build di prova `era-of-teeth-0.9.4-prova-villaggio.html`)
+
+Scelte di default prese da Claude, da confermare:
+- **Capanna fuori dalla slot**: non tocca le 100 carte. Quando la tribù non ha più posto, a fine ondata la Capanna entra in mano («Costruisci: Capanna») e il giocatore la piazza dove vuole. +2 posti a capanna.
+- **Nascite**: 1 per pausa se c'è posto, 2 con Pozzo o Magazzino. Nuovo Abitante porta subito un abitante anche oltre i posti.
+- **Nessun bonus per abitante** oltre alla costruzione più veloce (facile da aggiungere).
+
+Cosa compare man mano (prima la popolazione, poi le ere):
+| Abitanti | Cosa appare |
+|---|---|
+| 2 (inizio) | falò, 2 giacigli di pelli |
+| 2/4/6/8 | sedute di tronco intorno al fuoco (una ogni 2 abitanti) |
+| 3 | ceppo con ascia e legna spaccata (un abitante ci lavora) |
+| 4 | spiedo sul fuoco |
+| 5 | pelli tese ad asciugare |
+| 6 | due orti con staccionata (ci si zappa) |
+| 8 | recinto con fieno |
+| 10 | cerchio di pietre degli antenati |
+| ogni capanna | sentiero calpestato dal falò, fumo dal tetto, un oggetto diverso accanto (legna, giare, pelli, cesto) |
+| ogni era | le capanne cambiano: paglia e corteccia → assi → pietra → intonaco e coppi |
+
+Gli abitanti liberi vanno alle attività (spaccare legna, zappare, sedere al fuoco) invece di girare a caso.
+
+Verificato in automatico: capanna in mano dopo l'ondata 1, piazzamento, +2 posti, nascita a fine ondata, oggetti visibili per soglia, 0 errori.
+NOT VERIFIED: ere 2-4 delle capanne; bilanciamento. MANUAL TEST REQUIRED: run completa e FPS sul PC di Nicholas.
