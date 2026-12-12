@@ -17,7 +17,8 @@
 
 ## In attesa / da decidere
 
-- **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude, decisione di Nicholas su data di lancio 18 o 26 dicembre.
+- **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
+- **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
 ## Finito di recente
 

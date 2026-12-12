@@ -11,7 +11,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 - **v0.9.0 live** («Il Campione», modelli 3D Quaternius CC0, pubblicata da Bubu il 12/12); prima: **v0.8.0** sul canale di aggiornamento GitHub (vedi sotto): combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago (carta Scintilla Arcana → 20 incantesimi, Mana), roster di **100 carte** in 5 categorie da 20 (Edifici, Armi, Magie, Alleati e Difese, Potenziamenti), run a **12 ondate** con pause per costruire, Slot delle Scoperte con sinergie e pity, posizionamento edifici libero con abitanti che costruiscono in fasi, respawn protetto, nemici leggibili per era, cambio era cinematografico, intro e menù materiale, 40 effetti audio CC0 incorporati, numeri di danno flottanti.
 - Sito ufficiale con gioco incorporato giocabile e 4 lingue (IT/EN/FR/ES): https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
 - Modelli 3D: scelti **Quaternius CC0** (v0.9.0). Aperto: lo stile della mappa e del campione stona con le carte dipinte (vedi `IN-CORSO.md`, "In attesa").
-- Obiettivo proposto: lancio pubblico **venerdì 18 dicembre 2026** (riserva 26 dicembre) solo se passano 6 cancelli di qualità (divertimento primi 3 minuti, mutazione Horde DNA capita al volo, FPS stabili a ondata piena, audio equilibrato, zero blocchi in una run intera, prima impressione che regge lo sguardo di uno sconosciuto). Social bilingui: **inglese primario, italiano secondario** (TikTok motore, Reels/Shorts moltiplicatori, Discord casa, sito+itch.io destinazione).
+- **Regola di lancio (decisa da Nicholas il 12/12/2026): il gioco non esce prima del 2027.** Obiettivo indicativo: inizio 2027, per avere tempo di lavorare bene e uscire con un progetto ben fatto. La vecchia proposta (18/26 dicembre 2026) è superata. Restano i 6 cancelli di qualità (divertimento primi 3 minuti, mutazione Horde DNA capita al volo, FPS stabili a ondata piena, audio equilibrato, zero blocchi in una run intera, prima impressione che regge lo sguardo di uno sconosciuto). Social bilingui: **inglese primario, italiano secondario** (TikTok motore, Reels/Shorts moltiplicatori, Discord casa, sito+itch.io destinazione).
 
 ## Come è fatto (architettura)
 
@@ -31,7 +31,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
 7. **Horde DNA leale**: mutazioni sempre annunciate, contromossa sempre garantita, niente resistenze doppie impilate. La fortuna (slot) aiuta ma non sostituisce il lavoro né salta le ere.
 8. **Il giocatore decide dove costruire**; edifici con ingombro e respiro, abitanti che costruiscono in fasi visibili.
-9. **Si esce solo con un prototipo ben fatto**, poi aggiornamenti pubblici progressivi. Niente lancio "perché è la data".
+9. **Si esce solo con un prototipo ben fatto**, poi aggiornamenti pubblici progressivi. Niente lancio "perché è la data". **E comunque non prima del 2027** (regola di Nicholas, 12/12/2026): obiettivo indicativo inizio 2027.
 
 ## Come si collabora (ruoli)
 
