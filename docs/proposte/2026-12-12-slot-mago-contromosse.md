@@ -1,7 +1,7 @@
 # Proposta 2026-12-12 — Slot delle Scoperte: mago, contromosse, carte d'era
 
 **Autore:** Claude · **Per:** Nicholas (decide), Bubu (integra e verifica) · **Gioco analizzato:** v0.8.0 (`update/payload/index.html`, SHA-256 `948ea6a5…0c02`)
-**Stato:** PROPOSTA — niente di questo è nel gioco. Nessun file in `update/` è stato toccato.
+**Stato:** **C e A APPROVATE da Nicholas (12/12/2026)** → da integrare in v0.8.1 da Bubu, dopo il playtest di Nicholas. **D in attesa** di una run di prova. Nessun file in `update/` è stato toccato.
 
 Legenda: **VERIFICATO** = letto nel codice v0.8.0 · **SIMULATO** = da `tools/simulate-slot.mjs` (20.000 run, seed 42) · **MANUAL TEST REQUIRED** = serve una run vera sul PC di Nicholas.
 
@@ -98,6 +98,20 @@ if (offers.length < 3 && eraPool.length){
 ## Verifica già fatta (fuori dal gioco)
 
 I tre snippet A, C, D sono stati inseriti nel vero `genOffers()` estratto dalla v0.8.0 ed eseguiti 3.000 volte con lo stato di gioco simulato (scenario: Ferro, non mago, Cenere + Formazione Larga attive; poi Feudale da mago). Risultato: sempre 3 carte diverse, Scintilla presente quando prevista, 0 contromosse di fuoco sotto Cenere, sempre almeno 1 carta dell'era. **Questo prova che il codice gira e fa quello che dice, non che il gioco sia più divertente:** quello resta MANUAL TEST REQUIRED su una run vera.
+
+## Test della build di prova v0.8.1 (C + A) — 12/12/2026
+
+Build: `era-of-teeth-0.8.1-prova.html` = payload v0.8.0 + solo gli snippet C e A (nient'altro cambiato). Provata in Chrome headless (WebGL software) con le funzioni di debug `__EOT`, confrontata con la v0.8.0 originale nelle stesse condizioni:
+
+| Controllo | v0.8.0 | v0.8.1 prova |
+|---|---|---|
+| Pausa dopo il primo Bronzo, non mago: Scintilla Arcana tra le 3 carte | no (Sangue Caldo, Barricata, Lancia di Selce) | **sì** |
+| Ondata 8 (Ferro), Cenere + Formazione Larga: contromosse di fuoco su 10 giri a era stabile | **7 su 10** | **0 su 10** (sempre Alabarda) |
+| Errori JavaScript nella pagina | 0 | 0 |
+
+Nota del test: nei primi 2 giri, fatti mentre la cinematica di cambio era era ancora in corso (era = Bronzo), la v0.8.1 ha offerto una carta di fuoco: nel Bronzo l'unica contromossa a Formazione Larga è di fuoco, quindi il codice ricade correttamente sulla lista originale. Nel gioco vero Formazione Larga + Cenere insieme arrivano solo dall'ondata 8 (Ferro).
+
+**Ancora da fare (MANUAL TEST REQUIRED):** una run completa di Nicholas sul suo PC con la build di prova, poi integrazione e pubblicazione da parte di Bubu.
 
 ## Cosa contiene questo branch
 
