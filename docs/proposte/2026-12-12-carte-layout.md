@@ -1,7 +1,7 @@
 # Proposta 2026-12-12 — Layout delle carte per le illustrazioni di Codex
 
 **Autore:** Claude · **Per:** Nicholas (decide lo stile), Codex (formato illustrazioni), Bubu (build)
-**Stato:** PROPOSTA — da decidere con Nicholas. Il gioco non è stato modificato.
+**Stato:** **A APPROVATA da Nicholas (12/12/2026)**, inclusa nella build di prova v0.8.1 insieme alle modifiche A e C della slot. Da provare sul PC di Nicholas prima della pubblicazione.
 **Tipo:** STANDARD (solo CSS + 3 righe di JS, nessuna regola di gioco cambia)
 
 ![Oggi contro proposta A](img/2026-12-12-carte-oggi-vs-A.webp)
