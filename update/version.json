@@ -1,12 +1,12 @@
 {
-  "version": "0.8.0",
-  "released": "2026-12-11",
-  "notes": "Combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago con 20 incantesimi, roster 100 carte in 5 categorie, slot con sinergie, nemici leggibili per era, cambio era cinematografico.",
+  "version": "0.9.0",
+  "released": "2026-12-12",
+  "notes": "Il Campione: modelli 3D Quaternius CC0, campione iconico con cresta di zanne/cicatrice/mantello/occhi ambra in tutte le ere, orda per ruoli animata, Apex veri.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "948ea6a5e00da45d25621724df99c259ae239fa7902ef30f33209553560c0c02",
-      "size": 4164793
+      "sha256": "a05b34a78818f71e284f01bb8a630878622c49bc5c0a9971210b235b6dc8e42e",
+      "size": 5774187
     }
   }
 }
