@@ -12,7 +12,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | Prototipo **stile visivo della mappa e del villaggio**: luce, terreno realistico, materiali (corteccia, legno, pietra, paglia, foglie), ciuffi d'erba, **abitanti** con modello umano animato (Quaternius) | `src/index.html`: scena 3D (luci, terreno, materiali, oggetti, abitanti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
+| Claude | **Intro** del gioco: analisi e proposta di un'intro più cinematografica (Nicholas: «troppo basica») | `src/index.html`: sola area intro (`updateIntro` e schermata intro) — **non** menù né partita | 12/12 18:25 | Prima prototipo/proposta, poi in `src` dopo l'ok |
 
 ## In attesa / da decidere
 
@@ -25,6 +25,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Mappa e villaggio vivo** in `src/index.html` (base v0.10.0 di Bubu): luce di giorno, terreno realistico, materiali (corteccia, legno, pietra, paglia, foglie), ciuffi d'erba, falò vero (pietre annerite, legna, brace, fiamme a shader, fumo), abitanti Quaternius animati, **crescita del villaggio** (capanne piazzate dal giocatore, nascite fra le ondate, oggetti per soglia di popolazione) | In `src/index.html` dal 12/12 18:25 su «carica» di Nicholas, **non pubblicata** · test automatico ok, 0 errori · MANUAL TEST REQUIRED (FPS, bilanciamento) · proposta `docs/proposte/2026-12-12-crescita-villaggio.md` |
 | Bubu | **Release v0.10.0 «Menù Premium»**: menù premium su key art Codex (banner ambra, niente pietre/villaggio dietro), ribasato sopra src con musica vera e rune | Pubblicata 12/12 su «pubblica tutti gli ultimi lavori» di Nicholas |
 | Codex | Richiesta 002: tre carte di prova del Bronzo e tre texture dipinte | Forgia da Campo, Spada di Bronzo e Scintilla Arcana, con legno, arenaria e terreno ripetibile. WebP verificati e consegnati per revisione sul branch `codex/bronze-age-cards` |
 | Claude | Musiche di Nicholas (Gemini): «The Sleeping Bastion» nel menù, «Weight of the Fallen Realm» durante ondate e pause, al posto della musica procedurale (resta come riserva); dissolvenze tra menù e partita, ripartenza a fine brano, rispettano volume/muto | In `src/index.html` dal 12/12 16:50, non pubblicata · MANUAL TEST REQUIRED · **Bubu: nel menù ancestrale tieni il modulo `Music` e i blocchi `#menuTrackOgg` / `#gameTrackOgg`** |
