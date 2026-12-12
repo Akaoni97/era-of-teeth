@@ -66,6 +66,8 @@
 | `assets/keyart/launch-portrait-title.webp` | Key art TikTok verticale, con titolo | 1080 × 1920 | 655072 | OpenAI ImageGen | 2026-12-12 | [key-portrait-titolo-revisione](#key-portrait-titolo-revisione) |
 | `assets/keyart/launch-itch.webp` | Key art itch.io, senza titolo | 630 × 500 | 122994 | OpenAI ImageGen | 2026-12-12 | [Ferro, itch](#ferro-itch) |
 | `assets/keyart/launch-itch-title.webp` | Key art itch.io, con titolo | 630 × 500 | 131656 | OpenAI ImageGen | 2026-12-12 | [Ferro, itch](#ferro-itch) |
+| `assets/horde-dna-ash.webp` | Avviso mutazione Pelle di Cenere, archivio | 800 × 600 | 141896 | OpenAI ImageGen | 2026-12-12 | [ash](#ash) |
+| `assets/horde-dna-ash@game.webp` | Avviso mutazione Pelle di Cenere, copia di gioco | 400 × 300 | 39310 | OpenAI ImageGen | 2026-12-12 | [ash](#ash) |
 
 ## Prompt di generazione
 
@@ -172,3 +174,7 @@ Ritocco localizzato sul master senza testo. La variante con titolo deriva dallo 
 |---|---|---|---|---|---|---|
 | `assets/audio/menu-the-sleeping-bastion.ogg` | Colonna sonora del menù principale («The Sleeping Bastion»), incorporata in `src/index.html` (`#menuTrackOgg`) | Opus 96 kbps, 48 kHz stereo, 3:00, normalizzata a -18 LUFS (originale MP3 192 kbps, -12,7 LUFS) | 2.263.301 byte | Nicholas, generata con Google Gemini (abbonamento a pagamento) | 2026-12-12 | *Da fornire da Nicholas* |
 | `assets/audio/game-weight-of-the-fallen-realm.ogg` | Musica di gioco durante ondate e pause («Weight of the Fallen Realm»), incorporata in `src/index.html` (`#gameTrackOgg`) al posto della musica procedurale | Opus 96 kbps, 48 kHz stereo, 3:01, normalizzata a -20 LUFS (originale MP3 192 kbps, -13,3 LUFS) | 2.295.221 byte | Nicholas, generata con Google Gemini (abbonamento a pagamento) | 2026-12-12 | *Da fornire da Nicholas* |
+
+### ash
+
+A single 4:3 landscape 100% original painted in-game bestiary card illustration for mature Stone Age game ERA OF TEETH, Horde DNA mutation PELLE DI CENERE (Ash Skin). Foreground: one generic mutated horde creature, a heavy quadrupedal boar-like forest beast with a blunt sloping head, short rough ridge of bristles, gray skin plated with charcoal-black flaky ash, never a wolf, no long tusks, no fantasy glowing eyes. Three-quarter profile, visually clear silhouette. A small ochre flame curls beside one shoulder and fades into cold powder and a thin trail of pale ash on contact. Skin stays intact. The visual should convey that flame is less effective, outline and plate texture clear at 400 px. Dry-brush stylized gouache, broken angular planar masses, approximately three values per major form, restrained charcoal, bone-ash gray, olive-black, amber orange accent as in prehistoric painted card art. Contrast pale edge on dark olive forest background. Art only, no words, border, letters, blood, violence, injuries, smoke explosion, neon or technology. Keep the central silhouette clear, subject away from lower-right edge.
