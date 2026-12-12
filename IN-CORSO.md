@@ -17,7 +17,7 @@
 
 ## In attesa / da decidere
 
-- **Codex — richiesta 002** (`docs/richieste/codex-002.md`): 24 illustrazioni delle carte del Bronzo + texture dipinte (legno, pietra, rune, terreno della Pietra).
+- **Codex — richiesta 002** (`docs/richieste/codex-002.md`): le 21 carte rimanenti attendono l’approvazione di Nicholas sulle tre prove.
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
@@ -26,6 +26,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 002: tre carte di prova del Bronzo e tre texture dipinte | Forgia da Campo, Spada di Bronzo e Scintilla Arcana, con legno, arenaria e terreno ripetibile. WebP verificati e consegnati per revisione sul branch `codex/bronze-age-cards` |
 | Claude | Musiche di Nicholas (Gemini): «The Sleeping Bastion» nel menù, «Weight of the Fallen Realm» durante ondate e pause, al posto della musica procedurale (resta come riserva); dissolvenze tra menù e partita, ripartenza a fine brano, rispettano volume/muto | In `src/index.html` dal 12/12 16:50, non pubblicata · MANUAL TEST REQUIRED · **Bubu: nel menù ancestrale tieni il modulo `Music` e i blocchi `#menuTrackOgg` / `#gameTrackOgg`** |
 | Claude | **Release v0.9.2 «Le Rune»**: rune di pietra nella slot, carte di legno/pietra irregolari (tasto M), 29 illustrazioni, movimento senza pattinamento, cursore, slot A/C | Pubblicata 12/12 su «pubblica» di Nicholas. **Bubu: il tuo menù va riportato sopra questa `src/index.html` prima della prossima release** |
 | Bubu | v0.9.0 «Il Campione» (modelli Quaternius CC0) | Pubblicata 12/12 12:26 |
