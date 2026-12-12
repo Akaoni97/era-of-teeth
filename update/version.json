@@ -1,12 +1,12 @@
 {
-  "version": "0.10.3",
+  "version": "0.10.4",
   "released": "2026-12-12",
-  "notes": "Il Fuoco Eterno: nuova intro dipinta a strati (selce, primo fuoco, le ere che passano) con musica, braci e fumo; testi in IT/EN/FR/ES",
+  "notes": "Le Lingue: scelta della lingua con le bandiere all'avvio, intro senza suoni a sirena, passaggio dall'intro al menù attraverso il fuoco",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "146ea52c59f40d59f2dc86aeeb1f5ac0d1fd11da1dc7635d7dc510232a9469a6",
-      "size": 18550507
+      "sha256": "8c310360c3b07186cb0225c5eaba1949debb2cda9aaa4461e867f897a4f62dac",
+      "size": 18555537
     }
   }
 }
