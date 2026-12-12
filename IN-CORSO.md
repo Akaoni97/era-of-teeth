@@ -12,7 +12,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 002: le 21 carte rimanenti del Bronzo | `assets/cards/`, `assets/ASSETS.md` | 12/12 | Nicholas ha approvato le tre prove della PR #4 |
+| Codex | Richiesta 002 completata: 21 carte del Bronzo | Consegnate per revisione sul branch `codex/bronze-age-cards`, dopo l’approvazione delle tre prove della PR #4. Verificate le 42 copie WebP da archivio e da gioco |
 | Claude | Prototipo **stile visivo della mappa**: luce, nebbia e colori sulla palette delle carte, terreno dipinto, campione più leggibile (screenshot prima/dopo per Nicholas) | `src/index.html`: scena 3D (luci, nebbia, materiali del terreno e degli oggetti) — **non** menù né slot | 12/12 16:50 | Prima solo prototipo/proposta: in `src/index.html` dopo l'ok di Nicholas |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
