@@ -29,6 +29,19 @@
     #introGate.out{ opacity:0; animation:none; }
     @keyframes gatePulse{ 0%,100%{ opacity:.45; } 50%{ opacity:.95; } }
     #introFx{ position:absolute; inset:0; width:100%; height:100%; pointer-events:none; }
+    /* v0.10.4 lingue nella schermata d'inizio, uscita dall'intro sul fuoco del menù */
+    #introGate{ animation:none; opacity:1; }
+    #introGate .gate-txt{ animation:gatePulse 2.4s ease-in-out infinite; margin-bottom:26px; }
+    #introGate .gate-langs{ display:flex; gap:18px; justify-content:center; flex-wrap:wrap; text-transform:none; letter-spacing:.06em; }
+    #introGate .lang-flag{ display:flex; flex-direction:column; align-items:center; gap:8px; background:rgba(20,14,10,.55); border:1px solid rgba(233,214,180,.22); border-radius:10px; padding:12px 14px 10px; color:#e9d6b4; font:inherit; font-size:13px; cursor:pointer; transition:transform .2s, border-color .2s, box-shadow .2s; pointer-events:auto; }
+    #introGate .lang-flag svg{ border-radius:3px; box-shadow:0 2px 8px rgba(0,0,0,.6); }
+    #introGate .lang-flag:hover{ transform:translateY(-3px); border-color:rgba(255,179,71,.7); }
+    #introGate .lang-flag.sel{ border-color:#ffb347; box-shadow:0 0 18px rgba(255,140,40,.35); }
+    #introOv.dissolve{ transition:opacity 1.4s ease; opacity:0; }
+    body.from-intro #menuOv .logo-wrap{ animation:logoLand 1.6s cubic-bezier(.16,.9,.26,1) both; }
+    body.from-intro #menuOv .menu-panel > :not(.logo-wrap){ animation:menuRise 1.4s .5s ease both; }
+    @keyframes logoLand{ 0%{ opacity:0; transform:translate(22vw,26vh) scale(1.8); filter:blur(6px); } 60%{ opacity:1; filter:blur(0); } 100%{ opacity:1; transform:none; } }
+    @keyframes menuRise{ 0%{ opacity:0; transform:translateY(14px); } 100%{ opacity:1; transform:none; } }
 </style>
     <style>
       :root{
@@ -2058,7 +2071,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.10.3 «Il Fuoco Eterno»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.10.4 «Le Lingue»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2243,6 +2256,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p>Texture fotografiche del menù (ardesia, roccia, pelle, corteccia, muschio, osso, bronzo e ferro): <b>Poly Haven</b> (CC0) — slate_floor, rock_face_03, castle_wall_slates, brown_leather, leather_red_03, bark_brown_01, mossy_rock, leather_white, rusty_metal_02.</p>
         <p>Modelli 3D del campione, dell'orda e degli Apex: <b>Quaternius</b> (CC0) — Universal Base Characters, Modular Character Outfits: Fantasy, Universal Animation Library, Ultimate Monsters e animali animati. Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
+        <p>v0.10.4 «Le Lingue»: all'avvio si sceglie la lingua con le bandiere (italiano, inglese, francese, spagnolo; per ora vale per l'intro, il resto del gioco è in italiano); tolti i suoni a sirena dall'intro; alla fine dell'intro la camera scende nel fuoco e atterra sul fuoco del menù, con lo stemma che si posa al suo posto.</p>
         <p>v0.10.3 «Il Fuoco Eterno»: nuova intro dipinta a strati sui quadri di Nicholas («Quattro ere attorno al fuoco eterno»): selce nel buio, il primo fuoco, le ere che passano, con braci, fumo, luce che pulsa e musica; testi in italiano, inglese, francese e spagnolo secondo la lingua del sistema; completa al primo avvio, poi breve.</p>
         <p>v0.10.2 «Le Carte del Bronzo»: 24 illustrazioni dipinte per tutte le carte dell'Età del Bronzo (Codex).</p>
         <p>v0.10.1 «Il Villaggio Vivo»: mappa di giorno con terreno realistico (erba, terra, sassi), materiali veri per corteccia, legno, pietra, paglia e foglie, ciuffi d'erba; falò rifatto (pietre annerite, legna a capanna, brace, fiamme animate, fumo); abitanti con corpo umano animato (Quaternius CC0), ognuno diverso; il villaggio cresce: si parte senza capanne, la Capanna arriva quando la tribù non ha più posto (+2 abitanti), nasce un abitante a ogni pausa se c'è posto, e man mano compaiono sedute al fuoco, ceppo per la legna, spiedo, pelli, orti, recinto e pietre degli antenati; le capanne cambiano con le ere.</p>
@@ -8896,8 +8910,10 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       introActive = false;
       introCleanup();
       var ov = document.getElementById('introOv');
-      ov.classList.add('leaving');
-      setTimeout(function(){ ov.classList.remove('on'); ov.classList.remove('leaving'); }, skipped ? 60 : 650);
+      ov.classList.add(skipped ? 'leaving' : 'dissolve');
+      if (!skipped) document.body.classList.add('from-intro');
+      setTimeout(function(){ ov.classList.remove('on'); ov.classList.remove('leaving'); ov.classList.remove('dissolve'); }, skipped ? 60 : 1500);
+      setTimeout(function(){ document.body.classList.remove('from-intro'); }, 2600);
       applyEra(0); applyMenuLight();
       G.state = 'menu';
       document.getElementById('menuVignette').classList.add('on');
@@ -8913,7 +8929,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
        Ogni quadro è diviso in tre strati (cielo, terra, primo piano) che scorrono a velocità diverse: profondità.
        Sopra, il motore aggiunge scintille, luce del fuoco che pulsa, braci e fumo.
        Al primo avvio completa; poi breve (fuoco e logo). «Guarda l'intro» nel menù la mostra sempre completa. */
-    var INTRO_FULL = 28.0, INTRO_SHORT = 4.8;
+    var INTRO_FULL = 27.7, INTRO_SHORT = 4.8;
     var introMode = 'full', introCtx = null, INTRO_FORCE_FULL = false, PAINT_ACTIVE = false;
     var PAINT_PANELS = {
       notte:    { layers: ['notte_cielo', 'notte_terra', 'notte_primo'], fire: [0.500, 0.690], smoke: [[0.5, 0.66]] },
@@ -8925,17 +8941,30 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     var INTRO_TXT = {
       it: { buio: 'Prima del fuoco, c\'era solo il buio.', fuoco: 'Poi venne il fuoco.', popolo: 'Intorno a quel fuoco nacque un popolo.', ere: 'E le ere passarono.',
             pietra: 'La pietra.', bronzo: 'Il bronzo.', ferro: 'Il ferro.', castelli: 'I castelli.', spento: 'Ma il fuoco non si è mai spento.',
-            gate: 'Premi un tasto o clicca per iniziare', skip: 'Premi un tasto o clicca per saltare ▸' },
+            gate: 'Scegli la lingua oppure premi un tasto', skip: 'Premi un tasto o clicca per saltare ▸' },
       en: { buio: 'Before the fire, there was only darkness.', fuoco: 'Then came the fire.', popolo: 'Around that fire, a people was born.', ere: 'And the ages passed.',
             pietra: 'Stone.', bronzo: 'Bronze.', ferro: 'Iron.', castelli: 'Castles.', spento: 'But the fire never went out.',
-            gate: 'Press any key or click to begin', skip: 'Press any key or click to skip ▸' },
+            gate: 'Choose your language or press any key', skip: 'Press any key or click to skip ▸' },
       fr: { buio: 'Avant le feu, il n\'y avait que les ténèbres.', fuoco: 'Puis vint le feu.', popolo: 'Autour de ce feu naquit un peuple.', ere: 'Et les âges passèrent.',
             pietra: 'La pierre.', bronzo: 'Le bronze.', ferro: 'Le fer.', castelli: 'Les châteaux.', spento: 'Mais le feu ne s\'est jamais éteint.',
-            gate: 'Appuie sur une touche ou clique pour commencer', skip: 'Appuie sur une touche ou clique pour passer ▸' },
+            gate: 'Choisis ta langue ou appuie sur une touche', skip: 'Appuie sur une touche ou clique pour passer ▸' },
       es: { buio: 'Antes del fuego, solo había oscuridad.', fuoco: 'Luego llegó el fuego.', popolo: 'Alrededor de ese fuego nació un pueblo.', ere: 'Y las eras pasaron.',
             pietra: 'La piedra.', bronzo: 'El bronce.', ferro: 'El hierro.', castelli: 'Los castillos.', spento: 'Pero el fuego nunca se apagó.',
-            gate: 'Pulsa una tecla o haz clic para empezar', skip: 'Pulsa una tecla o haz clic para saltar ▸' }
+            gate: 'Elige tu idioma o pulsa una tecla', skip: 'Pulsa una tecla o haz clic para saltar ▸' }
     };
+    var LANG_FLAGS = [
+      { id: 'it', name: 'Italiano', svg: '<svg viewBox="0 0 30 20" width="48" height="32"><rect width="10" height="20" fill="#0e8a4a"/><rect x="10" width="10" height="20" fill="#f4efe4"/><rect x="20" width="10" height="20" fill="#cf2b37"/></svg>' },
+      { id: 'en', name: 'English', svg: '<svg viewBox="0 0 60 40" width="48" height="32"><rect width="60" height="40" fill="#1f3a8a"/><path d="M0 0L60 40M60 0L0 40" stroke="#f4efe4" stroke-width="8"/><path d="M0 0L60 40M60 0L0 40" stroke="#c8202e" stroke-width="3"/><path d="M30 0V40M0 20H60" stroke="#f4efe4" stroke-width="12"/><path d="M30 0V40M0 20H60" stroke="#c8202e" stroke-width="7"/></svg>' },
+      { id: 'fr', name: 'Français', svg: '<svg viewBox="0 0 30 20" width="48" height="32"><rect width="10" height="20" fill="#1f3a8a"/><rect x="10" width="10" height="20" fill="#f4efe4"/><rect x="20" width="10" height="20" fill="#cf2b37"/></svg>' },
+      { id: 'es', name: 'Español', svg: '<svg viewBox="0 0 30 20" width="48" height="32"><rect width="30" height="20" fill="#c41e2a"/><rect y="5" width="30" height="10" fill="#f2c230"/></svg>' }
+    ];
+    function introGateRefresh(){
+      if (!introCtx || !introCtx.gateEl) return;
+      var cur = introLang();
+      introCtx.gateEl.querySelector('.gate-txt').textContent = T_('gate');
+      introCtx.gateEl.querySelectorAll('.lang-flag').forEach(function(b){ b.classList.toggle('sel', b.getAttribute('data-lang') === cur); });
+      document.getElementById('introSkip').textContent = T_('skip');
+    }
     function introLang(){ // lingua del gioco se esiste un'impostazione, altrimenti quella del sistema; inglese per tutte le altre
       var l = (typeof SETTINGS !== 'undefined' && SETTINGS && SETTINGS.lang) || (navigator.language || 'it');
       l = String(l).slice(0, 2).toLowerCase();
@@ -8966,7 +8995,10 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
                    glow: 0, fireOn: 0, gate: !(AC && AC.state === 'running') };
       document.getElementById('introSkip').textContent = T_('skip');
       if (introCtx.gate){
-        var gt = document.createElement('div'); gt.id = 'introGate'; gt.textContent = T_('gate'); root.appendChild(gt); introCtx.gateEl = gt;
+        var gt = document.createElement('div'); gt.id = 'introGate';
+        gt.innerHTML = '<div class="gate-txt"></div><div class="gate-langs">' + LANG_FLAGS.map(function(l){
+          return '<button type="button" class="lang-flag" data-lang="' + l.id + '" aria-label="' + l.name + '">' + l.svg + '<span>' + l.name + '</span></button>'; }).join('') + '</div>';
+        ov.appendChild(gt); introCtx.gateEl = gt; introGateRefresh(); // sopra il velo: le bandiere devono ricevere il clic
         document.getElementById('introOv').classList.add('gated'); document.getElementById('introOv').classList.add('no-eras');
       }
       PAINT_ACTIVE = true;
@@ -8979,17 +9011,21 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       ov.classList.toggle('cine', T < (introMode === 'full' ? 23.4 : 0.5));
       ov.classList.add('no-eras'); // nell'intro dipinta parlano le immagini (e i nomi delle ere non vanno tradotti a metà)
     }
-    function introOpenGate(){ // primo gesto: parte l'audio (ensureAudio ascolta lo stesso evento) e parte il racconto
+    function introOpenGate(ev){ // primo gesto: parte l'audio (ensureAudio ascolta lo stesso evento) e parte il racconto
       if (!introCtx || !introCtx.gate) return false;
+      var fl = ev && ev.target && ev.target.closest ? ev.target.closest('.lang-flag') : null;
+      if (fl){ SETTINGS.lang = fl.getAttribute('data-lang'); saveSettings(); document.documentElement.lang = SETTINGS.lang; introGateRefresh(); }
+      else if (ev && ev.type === 'pointerdown') return true; // un clic fuori dalle bandiere non fa partire nulla: si sceglie la lingua (o si preme un tasto)
       introCtx.gate = false; introT = 0; introFired = {}; introLastNow = performance.now();
-      if (introCtx.gateEl) introCtx.gateEl.classList.add('out');
+      if (introCtx.gateEl){ var ge = introCtx.gateEl; ge.classList.add('out'); setTimeout(function(){ ge.remove(); }, 700); introCtx.gateEl = null; }
       document.getElementById('introOv').classList.remove('gated');
       return true;
     }
     function introCleanup(){
       if (!introCtx) return;
       document.getElementById('introOv').classList.remove('gated');
-      if (introCtx.root) introCtx.root.remove();
+      if (introCtx.root){ var rt = introCtx.root; setTimeout(function(){ rt.remove(); }, 1600); }
+      if (introCtx.gateEl) introCtx.gateEl.remove();
       var ov = document.getElementById('introOv'); ov.classList.remove('cine'); ov.classList.remove('no-eras');
       PAINT_ACTIVE = false;
       introCtx = null;
@@ -9081,7 +9117,8 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       { t: 11.4, x: 0.27, y: 0.60, z: 1.45 },  // mentre passa il tempo, verso l'Età della Pietra
       { t: 19.8, x: 0.76, y: 0.58, z: 1.45 },  // carrellata lenta fino al castello
       { t: 23.0, x: 0.50, y: 0.55, z: 1.02 },  // tutto il villaggio: il fuoco è ancora lì
-      { t: 28.0, x: 0.50, y: 0.52, z: 1.08 }
+      { t: 25.4, x: 0.50, y: 0.54, z: 1.06 },
+      { t: 27.6, x: 0.496, y: 0.508, z: 1.5 }  // il fuoco del quadro scivola dove sta il fuoco della key art del menù
     ];
     function updateIntro(dt){
       var nowI = performance.now();
@@ -9098,7 +9135,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         veil.style.opacity = String(lerp(0, 0.6, smooth01((T - 0.4) / 1.0)));
         introOnce('logo', 0.6, function(){
           document.getElementById('introCrown').classList.add('show'); document.getElementById('introTitle').classList.add('show');
-          introPhrase('Evolve or be eaten.', true); if (AC) Music.stinger('era');
+          introPhrase('Evolve or be eaten.', true);
         });
         paintRender(rdt, T);
         if (T >= dur) endIntro(false);
@@ -9120,25 +9157,30 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       C.panels.tramonto.op = T < 10.2 ? 0 : smooth01((T - 10.2) / 0.9);
       introOnce('frase4', 10.0, function(){ introPhrase(T_('ere')); });
       introOnce('pietra', 11.4, function(){ introLightEra(0); introPhrase(T_('pietra')); });
-      introOnce('bronzo', 13.6, function(){ introLightEra(1); introPhrase(T_('bronzo')); sfx('era'); setTimeout(function(){ if (introActive) sfx('anvil', { vol: 0.35 }); }, 450); });
-      introOnce('ferro', 15.8, function(){ introLightEra(2); introPhrase(T_('ferro')); sfx('era'); });
-      introOnce('feudale', 18.0, function(){ introLightEra(3); introPhrase(T_('castelli')); sfx('era'); setTimeout(function(){ if (introActive) sfx('bell', { vol: 0.45, rate: 0.8 }); }, 420); });
+      introOnce('bronzo', 13.6, function(){ introLightEra(1); introPhrase(T_('bronzo')); sfx('anvil', { vol: 0.3 }); });
+      introOnce('ferro', 15.8, function(){ introLightEra(2); introPhrase(T_('ferro')); sfx('anvil', { vol: 0.32, rate: 0.85 }); });
+      introOnce('feudale', 18.0, function(){ introLightEra(3); introPhrase(T_('castelli')); sfx('bell', { vol: 0.35, rate: 0.8 }); });
       introOnce('frase5', 20.4, function(){ introPhrase(T_('spento')); });
       // ---------- 4 · il logo ----------
-      if (T >= 22.8) veil.style.opacity = String(lerp(0, 0.72, smooth01((T - 22.8) / 1.3)));
+      if (T >= 22.8) veil.style.opacity = String(T < 25.4 ? lerp(0, 0.72, smooth01((T - 22.8) / 1.3)) : lerp(0.72, 0.18, smooth01((T - 25.4) / 1.4)));
+      introOnce('verso-menu', 25.4, function(){ // lo stemma si spegne, la camera scende verso il fuoco
+        document.getElementById('introCrown').classList.remove('show'); document.getElementById('introTitle').classList.remove('show');
+        document.getElementById('introPhrase').textContent = ''; C.glow = 0.25;
+      });
+      if (T >= 26.4) C.glow = Math.max(C.glow, smooth01((T - 26.4) / 1.2) * 0.9);
       introOnce('logo', 23.6, function(){
         document.getElementById('introCrown').classList.add('show');
         document.getElementById('introTitle').classList.add('show');
         introPhrase('Evolve or be eaten.', true);
-        if (AC) Music.stinger('era');
+        sfx('bell', { vol: 0.4, rate: 0.6 });
       });
       if (T >= 2.6) C.cam = camKey(T, INTRO_CAM);
       paintRender(rdt, T);
       if (T >= dur) endIntro(false);
     }
     // salto intro: qualsiasi tasto o clic (il clic che salta non attiva il menù sotto)
-    document.addEventListener('pointerdown', function(){ if (introActive && !introOpenGate()) endIntro(true); }, true);
-    document.addEventListener('keydown', function(){ if (introActive && !introOpenGate()) endIntro(true); }, true);
+    document.addEventListener('pointerdown', function(e){ if (introActive && !introOpenGate(e)) endIntro(true); }, true);
+    document.addEventListener('keydown', function(e){ if (introActive && !introOpenGate(e)) endIntro(true); }, true);
     // cenere e braci nell'aria del menù/intro (rispetta la densità particelle delle opzioni)
     var ashT = 0;
     function updateMenuAmbient(dt){
@@ -9782,7 +9824,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.10.3',
+      version: 'v0.10.4',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
