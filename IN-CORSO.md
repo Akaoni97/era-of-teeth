@@ -33,6 +33,8 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Release v0.11.1 «Ciclo Ancestrale e Le Lingue»** (riparazione): merge a 3 vie base v0.10.3 + v0.10.4 Claude (bandiere lingue all'avvio, via sirene intro, transizione intro→menù sul fuoco) + v0.11.0 Bubu (Ciclo Ancestrale), sovrascritta per base vecchia | Preparata 12/12, upload in corso · MANUAL TEST REQUIRED (gate lingue, intro, Ciclo sul PC di Nicholas) |
+| Claude | **Release v0.10.4 «Le Lingue»**: bandiere delle lingue all'avvio, via le sirene dall'intro, transizione intro→menù sul fuoco | Pubblicata 12/12, poi sovrascritta dalla v0.11.0 su base v0.10.3; ripristinata nella v0.11.1 |
 | Bubu | **Release v0.11.0 «Ciclo Ancestrale»**: modalità Giorno/Notte (giorno costruzione a tempo, tramonto annuncio Horde DNA sulle fortificazioni, notte ondata al buio, alba Slot con contromossa, 12 notti, run classica intatta) integrata sopra v0.10.3 | Pubblicata 12/12 su «buta dentro il ciclo ancestrale» di Nicholas · MANUAL TEST REQUIRED (ritmo, buio, FPS notturni sul suo PC) |
 | Claude | **Release v0.10.3 «Il Fuoco Eterno»**: intro dipinta a strati sui quadri di Nicholas, audio dal primo tasto, testi IT/EN/FR/ES secondo la lingua del sistema | Pubblicata 12/12 22:20 · verificata live · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
