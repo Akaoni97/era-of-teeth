@@ -2034,7 +2034,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.10.1 «Il Villaggio Vivo»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.10.2 «Le Carte del Bronzo»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2219,6 +2219,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p>Texture fotografiche del menù (ardesia, roccia, pelle, corteccia, muschio, osso, bronzo e ferro): <b>Poly Haven</b> (CC0) — slate_floor, rock_face_03, castle_wall_slates, brown_leather, leather_red_03, bark_brown_01, mossy_rock, leather_white, rusty_metal_02.</p>
         <p>Modelli 3D del campione, dell'orda e degli Apex: <b>Quaternius</b> (CC0) — Universal Base Characters, Modular Character Outfits: Fantasy, Universal Animation Library, Ultimate Monsters e animali animati. Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
+        <p>v0.10.2 «Le Carte del Bronzo»: 24 illustrazioni dipinte per tutte le carte dell'Età del Bronzo (Codex).</p>
         <p>v0.10.1 «Il Villaggio Vivo»: mappa di giorno con terreno realistico (erba, terra, sassi), materiali veri per corteccia, legno, pietra, paglia e foglie, ciuffi d'erba; falò rifatto (pietre annerite, legna a capanna, brace, fiamme animate, fumo); abitanti con corpo umano animato (Quaternius CC0), ognuno diverso; il villaggio cresce: si parte senza capanne, la Capanna arriva quando la tribù non ha più posto (+2 abitanti), nasce un abitante a ogni pausa se c'è posto, e man mano compaiono sedute al fuoco, ceppo per la legna, spiedo, pelli, orti, recinto e pietre degli antenati; le capanne cambiano con le ere.</p>
         <p>v0.10.0 «Menù Premium»: la Slot delle Scoperte gira su tre rune di pietra 3D che si accendono quando si fermano; carte incastonate in pezzi irregolari di legno o di pietra (tasto M nella slot per cambiare materiale); 29 illustrazioni dipinte per le carte dell'Età della Pietra; layout delle carte con illustrazione intera; il campione non pattina più (corpo verso la corsa, passo legato alla velocità); cursore di mira; Scintilla Arcana garantita alla prima pausa del Bronzo; mai contromosse di fuoco sotto Pelle di Cenere.</p>
         <p>v0.9.0 «Il Campione»: il campione iconico scelto dopo il prototipo comparativo — modelli Quaternius con firma visiva costante in Pietra, Bronzo, Ferro e Feudale, animazioni di corsa, attacco, scatto, incantesimo, danno e morte; orda per ruolo (Orc Corridore, Yeti Bruto, Dragon Sputatore, Goleling Portascudo, Slime Divisore, Spider Fossore) con varianti per era, Apex Lupo di Pietra e Toro di Bronzo. I nemici vicini sono animati in 3D, i lontani restano leggeri: budget per qualità Bassa 16 · Media 32 · Alta 64 · Ultra 96.</p>
@@ -9583,7 +9584,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.10.1',
+      version: 'v0.10.2',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
