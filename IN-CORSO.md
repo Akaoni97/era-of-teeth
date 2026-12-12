@@ -12,8 +12,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | Stile delle carte: cornice di **legno** o **tessera di pietra** (richiesta di Nicholas), pezzi irregolari, build di prova inviata, in attesa della scelta del materiale | `src/index.html`: solo CSS delle carte (`.card`, `#lvlPanel`), in fondo al foglio di stile | 12/12 14:45 | Nessuna modifica al menù (lo sta facendo Bubu) |
-| Claude | Slot: rulli sostituiti da **rune di pietra che girano** (prismi 3D, una runa per categoria, si accendono quando si fermano) | `src/index.html`: solo slot (`spinSlot`, `setReelsIdle`, CSS `.reel`) | 12/12 16:05 | Pronto sul branch `claude/carte-materiali-e-rune` insieme alle carte; in attesa di Nicholas prima di entrare in `src/index.html` su main |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
@@ -25,6 +23,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.9.2 «Le Rune»**: rune di pietra nella slot, carte di legno/pietra irregolari (tasto M), 29 illustrazioni, movimento senza pattinamento, cursore, slot A/C | Pubblicata 12/12 su «pubblica» di Nicholas. **Bubu: il tuo menù va riportato sopra questa `src/index.html` prima della prossima release** |
 | Bubu | v0.9.0 «Il Campione» (modelli Quaternius CC0) | Pubblicata 12/12 12:26 |
 | Codex | 29 illustrazioni delle carte della Pietra + key art (con correzioni Barricata, Pozzo, slogan, livello del Ferro) | PR #2 unita in main il 12/12 14:45 |
 | Claude | Movimento: corpo verso la direzione di corsa (verso la mira quando attacca, lancia o è fermo), rotazione morbida, passo sincronizzato con la velocità reale (Walk ~0,9 m/s, Sprint ~6,8 m/s misurati sulle animazioni) + cursore di mira osso/ambra | In `src/index.html` dal 12/12 15:10 · MANUAL TEST REQUIRED da Nicholas |
