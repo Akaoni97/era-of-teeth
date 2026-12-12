@@ -13,7 +13,7 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Codex | Correzione key art: via la fabbrica dalla copertina itch.io, slogan staccato dalla cresta, torre con ruota nella orizzontale | `assets/keyart/` (PR #2) | 12/12 13:25 | |
-| Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; nessuna release senza «pubblica» di Nicholas |
+| Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
 
