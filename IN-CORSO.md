@@ -12,6 +12,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | Musica del menù principale: «The Sleeping Bastion» di Nicholas al posto della musica procedurale del menù | `src/index.html`: solo modulo audio `Music` + un blocco dati `<script id="menuTrackOgg">` in fondo al file; **nessuna modifica all'HTML/CSS del menù** | 12/12 16:40 | Bubu: quando riporti il menù ancestrale, tieni questo modulo audio |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
