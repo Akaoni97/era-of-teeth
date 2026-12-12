@@ -1,1 +1,72 @@
-{"eras":[{"apex_en":"Stone Wolf","apex_it":"Lupo di Pietra","end_s":150,"id":"stone","name_en":"Stone Age","name_it":"Età della Pietra","palette":"ochre, bone, dark green","start_s":0},{"apex_en":"Bronze Bull","apex_it":"Toro di Bronzo","end_s":300,"id":"bronze","name_en":"Bronze Age","name_it":"Età del Bronzo","palette":"bronze, clay, teal","start_s":150},{"apex_en":"Neon Machine","apex_it":"Macchina Neon","end_s":420,"id":"neon","name_en":"Neon Era","name_it":"Era Neon","palette":"black steel, cyan, magenta accents","start_s":300}],"run":{"full_evolution_s":900,"standard_s":420,"victory":"survive to 420s or kill the final Apex"}}
+{
+  "_meta": {
+    "source": "update/payload/index.html",
+    "game_version": "0.8.0",
+    "generated_by": "tools/extract-content.mjs",
+    "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
+  },
+  "eras": [
+    {
+      "id": "stone",
+      "name_it": "Età della Pietra",
+      "name_en": "Stone Age",
+      "apex_it": "Lupo di Pietra",
+      "waves": [
+        1,
+        2,
+        3
+      ],
+      "card_frame": "osso e pelle",
+      "banner_it": "La scoperta del fuoco: clava, selce e il falò che tiene viva la tribù."
+    },
+    {
+      "id": "bronze",
+      "name_it": "Età del Bronzo",
+      "name_en": "Bronze Age",
+      "apex_it": "Toro di Bronzo",
+      "waves": [
+        4,
+        5,
+        6
+      ],
+      "card_frame": "bronzo inciso",
+      "banner_it": "La forgia fonde il bronzo: spade, scudi e ruote. L'orda cresce."
+    },
+    {
+      "id": "iron",
+      "name_it": "Età del Ferro",
+      "name_en": "Iron Age",
+      "apex_it": "Cinghiale di Ferro",
+      "waves": [
+        7,
+        8,
+        9
+      ],
+      "card_frame": "ferro battuto",
+      "banner_it": "L'acciaio sostituisce il bronzo: armature, balestre e pece incendiaria."
+    },
+    {
+      "id": "feudal",
+      "name_it": "Età Feudale",
+      "name_en": "Feudal Age",
+      "apex_it": "Cavaliere Nero",
+      "waves": [
+        10,
+        11,
+        12
+      ],
+      "card_frame": "pietra da castello",
+      "banner_it": "Torri, stendardi e prima polvere da sparo. Il Cavaliere Nero si avvicina…"
+    }
+  ],
+  "run": {
+    "waves": 12,
+    "waves_per_era": 3,
+    "apex_every": 3,
+    "slot_pauses": 11,
+    "mutations_at_wave_start": [
+      4,
+      8
+    ]
+  }
+}

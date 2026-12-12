@@ -1,1 +1,66 @@
-{"enemies":[{"damage":6,"hp":12,"id":"runner","name_it":"Corridore","role":"fast swarm pressure","speed":3.4,"xp":1},{"damage":18,"hp":90,"id":"brute","name_it":"Bruto","role":"slow armored tank","speed":1.4,"xp":5},{"damage":8,"hp":20,"id":"splitter","name_it":"Divisore","role":"splits into 2 runners on death","speed":2.2,"xp":2},{"damage":10,"hp":16,"id":"spitter","name_it":"Sputatore","role":"ranged, keeps distance","speed":1.8,"xp":3},{"damage":12,"hp":45,"id":"shieldbearer","name_it":"Portatore di Scudo","role":"frontal shield, weak from sides/back and lightning","speed":1.9,"xp":4},{"damage":14,"hp":26,"id":"burrower","name_it":"Fossore","role":"mutation enemy: attacks village buildings","speed":2.6,"xp":3}]}
+{
+  "_meta": {
+    "source": "update/payload/index.html",
+    "game_version": "0.8.0",
+    "generated_by": "tools/extract-content.mjs",
+    "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
+  },
+  "enemies": [
+    {
+      "id": "runner",
+      "hp": 18,
+      "speed": 7.4,
+      "damage": 8,
+      "xp": 1,
+      "scale": 0.74
+    },
+    {
+      "id": "mini",
+      "hp": 9,
+      "speed": 6.4,
+      "damage": 5,
+      "xp": 1,
+      "scale": 0.47
+    },
+    {
+      "id": "splitter",
+      "hp": 44,
+      "speed": 4.1,
+      "damage": 10,
+      "xp": 2,
+      "scale": 1.02
+    },
+    {
+      "id": "spitter",
+      "hp": 30,
+      "speed": 3.4,
+      "damage": 8,
+      "xp": 2,
+      "scale": 0.97
+    },
+    {
+      "id": "shield",
+      "hp": 82,
+      "speed": 3.3,
+      "damage": 12,
+      "xp": 3,
+      "scale": 1.14
+    },
+    {
+      "id": "brute",
+      "hp": 205,
+      "speed": 2.5,
+      "damage": 22,
+      "xp": 6,
+      "scale": 1.9
+    },
+    {
+      "id": "apex",
+      "hp": 2600,
+      "speed": 3.1,
+      "damage": 34,
+      "xp": 40,
+      "scale": 4.1
+    }
+  ]
+}

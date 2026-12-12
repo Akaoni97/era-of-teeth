@@ -1,0 +1,1992 @@
+{
+  "_meta": {
+    "source": "update/payload/index.html",
+    "game_version": "0.8.0",
+    "generated_by": "tools/extract-content.mjs",
+    "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
+  },
+  "cards": [
+    {
+      "id": "torre",
+      "name_it": "Torre di Guardia",
+      "name_en": "Watchtower",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Torre di legno con arcieri: tira da sola sui nemici entro 30 passi. Piazzala dove l'orda entra.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "muro",
+      "name_it": "Muro di Pali",
+      "name_en": "Palisade Wall",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Segmento di palizzata appuntita: l'orda rallenta a ridosso dei pali e il cuore subisce meno danni.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "trappola",
+      "name_it": "Trappola a Spuntoni",
+      "name_en": "Spike Trap",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Fossa con spuntoni d'osso: le bestie che la calpestano vengono infilzate e rallentate.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "magazzino",
+      "name_it": "Magazzino",
+      "name_en": "Storehouse",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Capanna-granaio con giare e casse: le Scintille raccolte valgono di più e il cuore si rigenera piano.",
+      "levels": {
+        "base": 0,
+        "per_level": 15
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "pozzo",
+      "name_it": "Pozzo",
+      "name_en": "Well",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Acqua fresca nel villaggio: il campione vicino al pozzo recupera vita.",
+      "levels": {
+        "base": 2,
+        "per_level": 1.5
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "mercato",
+      "name_it": "Mercato",
+      "name_en": "Market",
+      "era": "stone",
+      "era_index": 0,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Banchi e tende degli scambi: ogni ondata respinta rende Scintille extra.",
+      "levels": {
+        "base": 4,
+        "per_level": 4
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "forgia",
+      "name_it": "Forgia da Campo",
+      "name_en": "Field Forge",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "+18% a tutti i danni e abitanti più rapidi a costruire. Il motore di ogni civiltà.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fucinaBronzo",
+      "name_it": "Fucina del Bronzo",
+      "name_en": "Bronze Foundry",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Crogioli e stampi di bronzo: le armi del campione colpiscono più forte.",
+      "levels": {
+        "base": 0,
+        "per_level": 12
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "cancello",
+      "name_it": "Cancello Rinforzato",
+      "name_en": "Reinforced Gate",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Porta di legno e bronzo con punte: rallenta e ferisce chi la forza.",
+      "levels": {
+        "base": 10,
+        "per_level": 7
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "stalla",
+      "name_it": "Stalla",
+      "name_en": "Stable",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Cavalli e finimenti: scatto più pronto e corsa più leggera.",
+      "levels": {
+        "base": 0,
+        "per_level": 10
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "balestraFissa",
+      "name_it": "Balestra Fissa",
+      "name_en": "Mounted Ballista",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Grande balestra su perno: dardi pesanti che perforano le file nemiche a lunga gittata.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fossa",
+      "name_it": "Fossa con Pece",
+      "name_en": "Pitch Pit",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Fossa di pece ardente: chi la attraversa brucia e avanza a fatica tra le fiamme.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": false,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "torrePietra",
+      "name_it": "Torre di Pietra",
+      "name_en": "Stone Tower",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Torre in pietra squadrata: frecce pesanti e gittata lunga.",
+      "levels": {
+        "base": 26,
+        "per_level": 12
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fossaAcqua",
+      "name_it": "Fossa con Acqua",
+      "name_en": "Water Moat",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "comune",
+      "description_it": "Fossato pieno d'acqua scura: l'orda guadagna a fatica e si sparpaglia.",
+      "levels": {
+        "base": 45,
+        "per_level": 7
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "campanile",
+      "name_it": "Campanile d'Allarme",
+      "name_en": "Alarm Bell Tower",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "La campana suona a distesa: le bestie vicine restano stordite e lente.",
+      "levels": {
+        "base": 1.2,
+        "per_level": 0.4
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "muroPietra",
+      "name_it": "Muro di Pietra",
+      "name_en": "Stone Wall",
+      "era": "iron",
+      "era_index": 2,
+      "category": "edifici",
+      "rarity": "rara",
+      "description_it": "Mura squadrate con merli: l'orda si impiglia e il cuore è protetto.",
+      "levels": {
+        "base": 8,
+        "per_level": 7
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "trabucchino",
+      "name_it": "Trabucchino",
+      "name_en": "Small Trebuchet",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "edifici",
+      "rarity": "epica",
+      "description_it": "Macchina d'assedio feudale: scaglia macigni sul gruppo di nemici più denso.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "torreBalestrieri",
+      "name_it": "Torre con Balestrieri",
+      "name_en": "Crossbow Tower",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "edifici",
+      "rarity": "epica",
+      "description_it": "Torre di pietra con merli e stendardo: volate rapide di quadrelli dall'alto.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "torreMago",
+      "name_it": "Torre del Mago",
+      "name_en": "Mage Tower",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "edifici",
+      "rarity": "epica",
+      "description_it": "Richiede la magia: dalla cima, dardi arcani che rimbalzano tra le bestie.",
+      "levels": {
+        "base": 34,
+        "per_level": 15
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "castelloMinore",
+      "name_it": "Castello Minore",
+      "name_en": "Lesser Castle",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "edifici",
+      "rarity": "leggendaria",
+      "description_it": "Mastio, mura e stendardi: il cuore del villaggio diventa una fortezza che tira da sola.",
+      "levels": {
+        "base": 48,
+        "per_level": 22
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "clava",
+      "name_it": "Clava",
+      "name_en": "Club",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "comune",
+      "description_it": "La prima arma dell'uomo: fendenti ad arco col click sinistro verso il cursore.",
+      "levels": {
+        "base": 30,
+        "per_level": 9
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.55,
+        "dmg": 30,
+        "per": 9,
+        "range": 3.9,
+        "arc": 0.35,
+        "cat": "area",
+        "sfx": "club"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "clavaFuoco",
+      "name_it": "Clava Fiammeggiante",
+      "name_en": "Flaming Club",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "comune",
+      "description_it": "La clava si accende come il primo fuoco: ogni fendente incendia le bestie colpite.",
+      "levels": null,
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.58,
+        "dmg": 34,
+        "per": 11,
+        "range": 3.9,
+        "arc": 0.35,
+        "cat": "fire",
+        "sfx": "fireWeapon",
+        "burn": 1.8
+      },
+      "damage_type": "fire",
+      "requires_magic": false,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "lancia",
+      "name_it": "Lancia di Selce",
+      "name_en": "Flint Spear",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Lance perforanti verso il cursore: attraversano le file e colpiscono gli scudi dai lati.",
+      "levels": null,
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.62,
+        "dmg": 30,
+        "per": 11,
+        "range": 27,
+        "pierce": 1,
+        "speed": 34,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "arcoCorto",
+      "name_it": "Arco Corto",
+      "name_en": "Short Bow",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "comune",
+      "description_it": "Frecce rapidissime verso il cursore: cadenza alta, danno leggero.",
+      "levels": {
+        "base": 15,
+        "per_level": 6
+      },
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.34,
+        "dmg": 15,
+        "per": 6,
+        "range": 26,
+        "pierce": 0,
+        "speed": 36,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "arco",
+      "name_it": "Arco Lungo",
+      "name_en": "Longbow",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "comune",
+      "description_it": "Frecce potenti verso il cursore a ogni click: gittata lunga e tiro teso.",
+      "levels": null,
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.52,
+        "dmg": 26,
+        "per": 10,
+        "range": 30,
+        "pierce": 0,
+        "speed": 38,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "asciaPietra",
+      "name_it": "Ascia di Pietra",
+      "name_en": "Stone Axe",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Fendenti larghi e pesanti: falcia tutto ciò che sta davanti a te.",
+      "levels": {
+        "base": 40,
+        "per_level": 13
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.72,
+        "dmg": 40,
+        "per": 13,
+        "range": 4.1,
+        "arc": 0.05,
+        "cat": "area",
+        "sfx": "club"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fionda",
+      "name_it": "Fionda",
+      "name_en": "Sling",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "comune",
+      "description_it": "Sassi scagliati a raffica verso il cursore: veloci e imprevedibili.",
+      "levels": {
+        "base": 12,
+        "per_level": 5
+      },
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.28,
+        "dmg": 12,
+        "per": 5,
+        "range": 24,
+        "pierce": 0,
+        "speed": 32,
+        "cat": "proj",
+        "sfx": "swing",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "giavellotto",
+      "name_it": "Giavellotto",
+      "name_en": "Javelin",
+      "era": "stone",
+      "era_index": 0,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Giavellotto pesante verso il cursore: perfora la prima fila e si conficca nella seconda.",
+      "levels": {
+        "base": 34,
+        "per_level": 12
+      },
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.8,
+        "dmg": 34,
+        "per": 12,
+        "range": 27,
+        "pierce": 2,
+        "speed": 33,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "spadaBronzo",
+      "name_it": "Spada di Bronzo",
+      "name_en": "Bronze Sword",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Fendenti ad arco verso il cursore: la lama di bronzo falcia chi si avvicina.",
+      "levels": null,
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.5,
+        "dmg": 44,
+        "per": 15,
+        "range": 4.3,
+        "arc": 0.2,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "scudoBronzo",
+      "name_it": "Scudo di Bronzo",
+      "name_en": "Bronze Shield",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Scudata col click sinistro: respinge l'orda e ti protegge dai colpi.",
+      "levels": {
+        "base": 26,
+        "per_level": 10
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.62,
+        "dmg": 26,
+        "per": 10,
+        "range": 3.8,
+        "arc": 0.1,
+        "cat": "area",
+        "sfx": "shield",
+        "knock": 2.6
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "spadaFerro",
+      "name_it": "Spada di Ferro",
+      "name_en": "Iron Sword",
+      "era": "iron",
+      "era_index": 2,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Acciaio vero: fendenti rapidi e profondi verso il cursore.",
+      "levels": {
+        "base": 52,
+        "per_level": 17
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.46,
+        "dmg": 52,
+        "per": 17,
+        "range": 4.4,
+        "arc": 0.2,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "balestra",
+      "name_it": "Balestra",
+      "name_en": "Crossbow",
+      "era": "iron",
+      "era_index": 2,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Quadrelli pesanti e perforanti verso il cursore: lenti, ma trapassano tutto.",
+      "levels": null,
+      "weapon": {
+        "kind": "ranged",
+        "cd": 1.05,
+        "dmg": 58,
+        "per": 20,
+        "range": 31,
+        "pierce": 3,
+        "speed": 42,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "tower"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "mazzaFerrata",
+      "name_it": "Mazza Ferrata",
+      "name_en": "Flanged Mace",
+      "era": "iron",
+      "era_index": 2,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Colpi devastanti a corto raggio: stordisce le bestie colpite.",
+      "levels": {
+        "base": 58,
+        "per_level": 19
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.78,
+        "dmg": 58,
+        "per": 19,
+        "range": 3.9,
+        "arc": 0.3,
+        "cat": "area",
+        "sfx": "club",
+        "stun": 0.6
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "alabarda",
+      "name_it": "Alabarda",
+      "name_en": "Halberd",
+      "era": "iron",
+      "era_index": 2,
+      "category": "armi",
+      "rarity": "epica",
+      "description_it": "Lunga asta con lama e punta: fendenti ad arco lunghissimo davanti a te.",
+      "levels": {
+        "base": 56,
+        "per_level": 18
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.66,
+        "dmg": 56,
+        "per": 18,
+        "range": 5.6,
+        "arc": 0.15,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "arcoComposito",
+      "name_it": "Arco Composito",
+      "name_en": "Composite Bow",
+      "era": "iron",
+      "era_index": 2,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Corno, legno e tendine: due frecce a ogni click verso il cursore.",
+      "levels": {
+        "base": 24,
+        "per_level": 9
+      },
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.58,
+        "dmg": 24,
+        "per": 9,
+        "range": 29,
+        "pierce": 0,
+        "speed": 38,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear",
+        "shots": 2
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "archibugio",
+      "name_it": "Archibugio",
+      "name_en": "Arquebus",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "armi",
+      "rarity": "epica",
+      "description_it": "La prima polvere da sparo in mano al campione: la volata rimbalza di bestia in bestia ignorando scudi e resistenze.",
+      "levels": null,
+      "weapon": {
+        "kind": "chain",
+        "cd": 1.5,
+        "dmg": 44,
+        "per": 16,
+        "range": 30,
+        "jumps": 4,
+        "cat": "proj",
+        "sfx": "arquebus"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": [
+        "ash",
+        "wide"
+      ]
+    },
+    {
+      "id": "spadone",
+      "name_it": "Spadone",
+      "name_en": "Greatsword",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "armi",
+      "rarity": "epica",
+      "description_it": "Lama enorme a due mani: fendenti lenti che spazzano via intere file.",
+      "levels": {
+        "base": 86,
+        "per_level": 27
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.85,
+        "dmg": 86,
+        "per": 27,
+        "range": 4.8,
+        "arc": 0.05,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "doppiaAscia",
+      "name_it": "Doppia Ascia",
+      "name_en": "Twin Axes",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "armi",
+      "rarity": "epica",
+      "description_it": "Due asce, cadenza furiosa: fendenti alternati rapidissimi.",
+      "levels": {
+        "base": 34,
+        "per_level": 12
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.3,
+        "dmg": 34,
+        "per": 12,
+        "range": 4,
+        "arc": 0.25,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "lanciaCavaliere",
+      "name_it": "Lancia da Cavaliere",
+      "name_en": "Knight Lance",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "armi",
+      "rarity": "rara",
+      "description_it": "Lancia lunghissima da torneo: infilza in linea retta verso il cursore.",
+      "levels": {
+        "base": 64,
+        "per_level": 21
+      },
+      "weapon": {
+        "kind": "ranged",
+        "cd": 0.9,
+        "dmg": 64,
+        "per": 21,
+        "range": 28,
+        "pierce": 4,
+        "speed": 36,
+        "cat": "proj",
+        "sfx": "arrowShoot",
+        "proj": "spear"
+      },
+      "damage_type": "proj",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "lamaOssidiana",
+      "name_it": "Lama di Ossidiana",
+      "name_en": "Obsidian Blade",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "armi",
+      "rarity": "leggendaria",
+      "description_it": "Vetro vulcanico più tagliente dell'acciaio: critici continui, lama nera come la notte.",
+      "levels": {
+        "base": 72,
+        "per_level": 24
+      },
+      "weapon": {
+        "kind": "melee",
+        "cd": 0.42,
+        "dmg": 72,
+        "per": 24,
+        "range": 4.4,
+        "arc": 0.2,
+        "cat": "area",
+        "sfx": "swing"
+      },
+      "damage_type": "area",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "scintillaArcana",
+      "name_it": "Scintilla Arcana",
+      "name_en": "Arcane Spark",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "La svolta: impari la magia. Click destro lancia l'incantesimo attivo, lo scatto passa a Spazio. Sblocca tutte le carte Magia.",
+      "levels": {
+        "base": 42,
+        "per_level": 16
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "pallaFuoco",
+      "name_it": "Palla di Fuoco",
+      "name_en": "Fireball",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Sfera di fuoco verso il cursore: esplode e incendia il gruppo colpito.",
+      "levels": {
+        "base": 70,
+        "per_level": 26
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": true,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "novaGelo",
+      "name_it": "Nova di Gelo",
+      "name_en": "Frost Nova",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Onda di gelo intorno a te: danni e bestie rallentate a metà velocità.",
+      "levels": {
+        "base": 46,
+        "per_level": 18
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "curaFalo",
+      "name_it": "Cura del Falò",
+      "name_en": "Bonfire Healing",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "comune",
+      "description_it": "Le fiamme sacre ti ricuciono: cura te e il cuore del villaggio.",
+      "levels": {
+        "base": 38,
+        "per_level": 16
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "radici",
+      "name_it": "Radici Avvinghianti",
+      "name_en": "Grasping Roots",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "comune",
+      "description_it": "Radici dal terreno intorno al cursore: l'orda resta inchiodata sul posto.",
+      "levels": {
+        "base": 1.8,
+        "per_level": 0.5
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "ventoTagliente",
+      "name_it": "Vento Tagliente",
+      "name_en": "Cutting Wind",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "comune",
+      "description_it": "Raffica a lama davanti a te: respinge e taglia l'orda.",
+      "levels": {
+        "base": 44,
+        "per_level": 17
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "spiriti",
+      "name_it": "Richiamo degli Spiriti",
+      "name_en": "Call of Spirits",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "magie",
+      "rarity": "epica",
+      "description_it": "Tre spiriti degli antenati combattono al tuo fianco per 14 secondi.",
+      "levels": {
+        "base": 22,
+        "per_level": 9
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "catenaFulmini",
+      "name_it": "Catena di Fulmini",
+      "name_en": "Chain Lightning",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "epica",
+      "description_it": "Fulmine che salta di bestia in bestia intorno al cursore.",
+      "levels": {
+        "base": 54,
+        "per_level": 20
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": [
+        "ash"
+      ]
+    },
+    {
+      "id": "scudoArcano",
+      "name_it": "Scudo Arcano",
+      "name_en": "Arcane Shield",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Barriera di pura energia che assorbe i colpi al posto tuo.",
+      "levels": {
+        "base": 70,
+        "per_level": 30
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "meteoriti",
+      "name_it": "Pioggia di Meteoriti",
+      "name_en": "Meteor Rain",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "epica",
+      "description_it": "Sei meteoriti cadono sull'orda intorno al cursore.",
+      "levels": {
+        "base": 58,
+        "per_level": 22
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": true,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "teletrasporto",
+      "name_it": "Teletrasporto Breve",
+      "name_en": "Short Teleport",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Sparisci e riappari verso il cursore, lasciando l'orda a bocca aperta.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "peceEsplosiva",
+      "name_it": "Esplosione di Pece",
+      "name_en": "Pitch Explosion",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Barile di pece ardente verso il cursore: esplosione e bruciatura lunga.",
+      "levels": {
+        "base": 64,
+        "per_level": 24
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "auraCoraggio",
+      "name_it": "Aura di Coraggio",
+      "name_en": "Aura of Courage",
+      "era": "iron",
+      "era_index": 2,
+      "category": "magie",
+      "rarity": "comune",
+      "description_it": "Il tuo coraggio contagia il villaggio: danni e velocità aumentati per 8s.",
+      "levels": {
+        "base": 25,
+        "per_level": 10
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "manoTerra",
+      "name_it": "Mano della Terra",
+      "name_en": "Hand of Earth",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Una mano di roccia emerge sotto l'orda e la schiaccia.",
+      "levels": {
+        "base": 82,
+        "per_level": 30
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "tempesta",
+      "name_it": "Tempesta",
+      "name_en": "Storm",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "epica",
+      "description_it": "Fulmini a raffica sulle bestie più vicine per 3 secondi.",
+      "levels": {
+        "base": 48,
+        "per_level": 18
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "specchioGhiaccio",
+      "name_it": "Specchio di Ghiaccio",
+      "name_en": "Ice Mirror",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Scudo di ghiaccio che congela chi ti colpisce da vicino.",
+      "levels": {
+        "base": 90,
+        "per_level": 34
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "fiammaEterna",
+      "name_it": "Fiamma Eterna",
+      "name_en": "Eternal Flame",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "rara",
+      "description_it": "Un anello di fuoco ti circonda e brucia chi si avvicina per 8s.",
+      "levels": {
+        "base": 26,
+        "per_level": 11
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "occhioFalco",
+      "name_it": "Occhio del Falco",
+      "name_en": "Hawk Eye",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "comune",
+      "description_it": "Vedi i punti deboli dell'orda: critici molto più frequenti per 10s.",
+      "levels": {
+        "base": 25,
+        "per_level": 10
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "terremoto",
+      "name_it": "Terremoto",
+      "name_en": "Earthquake",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "epica",
+      "description_it": "La terra trema sotto il villaggio: tutta l'orda è colpita e stordita.",
+      "levels": {
+        "base": 66,
+        "per_level": 25
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "apocalisse",
+      "name_it": "Apocalisse di Cenere",
+      "name_en": "Ash Apocalypse",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "magie",
+      "rarity": "leggendaria",
+      "description_it": "Il cielo si fa cenere e fuoco: ogni bestia in campo brucia.",
+      "levels": {
+        "base": 150,
+        "per_level": 55
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "nuovoAbitante",
+      "name_it": "Nuovo Abitante",
+      "name_en": "New Villager",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Un abitante in più si unisce alla tribù: costruzioni più rapide e villaggio più vivo.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "cacciatore",
+      "name_it": "Cacciatore",
+      "name_en": "Hunter",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Cacciatore con lancia: segue il campione e trafigge le bestie vicine.",
+      "levels": {
+        "base": 20,
+        "per_level": 8
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "caneGuerra",
+      "name_it": "Cane da Guerra",
+      "name_en": "War Dog",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Molosso fedele e feroce: morde le caviglie dell'orda senza sosta.",
+      "levels": {
+        "base": 13,
+        "per_level": 6
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "vedetta",
+      "name_it": "Vedetta",
+      "name_en": "Lookout",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Occhi sulla torretta: le tue torri tirano più lontano e più forte.",
+      "levels": {
+        "base": 0,
+        "per_level": 18
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "trappolaRete",
+      "name_it": "Trappola a Rete",
+      "name_en": "Net Trap",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Reti lanciate a intervalli: le bestie intrappolate restano ferme.",
+      "levels": {
+        "base": 1.4,
+        "per_level": 0.4
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "barricata",
+      "name_it": "Barricata",
+      "name_en": "Barricade",
+      "era": "stone",
+      "era_index": 0,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Carri rovesciati e tronchi intorno al falò: l'orda rallenta a ridosso del cuore.",
+      "levels": {
+        "base": 30,
+        "per_level": 8
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "arciereVillaggio",
+      "name_it": "Arciere del Villaggio",
+      "name_en": "Village Archer",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Arciere che difende il falò a frecce rapide.",
+      "levels": {
+        "base": 17,
+        "per_level": 7
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fabbro",
+      "name_it": "Fabbro",
+      "name_en": "Blacksmith",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Martello e incudine: costruzioni più rapide e cuore riparato nel tempo.",
+      "levels": {
+        "base": 1,
+        "per_level": 0.8
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "guaritrice",
+      "name_it": "Guaritrice",
+      "name_en": "Healer",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Erbe e canti antichi: cura il campione a intervalli.",
+      "levels": {
+        "base": 14,
+        "per_level": 7
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "lanciere",
+      "name_it": "Lanciere",
+      "name_en": "Spearman",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Lanciere a guardia del cuore: infilza chi si avvicina al falò.",
+      "levels": {
+        "base": 26,
+        "per_level": 10
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "stendardo",
+      "name_it": "Stendardo",
+      "name_en": "Banner",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Lo stendardo della tribù sventola sul falò: il cuore resiste e si rigenera.",
+      "levels": {
+        "base": 10,
+        "per_level": 6
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "scudiero",
+      "name_it": "Scudiero",
+      "name_en": "Shieldbearer Ally",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Scudiero al tuo fianco: attira le bestie vicine e le rallenta.",
+      "levels": {
+        "base": 30,
+        "per_level": 8
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "falconiere",
+      "name_it": "Falconiere",
+      "name_en": "Falconer",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Il falco piomba sulle bestie lontane, una dopo l'altra.",
+      "levels": {
+        "base": 36,
+        "per_level": 14
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "incantatore",
+      "name_it": "Incantatore",
+      "name_en": "Enchanter",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "epica",
+      "description_it": "Richiede la magia: un apprendista che scaglia dardi arcani al tuo fianco.",
+      "levels": {
+        "base": 34,
+        "per_level": 14
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": true,
+      "counters": []
+    },
+    {
+      "id": "balestriere",
+      "name_it": "Balestriere",
+      "name_en": "Crossbowman",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "comune",
+      "description_it": "Balestriere del villaggio: quadrelli pesanti dal falò.",
+      "levels": {
+        "base": 34,
+        "per_level": 13
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "tamburoGuerra",
+      "name_it": "Tamburo di Guerra",
+      "name_en": "War Drum",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Il tamburo scandisce la battaglia: tu e gli alleati colpite più in fretta.",
+      "levels": {
+        "base": 0,
+        "per_level": 10
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "olioBollente",
+      "name_it": "Olio Bollente",
+      "name_en": "Boiling Oil",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Pentoloni d'olio rovesciati sull'orda a ridosso del cuore.",
+      "levels": {
+        "base": 46,
+        "per_level": 18
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": false,
+      "counters": [
+        "wide"
+      ]
+    },
+    {
+      "id": "frecceIncendiarie",
+      "name_it": "Frecce Incendiarie",
+      "name_en": "Fire Arrows",
+      "era": "iron",
+      "era_index": 2,
+      "category": "alleati",
+      "rarity": "rara",
+      "description_it": "Le torri del villaggio tirano frecce infuocate che incendiano le bestie.",
+      "levels": {
+        "base": 6,
+        "per_level": 3
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "cavaliereErrante",
+      "name_it": "Cavaliere Errante",
+      "name_en": "Knight Errant",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "alleati",
+      "rarity": "epica",
+      "description_it": "Un cavaliere senza signore carica l'orda a spadate.",
+      "levels": {
+        "base": 52,
+        "per_level": 20
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "guardiaCuore",
+      "name_it": "Guardia del Cuore",
+      "name_en": "Heart Guard",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "alleati",
+      "rarity": "leggendaria",
+      "description_it": "Il campione degli antenati veglia sul falò: nessuno passa.",
+      "levels": {
+        "base": 68,
+        "per_level": 26
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "cuorePietra",
+      "name_it": "Cuore di Pietra",
+      "name_en": "Stone Heart",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Vita massima del campione aumentata e subito recuperata: più duro della roccia.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "stivali",
+      "name_it": "Stivali di Cuoio",
+      "name_en": "Leather Boots",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "+8% velocità di corsa e scatto che si ricarica più in fretta. Non farti accerchiare.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "falo",
+      "name_it": "Falò Rinvigorito",
+      "name_en": "Kindled Bonfire",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Il fuoco sacro arde più forte: cuore del villaggio e campione si rigenerano.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": [
+        "dig"
+      ]
+    },
+    {
+      "id": "bracciaForti",
+      "name_it": "Braccia Forti",
+      "name_en": "Strong Arms",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Muscoli da fabbro e cacciatore: ogni colpo del campione pesa di più.",
+      "levels": {
+        "base": 0,
+        "per_level": 12
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "occhioLesto",
+      "name_it": "Occhio Lesto",
+      "name_en": "Keen Eye",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Vedi il punto debole prima degli altri: critici più frequenti.",
+      "levels": {
+        "base": 0,
+        "per_level": 6
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "zaino",
+      "name_it": "Zaino Capiente",
+      "name_en": "Roomy Backpack",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Sacca di cuoio enorme: raccogli più Scintille da ogni bestia.",
+      "levels": {
+        "base": 0,
+        "per_level": 20
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fortuna",
+      "name_it": "Fortuna del Giocatore",
+      "name_en": "Gambler Luck",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "La slot ti sorride: jackpot più frequenti.",
+      "levels": {
+        "base": 0,
+        "per_level": 5
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "secondaPossibilita",
+      "name_it": "Seconda Possibilità",
+      "name_en": "Second Chance",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "Un rigiro carta gratis a ogni pausa dell'orda.",
+      "levels": {
+        "base": 0,
+        "per_level": 1
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "passoLeggero",
+      "name_it": "Passo Leggero",
+      "name_en": "Light Step",
+      "era": "stone",
+      "era_index": 0,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Piedi nudi sulla terra: corri più veloce e scatti più spesso.",
+      "levels": {
+        "base": 0,
+        "per_level": 6
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "calamita",
+      "name_it": "Calamita di Scintille",
+      "name_en": "Spark Magnet",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Le Scintille di Conoscenza volano verso di te da molto più lontano.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "pelleDura",
+      "name_it": "Pelle Dura",
+      "name_en": "Tough Hide",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "Armatura di cuoio e bronzo: subisci meno danni da ogni colpo.",
+      "levels": null,
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "sangueCaldo",
+      "name_it": "Sangue Caldo",
+      "name_en": "Warm Blood",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Il sangue degli antenati ti ricuce piano piano.",
+      "levels": {
+        "base": 0,
+        "per_level": 0.9
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "menteLucida",
+      "name_it": "Mente Lucida",
+      "name_en": "Lucid Mind",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "Pensieri chiari in battaglia: scatto e incantesimi si ricaricano prima.",
+      "levels": {
+        "base": 0,
+        "per_level": 12
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "scintilleGemelle",
+      "name_it": "Scintille Gemelle",
+      "name_en": "Twin Sparks",
+      "era": "bronze",
+      "era_index": 1,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "Ogni tanto una Scintilla ne vale due.",
+      "levels": {
+        "base": 0,
+        "per_level": 18
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "cuoreVillaggio",
+      "name_it": "Cuore del Villaggio",
+      "name_en": "Village Heart",
+      "era": "iron",
+      "era_index": 2,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "Il falò diventa un cuore più grande: vita massima del villaggio aumentata.",
+      "levels": {
+        "base": 0,
+        "per_level": 120
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "resistenza",
+      "name_it": "Resistenza",
+      "name_en": "Endurance",
+      "era": "iron",
+      "era_index": 2,
+      "category": "potenziamenti",
+      "rarity": "comune",
+      "description_it": "Fiato lungo e ossa dure: più vita e meno danni subiti.",
+      "levels": {
+        "base": 0,
+        "per_level": 30
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "fervore",
+      "name_it": "Fervore",
+      "name_en": "Fervor",
+      "era": "iron",
+      "era_index": 2,
+      "category": "potenziamenti",
+      "rarity": "rara",
+      "description_it": "La battaglia ti accende: attacchi più rapidi col click.",
+      "levels": {
+        "base": 0,
+        "per_level": 11
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "ecoEre",
+      "name_it": "Eco delle Ere",
+      "name_en": "Echo of Ages",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "potenziamenti",
+      "rarity": "epica",
+      "description_it": "Ogni era superata ti rende più forte: il passato combatte con te.",
+      "levels": {
+        "base": 0,
+        "per_level": 9
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "destinoScritto",
+      "name_it": "Destino Scritto",
+      "name_en": "Written Fate",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "potenziamenti",
+      "rarity": "epica",
+      "description_it": "Le stelle hanno già deciso: jackpot e carte rare molto più frequenti.",
+      "levels": {
+        "base": 0,
+        "per_level": 9
+      },
+      "weapon": null,
+      "damage_type": null,
+      "requires_magic": false,
+      "counters": []
+    },
+    {
+      "id": "cuoreDrago",
+      "name_it": "Cuore di Drago",
+      "name_en": "Dragon Heart",
+      "era": "feudal",
+      "era_index": 3,
+      "category": "potenziamenti",
+      "rarity": "leggendaria",
+      "description_it": "Un cuore antico brucia nel tuo petto: vita enorme, rigenerazione e aura di fuoco.",
+      "levels": {
+        "base": 0,
+        "per_level": 80
+      },
+      "weapon": null,
+      "damage_type": "fire",
+      "requires_magic": false,
+      "counters": []
+    }
+  ]
+}
