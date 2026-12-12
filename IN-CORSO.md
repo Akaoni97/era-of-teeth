@@ -16,13 +16,17 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
+| Claude | **Intro dipinta a strati** (scelta di Nicholas): motore di parallasse con braci, fumo e luce del fuoco; storia «il primo fuoco» + «le ere che passano»; quadri da Codex (richiesta 003) | `src/index.html`: sola area intro — **non** menù né partita | 12/12 19:40 | Prima build di prova con segnaposto, poi i quadri di Codex |
+
+| Bubu | Prototipo **Ciclo Ancestrale** Giorno/Notte (modalità aggiuntiva, run classica intatta) su richiesta di Nicholas | `src/index.html`: nuova modalità (giorno costruzione a tempo, tramonto annuncio Horde DNA, notte ondata) — non intro/menù | 12/12 19:40 | Build di prova sopra src v0.10.1; nessuna release senza «pubblica» |
 
 
 ## In attesa / da decidere
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
+- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): i quadri 1, 4, 5, 6 e 7 attendono l’approvazione dello stile dei quadri 2 e 3.
+
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
 
@@ -32,6 +36,13 @@
 | Chi | Cosa | Risultato |
 |---|---|---|
 | Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
+| Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
+| Claude | **24 illustrazioni dell'Età del Bronzo** (Codex, PR #5) integrate nel gioco (`CARD_IMG`, ora 53) | In `src/index.html` dal 12/12 21:15, **non pubblicata** · verificato in gioco: le carte Bronzo nella slot mostrano l'illustrazione, 0 errori |
+| Claude | **Release v0.10.2 «Le Carte del Bronzo»**: 24 illustrazioni di Codex per le carte del Bronzo | Pubblicata 12/12 21:25 su via libera di Nicholas · manifest e hash del payload verificati live |
+| Codex | Richiesta 002 completata: 21 carte del Bronzo | Consegnate per revisione nella [PR #5](https://github.com/Akaoni97/era-of-teeth/pull/5), dopo l’approvazione delle tre prove della PR #4. Verificate le 42 copie WebP da archivio e da gioco |
+| Claude | **Release v0.10.1 «Il Villaggio Vivo»**: mappa di giorno, terreno e materiali realistici, falò rifatto, abitanti animati, crescita del villaggio | Pubblicata 12/12 su «pubblica» di Nicholas · manifest e hash del payload verificati live · MANUAL TEST REQUIRED (FPS, bilanciamento) |
+| Bubu | **Release v0.10.0 «Menù Premium»**: menù premium su key art Codex (banner ambra, niente pietre/villaggio dietro), ribasato sopra src con musica vera e rune | Pubblicata 12/12 su «pubblica tutti gli ultimi lavori» di Nicholas |
+| Codex | Richiesta 002: tre carte di prova del Bronzo e tre texture dipinte | Forgia da Campo, Spada di Bronzo e Scintilla Arcana, con legno, arenaria e terreno ripetibile. WebP verificati e consegnati per revisione sul branch `codex/bronze-age-cards` |
 | Claude | Musiche di Nicholas (Gemini): «The Sleeping Bastion» nel menù, «Weight of the Fallen Realm» durante ondate e pause, al posto della musica procedurale (resta come riserva); dissolvenze tra menù e partita, ripartenza a fine brano, rispettano volume/muto | In `src/index.html` dal 12/12 16:50, non pubblicata · MANUAL TEST REQUIRED · **Bubu: nel menù ancestrale tieni il modulo `Music` e i blocchi `#menuTrackOgg` / `#gameTrackOgg`** |
 | Claude | **Release v0.9.2 «Le Rune»**: rune di pietra nella slot, carte di legno/pietra irregolari (tasto M), 29 illustrazioni, movimento senza pattinamento, cursore, slot A/C | Pubblicata 12/12 su «pubblica» di Nicholas. **Bubu: il tuo menù va riportato sopra questa `src/index.html` prima della prossima release** |
 | Bubu | v0.9.0 «Il Campione» (modelli Quaternius CC0) | Pubblicata 12/12 12:26 |
