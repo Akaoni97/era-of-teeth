@@ -14,8 +14,8 @@
 | `assets/cards/trappola@game.webp` | Trappola a Spuntoni, copia di gioco | 400 × 300 | 36274 | OpenAI ImageGen | 2026-12-12 | [sheet0](#sheet0) |
 | `assets/cards/magazzino.webp` | Magazzino, archivio | 800 × 600 | 149422 | OpenAI ImageGen | 2026-12-12 | [sheet0](#sheet0) |
 | `assets/cards/magazzino@game.webp` | Magazzino, copia di gioco | 400 × 300 | 35050 | OpenAI ImageGen | 2026-12-12 | [sheet0](#sheet0) |
-| `assets/cards/pozzo.webp` | Pozzo, archivio | 800 × 600 | 137390 | OpenAI ImageGen | 2026-12-12 | [sheet0](#sheet0) |
-| `assets/cards/pozzo@game.webp` | Pozzo, copia di gioco | 400 × 300 | 38168 | OpenAI ImageGen | 2026-12-12 | [sheet0](#sheet0) |
+| `assets/cards/pozzo.webp` | Pozzo, archivio | 800 × 600 | 137964 | OpenAI ImageGen | 2026-12-12 | [pozzo-revisione](#pozzo-revisione) |
+| `assets/cards/pozzo@game.webp` | Pozzo, copia di gioco | 400 × 300 | 37050 | OpenAI ImageGen | 2026-12-12 | [pozzo-revisione](#pozzo-revisione) |
 | `assets/cards/mercato.webp` | Mercato, archivio | 800 × 600 | 140452 | OpenAI ImageGen | 2026-12-12 | [sheet1](#sheet1) |
 | `assets/cards/mercato@game.webp` | Mercato, copia di gioco | 400 × 300 | 35574 | OpenAI ImageGen | 2026-12-12 | [sheet1](#sheet1) |
 | `assets/cards/clavaFuoco.webp` | Clava Fiammeggiante, archivio | 800 × 600 | 100940 | OpenAI ImageGen | 2026-12-12 | [sheet1](#sheet1) |
@@ -42,8 +42,8 @@
 | `assets/cards/vedetta@game.webp` | Vedetta, copia di gioco | 400 × 300 | 36788 | OpenAI ImageGen | 2026-12-12 | [sheet3](#sheet3) |
 | `assets/cards/trappolaRete.webp` | Trappola a Rete, archivio | 800 × 600 | 156174 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
 | `assets/cards/trappolaRete@game.webp` | Trappola a Rete, copia di gioco | 400 × 300 | 39490 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
-| `assets/cards/barricata.webp` | Barricata, archivio | 800 × 600 | 123960 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
-| `assets/cards/barricata@game.webp` | Barricata, copia di gioco | 400 × 300 | 37478 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
+| `assets/cards/barricata.webp` | Barricata, archivio | 800 × 600 | 151470 | OpenAI ImageGen | 2026-12-12 | [barricata-revisione](#barricata-revisione) |
+| `assets/cards/barricata@game.webp` | Barricata, copia di gioco | 400 × 300 | 39496 | OpenAI ImageGen | 2026-12-12 | [barricata-revisione](#barricata-revisione) |
 | `assets/cards/cuorePietra.webp` | Cuore di Pietra, archivio | 800 × 600 | 152114 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
 | `assets/cards/cuorePietra@game.webp` | Cuore di Pietra, copia di gioco | 400 × 300 | 36304 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
 | `assets/cards/stivali.webp` | Stivali di Cuoio, archivio | 800 × 600 | 123370 | OpenAI ImageGen | 2026-12-12 | [sheet4](#sheet4) |
@@ -61,11 +61,11 @@
 | `assets/cards/passoLeggero.webp` | Passo Leggero, archivio | 800 × 600 | 111840 | OpenAI ImageGen | 2026-12-12 | [passoLeggero](#passoLeggero) |
 | `assets/cards/passoLeggero@game.webp` | Passo Leggero, copia di gioco | 400 × 300 | 29408 | OpenAI ImageGen | 2026-12-12 | [passoLeggero](#passoLeggero) |
 | `assets/keyart/launch-landscape.webp` | Key art orizzontale, senza titolo | 1920 × 1080 | 600704 | OpenAI ImageGen | 2026-12-12 | [key_land](#key_land) |
-| `assets/keyart/launch-landscape-title.webp` | Key art orizzontale, con titolo | 1920 × 1080 | 573506 | OpenAI ImageGen | 2026-12-12 | [key_land](#key_land) |
+| `assets/keyart/launch-landscape-title.webp` | Key art orizzontale, con titolo | 1920 × 1080 | 551102 | OpenAI ImageGen | 2026-12-12 | [key-land-titolo-revisione](#key-land-titolo-revisione) |
 | `assets/keyart/launch-portrait.webp` | Key art TikTok verticale, senza titolo | 1080 × 1920 | 697978 | OpenAI ImageGen | 2026-12-12 | [key_portrait](#key_portrait) |
-| `assets/keyart/launch-portrait-title.webp` | Key art TikTok verticale, con titolo | 1080 × 1920 | 680978 | OpenAI ImageGen | 2026-12-12 | [key_portrait](#key_portrait) |
+| `assets/keyart/launch-portrait-title.webp` | Key art TikTok verticale, con titolo | 1080 × 1920 | 655072 | OpenAI ImageGen | 2026-12-12 | [key-portrait-titolo-revisione](#key-portrait-titolo-revisione) |
 | `assets/keyart/launch-itch.webp` | Key art itch.io, senza titolo | 630 × 500 | 130252 | OpenAI ImageGen | 2026-12-12 | [key_itch](#key_itch) |
-| `assets/keyart/launch-itch-title.webp` | Key art itch.io, con titolo | 630 × 500 | 133760 | OpenAI ImageGen | 2026-12-12 | [key_itch](#key_itch) |
+| `assets/keyart/launch-itch-title.webp` | Key art itch.io, con titolo | 630 × 500 | 130266 | OpenAI ImageGen | 2026-12-12 | [key-itch-titolo-revisione](#key-itch-titolo-revisione) |
 
 ## Prompt di generazione
 
@@ -132,3 +132,23 @@ Tall 9:16 portrait composition, full-bleed. Launch key visual for ERA OF TEETH, 
 ### key_itch
 
 Near-square horizontal 63:50 composition, full-bleed, strong cover art recognizable as a thumbnail. Launch key visual for ERA OF TEETH, original historical survivors game. Art only, absolutely no lettering, title, logo, symbols resembling writing, or typography. All ages are grounded historical visual layers of the same valley across time. Center of story: a determined adult Stone Age champion stands in three-quarter view with visible amber eyes, distinctive crown crest of long ivory fangs, one clearly visible vivid diagonal red scar on face, asymmetric worn hide cloak over their LEFT shoulder. Below and beside the champion the golden sacred bonfire is the surviving heart of a small Stone Age settlement. At distant edge one unmistakable large Stone Age apex wolf silhouette, the only wolf, never attacking, no blood. In atmospheric back layers, show progressive transformations suggested by subtle bronze forge glow with teal, iron silhouette in cold blue, and a distant feudal stone keep with subdued red banners; restrained and secondary. Enemy pressure suggested by dark silhouettes at the valley rim with no battle or bodies. Bold graphic hand-painted planes and visible dry-brush marks, cinematic grouping, quality indie PC launch poster, close to the approved card palette of ochre, bone ivory and deep pine with layer-specific accents. Intentionally clean shaded area for later professional typography, unified composition, silhouettes sharp and collectible. No modern objects, neon, existing IP, or lettering. Champion's face and crest central slightly above midpoint, fire to one side along lower third, top fifth kept dark and clear for title, side accents minimal.
+
+### barricata-revisione
+
+Edit this 4:3 Stone Age game illustration. Keep the existing dark olive craggy hills, luminous amber sunset, earthy palette, warm raking light, and the same stylized angular gouache brushwork. Remove the wooden cart assembly and wheel completely. Replace that entire assembly with an irregular compact obstruction of fallen rough trunks, sharply broken branches and several weathered pointed stakes leaning outward, with a few angular stones and one subtle fiber binding. Show an improvised Stone Age obstacle in the same scene, centered and immediately recognizable at small card size. A faint amber glow beyond the obstruction can hint at the village hearth, secondary to the timber. Keep the lower-right 40 percent of width and bottom 12 percent of height quiet ground; no identifying details in that corner. No circle implying a wheel, no cart, no machines or metal, no villagers, no text or borders. Preserve the atmosphere and landscape of the source.
+
+### pozzo-revisione
+
+Local object replacement in this 4:3 Stone Age game illustration. Match the input's painterly angular shapes and visible gouache strokes. Preserve the exact existing well, ring of stones, dark blue-green water, grass and ochre ground, original framing, and draped braided fiber rope. Change only the wooden stave bucket with rings on the right: remove it completely and replace it with a single handmade warm reddish-brown terracotta water vessel with a broad rounded belly, small open mouth and one clearly readable loop of the existing fiber cord around its short neck. A slight shift upward and left, still just outside the well, keeps the vessel above the bottom 12 percent of the image, leaving the bottom-right corner as quiet ground. Matte irregular baked clay, one unified clay vessel, no bands, parts, metal, staves or wood. Keep all other elements stable. No added text or border.
+
+### key-land-titolo-revisione
+
+Illustrazione e titolo dal master già approvato. Prompt di composizione del master in [key_land](#key_land). Indicazione per il lettering della revisione: aggiungere la dicitura esatta “Evolve or be eaten.” sotto “ERA OF TEETH”, in corpo ridotto, Playfair Display Bold Italic, avorio con ombra scura. Composizione tipografica applicata dopo la generazione.
+
+### key-portrait-titolo-revisione
+
+Illustrazione e titolo dal master già approvato. Prompt di composizione del master in [key_portrait](#key_portrait). Indicazione per il lettering della revisione: aggiungere la dicitura esatta “Evolve or be eaten.” sotto “ERA OF TEETH”, in corpo ridotto, Playfair Display Bold Italic, avorio con ombra scura. Composizione tipografica applicata dopo la generazione.
+
+### key-itch-titolo-revisione
+
+Illustrazione e titolo dal master già approvato. Prompt di composizione del master in [key_itch](#key_itch). Indicazione per il lettering della revisione: aggiungere la dicitura esatta “Evolve or be eaten.” sotto “ERA OF TEETH”, in corpo ridotto, Playfair Display Bold Italic, avorio con ombra scura. Composizione tipografica applicata dopo la generazione.
