@@ -1,0 +1,50 @@
+# ERA OF TEETH — Guida per Claude (e per chiunque lavori su questa repo)
+
+Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), sviluppato con l'assistente **Bubu** (Muse). Se sei Claude e Nicholas ti ha chiesto di lavorare qui — ricerche, analisi, proposte, codice — questa guida ti dice cos'è il gioco, come è fatto, cosa non devi rompere e come si collabora senza pestarsi i piedi.
+
+## Il gioco in una frase
+
+**ERA OF TEETH** — *Evolve or be eaten.* Un survivors game PC-first in cui difendi un villaggio che evolve attraverso **4 ere storiche vere** (Età della Pietra → Bronzo → Ferro → Feudale) mentre **l'orda impara come giochi e si evolve per fermarti** (sistema **Horde DNA**). Se spammi fuoco, l'orda sviluppa la Pelle di Cenere e diventa immune; se usi armi ad area, arriva in formazione larga con portascudo; se campeggi, i Fossori attaccano gli edifici. Ogni mutazione è annunciata e la contromossa è sempre garantita alla scelta successiva.
+
+## Stato attuale (12 dicembre 2026)
+
+- **v0.8.0 live** sul canale di aggiornamento GitHub (vedi sotto): combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago (carta Scintilla Arcana → 20 incantesimi, Mana), roster di **100 carte** in 5 categorie da 20 (Edifici, Armi, Magie, Alleati e Difese, Potenziamenti), run a **12 ondate** con pause per costruire, Slot delle Scoperte con sinergie e pity, posizionamento edifici libero con abitanti che costruiscono in fasi, respawn protetto, nemici leggibili per era, cambio era cinematografico, intro e menù materiale, 40 effetti audio CC0 incorporati, numeri di danno flottanti.
+- Sito ufficiale con gioco incorporato giocabile e 4 lingue (IT/EN/FR/ES): https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
+- In valutazione: asset 3D CC0 (KayKit vs Quaternius) per campione iconico e nemici — prototipo comparativo in corso, decisione di Nicholas dopo screenshot.
+- Obiettivo proposto: lancio pubblico **venerdì 18 dicembre 2026** (riserva 26 dicembre) solo se passano 6 cancelli di qualità (divertimento primi 3 minuti, mutazione Horde DNA capita al volo, FPS stabili a ondata piena, audio equilibrato, zero blocchi in una run intera, prima impressione che regge lo sguardo di uno sconosciuto). Social bilingui: **inglese primario, italiano secondario** (TikTok motore, Reels/Shorts moltiplicatori, Discord casa, sito+itch.io destinazione).
+
+## Come è fatto (architettura)
+
+- Il gioco è **un unico file HTML** (Three.js/WebGL, audio incorporato base64) servito come payload: `update/payload/index.html`. Il manifest `update/version.json` dichiara versione, URL, SHA-256 e dimensione.
+- L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release le pubblica Bubu con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub).
+- `content/*.json` contiene i dati di design (scoperte, nemici, ere, regole Horde DNA) — è la fonte leggibile per proposte e bilanciamento. `tools/simulate.mjs` è il harness di bilanciamento. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
+
+## Leggi di design (decisioni di Nicholas: non negoziabili)
+
+1. **Ere storiche vere**, niente Neon/fantascienza: Pietra (fuoco, Apex Lupo di Pietra), Bronzo (forgia, Toro di Bronzo), Ferro (acciaio/balestre, Cinghiale di Ferro), Feudale (castello, archibugio primitivo, Cavaliere Nero).
+2. **Danno subito inequivocabile**: numeri flottanti a ogni colpo, sempre.
+3. **Grafica matura e materica**: niente forme semplici, niente cartoon, niente horror. Texture e illustrazioni dettagliate e realistiche; carte come oggetti preziosi.
+4. **Campione iconico** con firma visiva costante in ogni era: cresta di zanne, cicatrice rossa diagonale, mantello asimmetrico sulla spalla sinistra, occhi ambra. Percorso mago: cresta con runa ambra.
+5. **Nemici leggibili** con siluette distinte per tipo; l'unico lupo è l'Apex Lupo di Pietra.
+6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
+7. **Horde DNA leale**: mutazioni sempre annunciate, contromossa sempre garantita, niente resistenze doppie impilate. La fortuna (slot) aiuta ma non sostituisce il lavoro né salta le ere.
+8. **Il giocatore decide dove costruire**; edifici con ingombro e respiro, abitanti che costruiscono in fasi visibili.
+9. **Si esce solo con un prototipo ben fatto**, poi aggiornamenti pubblici progressivi. Niente lancio "perché è la data".
+
+## Come si collabora (ruoli)
+
+- **Nicholas** decide: direzione, design, playtest sul suo PC, approvazioni (pubblicazioni, account, spese). Il suo giudizio visivo e i suoi screenshot valgono più di qualsiasi test automatico.
+- **Bubu** (Muse) costruisce le versioni del gioco, pubblica sul canale GitHub e sul sito, verifica live, prepara materiali di lancio.
+- **Claude** (tu, se stai leggendo): ricerche, analisi, proposte di design/bilanciamento, revisione di testi e dati, idee di contenuti. Lavora su branch o in documenti di proposta (`docs/proposte/`), **non pubblicare release e non modificare `update/`**: se proponi codice, lascia che Nicholas e Bubu lo integrino e lo verifichino in una run vera prima che arrivi ai giocatori.
+- Ogni proposta deve dire: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas.
+- Licenze: solo asset CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
+
+## Contesto umano (perché conta)
+
+Nicholas sta costruendo questo gioco la sera, dopo il lavoro da dipendente, con l'obiettivo di trasformare la creazione di giochi con l'IA nel suo lavoro primario e guadagnare libertà di scelta. ERA OF TEETH è il primo progetto pubblico di questo percorso: riconoscimento, community ed eventuale entrata economica servono a quella transizione. Sii onesto su tempi e rischi, concreto nelle proposte, e tratta il suo tempo serale come la risorsa più scarsa: preparati, riassumi, proponi opzioni pronte da giudicare.
+
+## Link utili
+
+- Repo: https://github.com/Akaoni97/era-of-teeth
+- Manifest live: https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/version.json
+- Sito: https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
