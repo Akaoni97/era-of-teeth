@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Intro dipinta a strati**: motore pronto (strati in parallasse, scintille, luce del fuoco, braci, fumo, bande cinema); usa i 2 quadri di Nicholas «notte» e «tramonto delle ere» (`assets/intro/`) | `src/index.html`: sola area intro — **non** menù né partita | 12/12 19:40 | Build di prova inviata a Nicholas; in `src` dopo il suo ok |
 
 | Bubu | Prototipo **Ciclo Ancestrale** Giorno/Notte (modalità aggiuntiva, run classica intatta) su richiesta di Nicholas | `src/index.html`: nuova modalità (giorno costruzione a tempo, tramonto annuncio Horde DNA, notte ondata) — non intro/menù | 12/12 19:40 | Build di prova sopra src v0.10.1; nessuna release senza «pubblica» |
 
@@ -35,6 +34,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.10.3 «Il Fuoco Eterno»**: intro dipinta a strati sui quadri di Nicholas, audio dal primo tasto, testi IT/EN/FR/ES secondo la lingua del sistema | Pubblicata 12/12 22:20 · verificata live · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
 | Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
 | Claude | **24 illustrazioni dell'Età del Bronzo** (Codex, PR #5) integrate nel gioco (`CARD_IMG`, ora 53) | In `src/index.html` dal 12/12 21:15, **non pubblicata** · verificato in gioco: le carte Bronzo nella slot mostrano l'illustrazione, 0 errori |
