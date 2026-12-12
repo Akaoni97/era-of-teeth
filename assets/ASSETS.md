@@ -334,3 +334,11 @@ Create a full-bleed 16:9 wide landscape establishing shot for the ORIGINAL PC ga
 **Prompt del fondale di raccordo**
 
 Studio cleanup of the supplied 16:9 dawn painting. Keep the sky colors, EXACT hill contour and forest placement, horizon, camera, and composition with identical alignment. Remove every near subject: the isolated tree at right INCLUDING branches and trunk, both tents, all people, campfire and smoke, near boulders and large foreground tufts. Paint only the revealed empty dirt, soft grasses and distant forest and sky behind them, seamless gouache that matches the original painted scene; preserve the EXACT pixels and framing wherever possible in untouched areas. No new objects, no text, no borders. This is a clean background plate for separating foreground and midground from the original scene.
+
+## Intro dipinta (12/12/2026)
+
+| File | Uso | Dimensioni | Modello | Data | Prompt |
+|---|---|---|---|---|---|
+| `assets/intro/originale-notte-quattro-ere.png` («Quattro ere attorno al fuoco eterno») | Intro, quadro 1: la notte del primo fuoco | 1672×941 | Generata da Nicholas con ChatGPT (immagini OpenAI) | 12/12/2026 | *Da fornire da Nicholas* |
+| `assets/intro/originale-tramonto-ere.png` | Intro, quadro 2: le quattro ere intorno al fuoco al tramonto | 1672×941 | Generata da Nicholas con ChatGPT (immagini OpenAI) | 12/12/2026 | *Da fornire da Nicholas* |
+| `assets/intro/notte_{cielo,terra,primo,completo}.webp`, `assets/intro/tramonto_{cielo,terra,primo,completo}.webp` | Strati per la parallasse (cielo / terra / primo piano), ricavati da Claude dagli originali: maschere a mano e ricostruzione delle parti nascoste | 1672×941 | Derivati degli originali | 12/12/2026 | — |
