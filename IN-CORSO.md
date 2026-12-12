@@ -12,7 +12,8 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | Stile delle carte: cornice di **legno** o **tessera di pietra** (richiesta di Nicholas), due varianti da confrontare nel gioco | `src/index.html`: solo CSS delle carte (`.card`, `#lvlPanel`), in fondo al foglio di stile | 12/12 14:45 | Nessuna modifica al menù (lo sta facendo Bubu) |
+| Claude | Stile delle carte: cornice di **legno** o **tessera di pietra** (richiesta di Nicholas), pezzi irregolari, build di prova inviata, in attesa della scelta del materiale | `src/index.html`: solo CSS delle carte (`.card`, `#lvlPanel`), in fondo al foglio di stile | 12/12 14:45 | Nessuna modifica al menù (lo sta facendo Bubu) |
+| Claude | Slot: rulli sostituiti da **rune di pietra che girano** (prismi 3D, una runa per categoria, si accendono quando si fermano) | `src/index.html`: solo slot (`spinSlot`, `setReelsIdle`, CSS `.reel`) | 12/12 16:05 | Nessuna modifica al menù (Bubu) |
 | Bubu | Menù ancestrale: rifare il menù principale a schede materiali (pelle/ossa/pietra) con animazioni fra schede, su richiesta di Nicholas | `src/index.html` (solo area menù) | 12/12 14:24 | Base confermata: `src/index.html` = v0.9.0 + modifiche approvate; build di prova pronta (7.154.310 byte, badge v0.9.0) in attesa del giudizio di Nicholas; nessuna release senza «pubblica» |
 
 ## In attesa / da decidere
