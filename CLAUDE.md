@@ -16,7 +16,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 ## Come è fatto (architettura)
 
 - Il gioco è **un unico file HTML** (Three.js/WebGL, audio incorporato base64) servito come payload: `update/payload/index.html`. Il manifest `update/version.json` dichiara versione, URL, SHA-256 e dimensione.
-- L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release le pubblica Bubu con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub).
+- L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release si pubblicano solo con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub). Possono pubblicarle Bubu o Claude, sempre e solo dopo il via libera di Nicholas (vedi "Come si collabora").
 - `content/*.json` contiene i dati di design (scoperte, nemici, ere, regole Horde DNA) — è la fonte leggibile per proposte e bilanciamento. `tools/simulate.mjs` è il harness di bilanciamento. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
 
 ## Leggi di design (decisioni di Nicholas: non negoziabili)
@@ -29,15 +29,26 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
 7. **Horde DNA leale**: mutazioni sempre annunciate, contromossa sempre garantita, niente resistenze doppie impilate. La fortuna (slot) aiuta ma non sostituisce il lavoro né salta le ere.
 8. **Il giocatore decide dove costruire**; edifici con ingombro e respiro, abitanti che costruiscono in fasi visibili.
-9. **Si esce solo con un prototipo ben fatto**, poi aggiornamenti pubblici progressivi. Niente lancio "perché è la data".
+9. **Si esce ## Come si collabora (ruoli)
 
-## Come si collabora (ruoli)
+*Regole aggiornate il 12/12/2026 su decisione di Nicholas.*
 
 - **Nicholas** decide: direzione, design, playtest sul suo PC, approvazioni (pubblicazioni, account, spese). Il suo giudizio visivo e i suoi screenshot valgono più di qualsiasi test automatico.
 - **Bubu** (Muse) costruisce le versioni del gioco, pubblica sul canale GitHub e sul sito, verifica live, prepara materiali di lancio.
-- **Claude** (tu, se stai leggendo): ricerche, analisi, proposte di design/bilanciamento, revisione di testi e dati, idee di contenuti. Lavora su branch o in documenti di proposta (`docs/proposte/`), **non pubblicare release e non modificare `update/`**: se proponi codice, lascia che Nicholas e Bubu lo integrino e lo verifichino in una run vera prima che arrivi ai giocatori.
-- Ogni proposta deve dire: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas.
-- Licenze: solo asset CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
+- **Claude** ha accesso in scrittura alla repo: ricerche, analisi, proposte di design/bilanciamento, revisione di testi e dati, idee di contenuti, **e anche codice del gioco e release**. Può fare push direttamente su `main` e pubblicare release con `tools/publish-update.mjs`.
+
+### Regole per tutti (Bubu e Claude)
+
+1. **Nessuna release senza il via libera di Nicholas.** Chi pubblica prepara prima una build di prova, Nicholas la gioca sul suo PC e dice "pubblica": solo allora si pubblica. Dopo la pubblicazione si fa sempre la verifica live (manifest + hash del payload scaricato da GitHub).
+2. **Un solo sorgente.** Il sorgente del gioco vive in questa repo ed è l'unica fonte: chi modifica il gioco lo fa qui, e le release si costruiscono sempre dalla repo, mai da copie locali. *(Da completare: Bubu deve caricare il sorgente; finché non c'è, le modifiche al gioco passano da Bubu.)*
+3. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
+4. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".
+5. **Mai sovrascrivere il lavoro dell'altro:** se un commit rompe qualcosa o va in conflitto, ci si ferma e si avvisa Nicholas.
+6. Modifiche di design grandi o da valutare passano prima da un documento in `docs/proposte/` con stato (PROPOSTA / APPROVATA / IN ATTESA).
+7. Ogni proposta dice: cosa cambia per il giocatore, perché è meglio, cosa rischia di rompere, come si verifica. Distingui sempre verificato / stimato / da confermare sul PC di Nicholas (MANUAL TEST REQUIRED).
+8. Licenze: solo asset CC0 o CC-BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
+
+BY con credito verificato sulla pagina ufficiale; mai asset di provenienza incerta. Conserva i file LICENSE.
 
 ## Contesto umano (perché conta)
 
