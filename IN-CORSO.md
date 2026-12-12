@@ -18,7 +18,7 @@
 
 ## In attesa / da decidere
 
-- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): 7 quadri dipinti a strati per l'intro (prima solo i quadri 2 e 3).
+- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): i quadri 1, 4, 5, 6 e 7 attendono l’approvazione dello stile dei quadri 2 e 3.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
@@ -26,6 +26,8 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
+| Claude | **24 illustrazioni dell'Età del Bronzo** (Codex, PR #5) integrate nel gioco (`CARD_IMG`, ora 53) | In `src/index.html` dal 12/12 21:15, **non pubblicata** · verificato in gioco: le carte Bronzo nella slot mostrano l'illustrazione, 0 errori |
 | Claude | **Release v0.10.2 «Le Carte del Bronzo»**: 24 illustrazioni di Codex per le carte del Bronzo | Pubblicata 12/12 21:25 su via libera di Nicholas · manifest e hash del payload verificati live |
 | Codex | Richiesta 002 completata: 21 carte del Bronzo | Consegnate per revisione nella [PR #5](https://github.com/Akaoni97/era-of-teeth/pull/5), dopo l’approvazione delle tre prove della PR #4. Verificate le 42 copie WebP da archivio e da gioco |
 | Claude | **Release v0.10.1 «Il Villaggio Vivo»**: mappa di giorno, terreno e materiali realistici, falò rifatto, abitanti animati, crescita del villaggio | Pubblicata 12/12 su «pubblica» di Nicholas · manifest e hash del payload verificati live · MANUAL TEST REQUIRED (FPS, bilanciamento) |
