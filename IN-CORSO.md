@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | **Brief carte Reliquia** (scelta Nicholas 13/12: illustrazioni ok, layout esterno troppo cartoon): proposta layout + richiesta Codex 006 cornici materiale per era | `docs/proposte/2026-12-13-carte-reliquia.md`, `docs/richieste/codex-006-cornici-carte.md` | 13/12 19:54 | src/index.html non toccato; Claude layout/integrazione, Codex cornici |
 | Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
@@ -27,6 +26,8 @@
 
 
 
+- **Carte Reliquia + Codex richiesta 006 cornici** (`docs/proposte/2026-12-13-carte-reliquia.md`, `docs/richieste/codex-006-cornici-carte.md`): decisione Nicholas 13/12 «Reliquia: cornice materiale per era» (illustrazioni ok, layout esterno troppo cartoon). Codex: 3 prove cornici Pietra/Bronzo/Feudale, ok Nicholas prima di Ferro/rarità/serie; Claude: layout e integrazione dopo le prove.
+
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
 
@@ -35,6 +36,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.7 «La Slot che Gira»** (playtest di Nicholas): Slot delle Scoperte che non girava riparata (stato azzerato a ogni pausa e alba del Ciclo, timer del giro tracciati, rune animate anche al primo giro); suono di selezione del menù principale in pietra e legno, discreto anche scorrendo veloce | Pubblicata 13/12, verificata live (manifest + sha256). Test automatici OK in run classica e Ciclo Ancestrale; **MANUAL TEST REQUIRED** sul PC di Nicholas (giro della slot e suono del menù) |
 | Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
