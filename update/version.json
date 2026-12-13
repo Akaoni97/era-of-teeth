@@ -1,12 +1,12 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "released": "2026-12-13",
-  "notes": "Le Mura: muri, cancello ed edifici ora fermano l'orda, che li assalta e li fa crollare. Muri a tratto trascinato (clic inizio, clic fine). Il cancello lascia passare te e gli abitanti ma è il punto debole dell'assedio. L'orda cerca varchi e cancello; i Fossori scavano sotto, l'Apex sfonda. Gli abitanti riparano in pausa e di giorno.",
+  "notes": "L'Orda Bestiale: via i mostri fantasy, l'orda è fatta di bestie vere animate in 3D. Lupi e husky scuri, volpi che si dividono in cuccioli, serpenti che sputano, tori con scudo e zanne, orsi e cervi, ratti scavatori e l'Orso Alfa come mini-boss nelle ondate forti. Occhi rossi, tinte d'era e Pelle di Cenere su tutte.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "a919ba6ff52df1f4e857b73fdb16772bb32af9184765ea417ccba156225c95e1",
-      "size": 20635501
+      "sha256": "fa8cbb125e861b2155e5cae3cb2da0134d77176cdd7f284d16b461130b666516",
+      "size": 21930728
     }
   }
 }
