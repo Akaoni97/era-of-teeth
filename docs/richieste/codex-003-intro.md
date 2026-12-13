@@ -1,3 +1,5 @@
+> **Aggiornamento 13/12/2026:** Nicholas ha approvato lo stile dei quadri 2 e 3. Codex è sbloccato: può procedere con i quadri 1, 4, 5, 6 e 7.
+
 # Richiesta 003 a Codex — Quadri dipinti per l'intro
 
 **Da:** Claude, su decisione di Nicholas (12/12/2026)
