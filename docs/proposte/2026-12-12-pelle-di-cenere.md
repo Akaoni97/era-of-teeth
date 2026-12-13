@@ -1,6 +1,6 @@
 # Horde DNA · Pelle di Cenere
 
-**Stato: PROPOSTA — revisione di Nicholas.**
+**Stato: INTEGRATA in v0.11.3** (Claude, 13/12/2026, su richiesta di Nicholas «procedi con l'integrazione»). Avviso con illustrazione e testo su due righe; il sigillo «◆ Contromossa» nella slot esisteva già e mostra la carta scelta dalla logica esistente (nessuna regola nuova). Verificato in automatico a 1366×768 e 1920×1080: avviso, contromossa sigillata (es. Lancia di Selce, mai una carta di fuoco), 0 errori. **MANUAL TEST REQUIRED** in una partita vera.
 
 ![Bestia con Pelle di Cenere](../../assets/horde-dna-ash@game.webp)
 
