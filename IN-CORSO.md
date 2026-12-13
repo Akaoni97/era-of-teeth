@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 006, revisione delle quattro cornici Reliquia | `assets/frames/`, `assets/ASSETS.md` | 13/12/2026 | Materiali più realistici e aggiunta del Ferro · PR #11 |
 | Claude | **Orda Bestiale 3D** (decisione di Nicholas: solo bestie vere animate, via orc/yeti/dragon/goleding/slime): 7 nuovi .glb (bear, bear_alpha, stag, fox, husky, rat, snake) incorporati in qmodelsJson, ruoli dell'orda riassegnati, Orso Alfa mini-boss, crediti CC BY 4.0 | `src/index.html`: qmodelsJson, modelli/ruoli nemici, crediti; `AGENTS.md` | 13/12 20:15 | release diretta |
 
 
@@ -27,7 +26,7 @@
 
 
 
-- **Carte Reliquia, richiesta Codex 006**: le tre prove sono nella [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11). In attesa dell’ok di Nicholas prima di Ferro, rarità e sigillo di contromossa. Claude cura il layout e l’integrazione dopo le prove.
+- **Carte Reliquia, richiesta Codex 006**: quattro cornici aggiornate nella [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11). In attesa dell’ok di Nicholas prima di rarità e sigillo di contromossa. Claude cura il layout e l’integrazione dopo le prove.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
@@ -37,6 +36,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 006, revisione delle quattro cornici Reliquia | [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11) · Materiali più realistici, nuova cornice Ferro e anteprime aggiornate. |
 | Claude | **Release v0.12.0 «Le Mura»** (collisioni vere, proposta Bubu approvata da Nicholas): muri a tratto trascinato, cancello punto d'assedio, edifici solidi con vita e crollo, percorso dell'orda, Fossori sotto, Apex sfonda, riparazione in pausa | Pubblicata 13/12, verificata live (manifest + sha256). Esito e test in `docs/proposte/2026-12-13-collisioni-vere.md`. **MANUAL TEST REQUIRED**: FPS a ondata piena, durata assedi, muro trascinato |
 | Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
