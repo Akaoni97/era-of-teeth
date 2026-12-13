@@ -1,12 +1,12 @@
 {
-  "version": "0.13.1",
+  "version": "0.13.2",
   "released": "2026-12-13",
-  "notes": "Le Reliquie del Ferro: carte con cornici Reliquia per era e 26 nuove illustrazioni dell'Età del Ferro; le bestie camminano, corrono o restano ferme secondo la velocità vera, con curve morbide; nuovo suono dei colpi, sordo e pesante.",
+  "notes": "Le Cento Carte: le 21 illustrazioni dell'Età Feudale, ora tutte e 100 le carte hanno il loro quadro.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "7950f2d9a2560f41607be6041411e6a86696d01542c721107a514d5a4e09ca87",
-      "size": 23074621
+      "sha256": "8b708f0fa530f38737512304375c54688beff186e7196ae4fb982673e8959875",
+      "size": 24041056
     }
   }
 }
