@@ -16,10 +16,12 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | Design **Orda bestiale** (ogni ruolo una bestia) + richiesta Codex 005 prove | `docs/richieste/codex-005-orda-bestiale.md`, NON src/index.html | 13/12 | Scelta Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia»; codice gioco solo Claude |
+| Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 
 
 ## In attesa / da decidere
+
+- **Codex — richiesta 005 Orda bestiale** (`docs/richieste/codex-005-orda-bestiale.md`): 3 prove (Corridore lupo, Bruto orso, Portascudo cinghiale + Corridore Pelle di Cenere) in attesa; ok di Nicholas prima delle altre tre bestie e delle varianti per era. Decisione Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia» (supera «unico lupo Apex»).
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
