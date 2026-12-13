@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Intro con i 7 quadri di Codex** (selce, fiamma, pietra, bronzo, ferro, feudale, campione) a parallasse su 4 strati, luce del fuoco e braci; controllo del peso del payload; release | `src/index.html`: sola area intro | 13/12 18:10 | |
 
 
 
@@ -33,6 +32,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.11.5 «I Sette Quadri»**: intro con i 7 quadri di Codex a 4 strati in parallasse (selce → fiamma → 4 ere in dissolvenza → campione con stemma), scintille, luce del fuoco, braci e fumo; intro breve = campione e stemma; i 2 quadri di Nicholas restano in `assets/intro/` ma escono dal payload | Pubblicata 13/12 · strati ricompressi a 1920×1080 (28 strati = 1,8 MB) · payload 20,6 MB (prima 18,8) · verificati tutti i momenti, IT/EN, intro breve, arrivo nel menù, 0 errori · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | **Richiesta 003 completa**: cinque quadri finali dell'intro (Selce, Bronzo, Ferro, Feudale, Campione) con quattro piani, compositi e punti degli effetti | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) unita su main il 13/12 · tutti e 7 i quadri in `assets/intro/` |
 | Claude | **Release v0.11.4 «Le Icone»**: le 7 icone dipinte di Codex (PR #7) nel menù principale a 40 px al posto degli SVG; etichetta Ciclo Ancestrale accorciata a «12 NOTTI» (si sovrapponeva al titolo) | Pubblicata 13/12 · verificato a 1920×1080 e 1366×768: 7 icone caricate, 40×40 px, 0 errori |
 | Codex | Richiesta 004, icone del menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · Sette WebP trasparenti 128×128, anteprima in menù a 40 px. |
