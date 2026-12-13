@@ -1,12 +1,12 @@
 {
-  "version": "0.13.0",
+  "version": "0.13.1",
   "released": "2026-12-13",
-  "notes": "L'Orda Bestiale: via i mostri fantasy, l'orda è fatta di bestie vere animate in 3D. Lupi e husky scuri, volpi che si dividono in cuccioli, serpenti che sputano, tori con scudo e zanne, orsi e cervi, ratti scavatori e l'Orso Alfa come mini-boss nelle ondate forti. Occhi rossi, tinte d'era e Pelle di Cenere su tutte.",
+  "notes": "Le Reliquie del Ferro: carte con cornici Reliquia per era e 26 nuove illustrazioni dell'Età del Ferro; le bestie camminano, corrono o restano ferme secondo la velocità vera, con curve morbide; nuovo suono dei colpi, sordo e pesante.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "fa8cbb125e861b2155e5cae3cb2da0134d77176cdd7f284d16b461130b666516",
-      "size": 21930728
+      "sha256": "7950f2d9a2560f41607be6041411e6a86696d01542c721107a514d5a4e09ca87",
+      "size": 23074621
     }
   }
 }
