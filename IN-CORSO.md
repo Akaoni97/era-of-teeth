@@ -23,7 +23,6 @@
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
-- **Codex — richiesta 004** (`docs/richieste/codex-004-icone-menu.md`): icone menù principale, 3 prove (GIOCA, Codex, Opzioni) a dimensione reale 26/30 px in attesa dell'ok di Nicholas prima delle altre 4. Decisione Nicholas 13/12: «Brief icone a Codex».
 - **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): stile dei quadri 2 e 3 **approvato da Nicholas il 13/12**: Codex può procedere con i quadri 1, 4, 5, 6 e 7.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
@@ -34,6 +33,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 004, icone del menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · Sette WebP trasparenti 128×128, anteprima in menù a 40 px. |
 | Claude | **Release v0.11.3 «Pelle di Cenere»**: avviso Horde DNA con l'illustrazione di Codex e testo su due righe; illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | Pubblicata 13/12 · verificata live e in automatico a 1366×768 e 1920×1080 · MANUAL TEST REQUIRED in partita |
 | Bubu | **Icona .exe stemma v0.11.2**: app Windows ripacchettata con `assets/brand/icona.ico` (7/7 icone RT_ICON verificate), payload live v0.11.2 hash verificato, config 0.11.2 | Zip aggiornato 13/12 · MANUAL TEST REQUIRED (avvio/icona sul PC di Nicholas; cache icone Explorer possibile) |
 | Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
