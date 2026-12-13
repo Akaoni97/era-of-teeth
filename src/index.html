@@ -2136,7 +2136,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.11.6 «La Terra Dipinta»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.11.7 «La Slot che Gira»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2323,7 +2323,8 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p>Texture fotografiche del menù (ardesia, roccia, pelle, corteccia, muschio, osso, bronzo e ferro): <b>Poly Haven</b> (CC0) — slate_floor, rock_face_03, castle_wall_slates, brown_leather, leather_red_03, bark_brown_01, mossy_rock, leather_white, rusty_metal_02.</p>
         <p>Modelli 3D del campione, dell'orda e degli Apex: <b>Quaternius</b> (CC0) — Universal Base Characters, Modular Character Outfits: Fantasy, Universal Animation Library, Ultimate Monsters e animali animati. Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
-        <p>v0.11.6 «La Terra Dipinta»: terreno, legno e pietra della mappa con le texture dipinte di Codex (colore dipinto, rilievo e fili d'erba conservati); cornici delle carte di legno e di pietra con le texture di Codex; luce e colori di ogni era più vicini alla palette delle carte; il Campione ha un bordo di luce ambra e un alone caldo sotto i piedi, più forte di notte nel Ciclo Ancestrale.</p>
+        <p>v0.11.7 «La Slot che Gira»: la Slot delle Scoperte riparte sempre a ogni pausa e a ogni alba del Ciclo Ancestrale (rune animate anche al primo giro), suono di selezione del menù principale in pietra e legno.</p>
+      <p>v0.11.6 «La Terra Dipinta»: terreno, legno e pietra della mappa con le texture dipinte di Codex (colore dipinto, rilievo e fili d'erba conservati); cornici delle carte di legno e di pietra con le texture di Codex; luce e colori di ogni era più vicini alla palette delle carte; il Campione ha un bordo di luce ambra e un alone caldo sotto i piedi, più forte di notte nel Ciclo Ancestrale.</p>
         <p>v0.11.5 «I Sette Quadri»: l'intro racconta la storia con i 7 quadri dipinti di Codex a quattro strati in parallasse (la selce nel buio, la prima fiamma, lo stesso fuoco nelle quattro ere in dissolvenza, il campione con lo stemma), con scintille, luce del fuoco, braci e fumo; le volte successive l'intro breve mostra il campione e lo stemma.</p>
         <p>v0.11.4 «Le Icone»: le 7 voci del menù principale hanno le icone dipinte di Codex (falò, sole e luna, pietre runiche, zanne, mano rupestre, ingranaggio, pergamena) a 40 px.</p>
         <p>v0.11.3 «Pelle di Cenere»: quando l'orda sviluppa la Pelle di Cenere l'avviso mostra l'illustrazione di Codex, l'effetto in chiaro (70% di danni da fuoco in meno, Divisori più frequenti) e la contromossa garantita; la stessa illustrazione nel Codex dell'orda e al tramonto del Ciclo Ancestrale.</p>
@@ -7554,7 +7555,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       G.nightMut = null; G.nightBias = null; updateDnaChip();
       var eraIdx = Math.min(3, Math.floor((n - 1) / 3));
       G.dayDur = n === 1 ? 90 : Math.max(48, 88 - eraIdx * 9 - ((n - 1) % 3) * 3);
-      G.pauseT = G.dayDur; G.slotFreeUsed = false; G.freeReroll = cardLvl('secondaPossibilita');
+      G.pauseT = G.dayDur; G.slotFreeUsed = false; resetSlotState(); G.freeReroll = cardLvl('secondaPossibilita');
       document.getElementById('bossWrap').classList.remove('on');
       document.getElementById('pauseBar').classList.add('on');
       document.getElementById('readyBtn').textContent = '🌇 Tramonto ▸ Notte ' + (n > 12 ? '∞' : n);
@@ -7689,7 +7690,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         beginDay(G.wave + 1, bonus);
         return;
       }
-      G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false; G.freeReroll = cardLvl('secondaPossibilita');
+      G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false; resetSlotState(); G.freeReroll = cardLvl('secondaPossibilita');
       document.getElementById('bossWrap').classList.remove('on');
       enemies.forEach(function(en){ if (en.active) en.retreating = true; });
       showBanner('PAUSA DELL\'ORDA', 'Ondata ' + G.wave + ' respinta · +' + bonus + ' Scintille · gira la slot e costruisci.', ERA_MAT[G.era], 3200);
@@ -7754,6 +7755,20 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     /* ---------- Slot delle Scoperte (fine ondata) ---------- */
     var slotState = { offers: [], spinning: false, jackpot: false, revealed: false, synergy: false, pityUsed: false };
     var cardPicking = false;
+    // v0.11.7: timer del giro tracciati, così una nuova pausa/alba non eredita giri a metà
+    function slotTimer(fn, ms){ var id = setTimeout(fn, ms); (slotState.timers = slotState.timers || []).push(id); return id; }
+    function slotInterval(fn, ms){ var id = setInterval(fn, ms); (slotState.intervals = slotState.intervals || []).push(id); return id; }
+    function resetSlotState(){ // all'inizio di ogni pausa (run classica) o di ogni giorno (Ciclo Ancestrale)
+      (slotState.timers || []).forEach(clearTimeout); (slotState.intervals || []).forEach(clearInterval);
+      slotState.timers = []; slotState.intervals = [];
+      slotState.offers = []; slotState.spinning = false; slotState.revealed = false; slotState.jackpot = false; slotState.synergy = false; slotState.pityUsed = false;
+      cardPicking = false;
+      var panel = document.getElementById('lvlPanel'); if (panel) panel.classList.remove('revealed');
+      var row = document.getElementById('cardRow'); if (row) row.innerHTML = '';
+      var rr = document.getElementById('rerollRow'); if (rr) rr.innerHTML = '';
+      var jp = document.getElementById('slotJackpot'); if (jp) jp.classList.remove('on');
+      var sy = document.getElementById('slotSynergy'); if (sy) sy.classList.remove('on');
+    }
     function slotPool(){
       return CARDS.filter(function(c){
         if (c.era > G.era) return false;
@@ -7881,9 +7896,10 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       reel.classList.remove('lit');
       Array.prototype.forEach.call(prism.children, function(face){ face.classList.remove('front'); });
       prism.style.transition = dur ? 'transform ' + dur + 's cubic-bezier(.15,.85,.2,1.12)' : 'none';
+      if (dur) void prism.offsetWidth; // fissa l'angolo di partenza: senza questo il browser salta direttamente all'arrivo
       prism.style.transform = 'rotateX(' + (-target) + 'deg)';
       var light = function(){ prism.children[f].classList.add('front'); reel.classList.add('lit'); };
-      if (dur) setTimeout(light, dur * 1000); else light();
+      if (dur) slotTimer(light, dur * 1000); else light();
     }
     function setRunesIdle(){
       var pool = slotPool();
@@ -7923,10 +7939,16 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (!G || G.phase !== 'pause' || G.state !== 'playing') return;
       G.slotOpen = true;
       document.getElementById('banner').classList.remove('on');
-      document.getElementById('lvlOv').classList.add('on');
+      var lvlOv = document.getElementById('lvlOv');
+      lvlOv.classList.add('on');
       if (!slotState.offers.length && !slotState.spinning) setReelsIdle();
       updateSlotUI();
-      if (!G.slotFreeUsed && !slotState.spinning && !slotState.offers.length) spinSlot();
+      void lvlOv.offsetWidth; // il pannello ora esiste a schermo con le rune ferme
+      if (!G.slotFreeUsed && !slotState.spinning && !slotState.offers.length){
+        requestAnimationFrame(function(){ requestAnimationFrame(function(){
+          if (G && G.slotOpen && G.phase === 'pause' && !G.slotFreeUsed && !slotState.spinning && !slotState.offers.length) spinSlot();
+        }); });
+      }
     }
     function closeSlot(silent){
       if (!G) return;
@@ -7954,16 +7976,16 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         // v0.9.2: la runa gira (3 giri + i) e si ferma sulla categoria della carta offerta
         var dur = 0.95 + i*0.42;
         setRune(i, o.card.catKey, dur, 3 + i);
-        var ticks = 0, tickIv = setInterval(function(){
+        var ticks = 0, tickIv = slotInterval(function(){
           ticks++; uiSound('hover');
           if (ticks > 5 + i*3) clearInterval(tickIv);
         }, 110);
-        setTimeout(function(){ sfx(i === 2 ? 'bell' : 'build', { vol: 0.45 });
+        slotTimer(function(){ sfx(i === 2 ? 'bell' : 'build', { vol: 0.45 });
           var reelEl = document.querySelectorAll('#slotReels .reel')[i];
           if (reelEl){ reelEl.classList.add('land'); setTimeout(function(){ reelEl.classList.remove('land'); }, 560); } }, dur*1000);
       });
       updateSlotUI();
-      setTimeout(function(){
+      slotTimer(function(){
         slotState.spinning = false; slotState.revealed = true;
         if (slotState.jackpot){ sfx('level'); glog('jackpot'); }
         if (slotState.synergy) glog('slotSynergy', { cat: slotState.offers[0].card.catKey });
@@ -8906,6 +8928,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     function uiSound(kind){
       if (!AC || SETTINGS.muteAll) return;
       var r = 'missing';
+      if (kind === 'menuHover'){ menuTouch(); return; } // v0.11.7: tocco materico del menù principale
       if (kind === 'hover') r = playSample('ui-select-01', { vol: 0.4, pri: 60, cool: 70, coolKey: 'uiHover', pitchVar: 0.02 });
       else if (kind === 'confirm') r = playSample('ui-confirm-01', { vol: 0.65, pri: 70, pitchVar: 0.01 });
       else if (kind === 'back') r = playSample('ui-select-01', { vol: 0.5, rate: 0.78, pri: 65, pitchVar: 0.01 });
@@ -8916,6 +8939,26 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         else if (kind === 'confirm'){ tone(523, 0.09, 'triangle', 0.13); setTimeout(function(){ tone(784, 0.12, 'triangle', 0.12); }, 65); }
         else if (kind === 'back'){ tone(340, 0.08, 'triangle', 0.11, 230); }
       }
+    }
+    /* v0.11.7: tocco del menù principale — una pietra posata su legno: colpo sordo caldo + grana breve di selce, morbido e discreto */
+    var _menuTouchT = 0, _menuNoise = null;
+    function menuTouch(){
+      if (!AC || SETTINGS.muteAll) return;
+      var t = AC.currentTime; if (t - _menuTouchT < 0.045) return; // scorrendo veloce non si accavalla
+      var quick = t - _menuTouchT < 0.16; _menuTouchT = t;
+      var out = sfxGain || masterGain, k = quick ? 0.6 : 1, det = 1 + (Math.random() - 0.5) * 0.08;
+      // corpo: legno/osso, frequenza che cade velocemente
+      var o = AC.createOscillator(), g = AC.createGain(), lp = AC.createBiquadFilter();
+      o.type = 'triangle'; o.frequency.setValueAtTime(205 * det, t); o.frequency.exponentialRampToValueAtTime(118 * det, t + 0.09);
+      lp.type = 'lowpass'; lp.frequency.value = 900;
+      g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.16 * k, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.13);
+      o.connect(lp); lp.connect(g); g.connect(out); o.start(t); o.stop(t + 0.15);
+      // grana: un soffio di pietra (rumore filtrato, brevissimo)
+      if (!_menuNoise){ var len = Math.floor(AC.sampleRate * 0.06); _menuNoise = AC.createBuffer(1, len, AC.sampleRate);
+        var d = _menuNoise.getChannelData(0); for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / len, 3); }
+      var n = AC.createBufferSource(), bp = AC.createBiquadFilter(), ng = AC.createGain();
+      n.buffer = _menuNoise; bp.type = 'bandpass'; bp.frequency.value = 1700 * det; bp.Q.value = 0.9;
+      ng.gain.value = 0.07 * k; n.connect(bp); bp.connect(ng); ng.connect(out); n.start(t);
     }
     function ensureAudio(){
       var had = !!AC;
@@ -9572,8 +9615,10 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         menuHeroAct = menuItems[menuSel].getAttribute('data-act');
         if (menuHeroAct !== previewAct || silent) updateMenuPreview(menuHeroAct);
       }
-      if (!silent) uiSound('hover');
+      if (!silent && menuSel !== lastMenuSound){ uiSound('menuHover'); } // solo quando cambia davvero la voce
+      lastMenuSound = menuSel;
     }
+    var lastMenuSound = -1;
     function activateMenuItem(){ var b = menuItems[menuSel]; if (b) b.click(); }
     var optionsReturn = 'menu';
     var optCloseGuardT = 0;
@@ -9946,7 +9991,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       Music.startGame(G.era);
       sfx('heroShout');
       if (G.ciclo){ beginDay(G.wave + 1); return; } // endless Ciclo: alba oltre la notte 12
-      G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false;
+      G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false; resetSlotState();
       document.getElementById('pauseBar').classList.add('on');
       refreshPauseBar();
       showBanner('MODALITÀ ENDLESS', 'Le ondate continuano oltre la 12: gira la slot, costruisci, resisti.', 'mat-castle', 3600);
@@ -10107,7 +10152,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       eraCine: function(){ return G.cine ? { t: Math.round(G.cine.t*100)/100, era: G.cine.era, applied: G.cine.applied, timeScale: Math.round(G.timeScale*100)/100 } : null; },
       forceWave: function(n){ if (G && G.state === 'playing') beginWave(n); },
       foesByType: function(){ var m = {}; enemies.forEach(function(en){ if (en.active && !en.dead) m[en.type] = (m[en.type]||0)+1; }); return m; },
-      forceLevelUp: function(){ if (G && G.state === 'playing'){ if (G.phase !== 'pause'){ G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false; document.getElementById('pauseBar').classList.add('on'); } openSlot(); } },
+      forceLevelUp: function(){ if (G && G.state === 'playing'){ if (G.phase !== 'pause'){ G.phase = 'pause'; G.pauseT = G.pauseDur; G.slotFreeUsed = false; resetSlotState(); document.getElementById('pauseBar').classList.add('on'); } openSlot(); } },
       wave: function(){ return G ? { wave: G.wave, phase: G.phase, waveT: Math.round(G.waveT*10)/10, waveDur: Math.round(G.waveDur), pauseT: Math.round(G.pauseT*10)/10, spawned: G.spawned, budget: G.budget, era: G.era, sparks: G.sparks, hand: G.hand.slice(), mutations: G.mutations.slice(), pendingCounter: G.pendingCounter } : null; },
       slot: function(){ return { open: G.slotOpen, spinning: slotState.spinning, revealed: slotState.revealed, jackpot: slotState.jackpot, synergy: slotState.synergy, pity: G.pity, pityUsed: slotState.pityUsed, freeUsed: G.slotFreeUsed, offers: slotState.offers.map(function(o){ return { id: o.card.id, cat: o.card.cat, catKey: o.card.catKey, rar: o.card.rar, counter: !!o.counter }; }) }; },
       spinSlot: function(){ return spinSlot(); },
@@ -10134,7 +10179,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.11.6',
+      version: 'v0.11.7',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
