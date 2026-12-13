@@ -27,7 +27,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 2. **Danno subito inequivocabile**: numeri flottanti a ogni colpo, sempre.
 3. **Grafica matura e materica**: niente cartoon, niente horror. Illustrazioni **pittoriche e stilizzate, non fotorealistiche** (pennellate visibili, silhouette nette, pochi toni ben scelti, materiali riconoscibili: pietra, osso, pelle, bronzo, ferro); carte come oggetti preziosi. *(Aggiornata il 12/12/2026: Nicholas ha approvato lo stile delle prime illustrazioni di Codex.)*
 4. **Campione iconico** con firma visiva costante in ogni era: cresta di zanne, cicatrice rossa diagonale, mantello asimmetrico sulla spalla sinistra, occhi ambra. Percorso mago: cresta con runa ambra.
-5. **Nemici leggibili** con siluette distinte per tipo; l'unico lupo è l'Apex Lupo di Pietra.
+5. **Nemici leggibili** con siluette distinte per tipo. *(Aggiornata il 13/12/2026 su decisione di Nicholas: l'orda è fatta solo di **bestie vere animate in 3D**, via i mostri fantasy.)* I Corridori sono lupi e husky scuri; l'**Apex Lupo di Pietra** resta inconfondibile: molto più grande, con cresta e zanne. Tutte le bestie dell'orda hanno gli occhi rossi.
 6. **Combattimento manuale**: niente attacco automatico. Sinistro attacco, destro scatto/magia.
 7. **Horde DNA leale**: mutazioni sempre annunciate, contromossa sempre garantita, niente resistenze doppie impilate. La fortuna (slot) aiuta ma non sostituisce il lavoro né salta le ere.
 8. **Il giocatore decide dove costruire**; edifici con ingombro e respiro, abitanti che costruiscono in fasi visibili.

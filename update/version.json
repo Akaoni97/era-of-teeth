@@ -1,12 +1,12 @@
 {
-  "version": "0.11.6",
+  "version": "0.13.0",
   "released": "2026-12-13",
-  "notes": "La Terra Dipinta: mappa con le texture dipinte di Codex, colori delle ere come le carte, Campione più leggibile",
+  "notes": "L'Orda Bestiale: via i mostri fantasy, l'orda è fatta di bestie vere animate in 3D. Lupi e husky scuri, volpi che si dividono in cuccioli, serpenti che sputano, tori con scudo e zanne, orsi e cervi, ratti scavatori e l'Orso Alfa come mini-boss nelle ondate forti. Occhi rossi, tinte d'era e Pelle di Cenere su tutte.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "34321a91346059a0f8386a49aea3630cd6fa0143d3a87ec62c63a484eba74f67",
-      "size": 20594915
+      "sha256": "fa8cbb125e861b2155e5cae3cb2da0134d77176cdd7f284d16b461130b666516",
+      "size": 21930728
     }
   }
 }

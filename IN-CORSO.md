@@ -16,16 +16,21 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Età del Ferro, serie completa | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · 23 nuove carte e 3 prove approvate, archivio e copie da gioco. |
-| Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
-| Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 
 
 ## In attesa / da decidere
 
-- **Codex — richiesta 005 Orda bestiale** (`docs/richieste/codex-005-orda-bestiale.md`): 3 prove (Corridore lupo, Bruto orso, Portascudo cinghiale + Corridore Pelle di Cenere) in attesa; ok di Nicholas prima delle altre tre bestie e delle varianti per era. Decisione Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia» (supera «unico lupo Apex»).
+- **Campione unico Quaternius potenziato** (`docs/proposte/2026-12-13-campione-unico-quaternius.md`, APPROVATA Nicholas 13/12): Claude/OpenBot controlla e prepara prove visive stesso uomo 4 ere + mago a dimensione reale; ok Nicholas prima di integrazione in `src/index.html`. In coda Orda Bestiale 3D (v0.13.0 live). Catalogo Sketchfab aggiornato con sezione personaggi ere.
 
 
+- **Catalogo Sketchfab da controllare** (`docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, ricerca Bubu 13/12 CC0 + CC-BY, niente scaricato): Claude/OpenBot controlla licenze/stile/rig e propone prove; Nicholas approva prima di qualsiasi introduzione. Collegato a richiesta 005 Orda bestiale.
+
+
+
+
+
+
+- **Carte Reliquia, richiesta Codex 006**: Nicholas ha approvato le quattro cornici. Integrate nello Slot e nel Codex sul branch `codex/reliquia-in-gioco` con Orda Bestiale v0.13.0. Varianti di rarità e sigillo di contromossa restano da realizzare.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
@@ -35,6 +40,17 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
+| Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
+| Claude | **Release v0.13.0 «L'Orda Bestiale»** (decisione di Nicholas: solo bestie vere animate in 3D): via orc/yeti/dragon/goleling/slime; incorporati bear, bear_alpha, stag, fox, husky, rat, snake (+ wolf, bull, spider). Ruoli: Corridori lupi/husky, Divisori e Mini volpi, Sputatori serpenti, Portascudo toro con scudo e zanne, Bruti orso/cervo, Orso Alfa mini-boss (ondate 5, 7, 8, 10, 11), Fossori ratti (ragni di notte nel Ciclo). Occhi rossi, tinte d'era, Pelle di Cenere; crediti CC BY 4.0 (licenze verificate sulle pagine Sketchfab, vedi `assets/models/ORDA-BESTIALE-LICENZE.md`). La richiesta Codex 005 (orda bestiale 2D) è superata dai modelli 3D | Pubblicata 13/12, verificata live (manifest + sha256). **MANUAL TEST REQUIRED**: leggibilità dei ruoli in ondata piena, FPS, Orso Alfa |
+| Bubu | **Personaggi Sketchfab per le 4 ere**: ricerca CC0/CC-BY downloadable <60k facce, 3 candidati per era nel catalogo Sketchfab, quartetto prova consigliato | Catalogo aggiornato 13/12 in goal files e `docs/ricerche/`; nessun quartetto coerente stesso volto, prova visiva e ok Nicholas prima · src/index.html non toccato |
+| Bubu | **Catalogo modelli Sketchfab in repo**: ricerca CC0 (filtro Nicholas) + allargata CC-BY edifici/props/bestie animate, copia in `docs/ricerche/` per controllo Claude/OpenBot | In repo 13/12, in attesa controllo licenze/stile/rig e prove; niente scaricato, ok Nicholas prima · src/index.html non toccato |
+| Claude | **Release v0.12.0 «Le Mura»** (collisioni vere, proposta Bubu approvata da Nicholas): muri a tratto trascinato, cancello punto d'assedio, edifici solidi con vita e crollo, percorso dell'orda, Fossori sotto, Apex sfonda, riparazione in pausa | Pubblicata 13/12, verificata live (manifest + sha256). Esito e test in `docs/proposte/2026-12-13-collisioni-vere.md`. **MANUAL TEST REQUIRED**: FPS a ondata piena, durata assedi, muro trascinato |
+| Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
+| Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
+| Claude | **Release v0.11.7 «La Slot che Gira»** (playtest di Nicholas): Slot delle Scoperte che non girava riparata (stato azzerato a ogni pausa e alba del Ciclo, timer del giro tracciati, rune animate anche al primo giro); suono di selezione del menù principale in pietra e legno, discreto anche scorrendo veloce | Pubblicata 13/12, verificata live (manifest + sha256). Test automatici OK in run classica e Ciclo Ancestrale; **MANUAL TEST REQUIRED** sul PC di Nicholas (giro della slot e suono del menù) |
+| Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
+| Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.6 «La Terra Dipinta»** (stile visivo della mappa, via libera di Nicholas): texture dipinte di Codex su terreno, legno e pietra (con rilievo conservato) e sulle cornici delle carte; palette per era sui colori delle carte; Campione con bordo di luce ambra e alone a terra | Pubblicata 13/12 · verificato in automatico: Età della Pietra, Età del Ferro, tramonto del Ciclo Ancestrale, 0 errori, FPS di prova invariati · MANUAL TEST REQUIRED (FPS e notte vera sul PC di Nicholas) |
 | Claude | **Release v0.11.5 «I Sette Quadri»**: intro con i 7 quadri di Codex a 4 strati in parallasse (selce → fiamma → 4 ere in dissolvenza → campione con stemma), scintille, luce del fuoco, braci e fumo; intro breve = campione e stemma; i 2 quadri di Nicholas restano in `assets/intro/` ma escono dal payload | Pubblicata 13/12 · strati ricompressi a 1920×1080 (28 strati = 1,8 MB) · payload 20,6 MB (prima 18,8) · verificati tutti i momenti, IT/EN, intro breve, arrivo nel menù, 0 errori · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | **Richiesta 003 completa**: cinque quadri finali dell'intro (Selce, Bronzo, Ferro, Feudale, Campione) con quattro piani, compositi e punti degli effetti | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) unita su main il 13/12 · tutti e 7 i quadri in `assets/intro/` |

@@ -23,7 +23,7 @@ Tu crei **illustrazioni delle carte, key art, texture e altri asset visivi** per
 - **Solo ere storiche vere:** niente neon, fantascienza o tecnologia moderna.
 - **Palette per era:** Pietra ocra, osso e verde scuro · Bronzo bronzo, argilla e verde acqua · Ferro grigio ferro e blu freddo · Feudale pietra da castello e rosso stendardo.
 - **Campione** (sempre riconoscibile): cresta di zanne, cicatrice rossa diagonale, mantello asimmetrico sulla spalla sinistra, occhi ambra. Percorso mago: cresta con runa ambra.
-- **Nemici:** siluette distinte per tipo; l'unico lupo è l'Apex Lupo di Pietra. Apex per era: Lupo di Pietra, Toro di Bronzo, Cinghiale di Ferro, Cavaliere Nero.
+- **Nemici:** siluette distinte per tipo; dal 13/12/2026 (decisione di Nicholas) l'orda è fatta solo di bestie vere animate in 3D: lupi e husky scuri (Corridori), volpi (Divisori e Mini), serpenti (Sputatori), tori con scudo (Portascudo), orsi e cervi (Bruti), Orso Alfa (mini-boss), ratti (Fossori), tutti con occhi rossi. L'Apex Lupo di Pietra resta molto più grande, con cresta e zanne. Apex per era: Lupo di Pietra, Toro di Bronzo, Cinghiale di Ferro, Cavaliere Nero.
 - **Carte:** oggetti preziosi, riconoscibili in 1 secondo, **niente testo** dentro l'illustrazione.
 - Mai imitare lo stile di artisti viventi, né personaggi, marchi o giochi esistenti.
 
