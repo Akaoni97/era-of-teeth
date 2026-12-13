@@ -2136,7 +2136,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.11.7 «La Slot che Gira»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.12.0 «Le Mura»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2187,6 +2187,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div><b>Gamepad</b> — stick sinistro muove, destro mira, <b>RT attacco</b>, <b>LT scatto</b>, <b>Y magia</b>, Start pausa</div>
           <div><b>Touch</b> — stick virtuale a sinistra, pulsanti <b>ATTACCO</b> e <b>SCATTO/MAGIA</b> a destra</div>
           <div><b>Costruzione</b> — in pausa, carta edificio in mano: il fantasma segue il mouse, clic conferma, Esc annulla</div>
+          <div><b>Mura</b> — clic sul punto di inizio, clic sul punto di fine: il tratto si aggancia ai muri vicini · tasto destro ricomincia il tratto</div>
           <div><kbd>B</kbd> — piazza l'edificio in mano · <b>Pronto</b> — chiude la pausa e chiama l'ondata</div>
         </div></div>
         <div class="scr-sec"><h3>Obiettivo</h3>
@@ -2194,6 +2195,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p>Tra un'ondata e l'altra l'orda si ritira: è la <b>Pausa dell'orda</b>. Giri la <b>Slot delle Scoperte</b> (1 giro gratis, poi 15 Scintille; rigira una carta per 5): 3 rulli con i simboli delle 5 categorie, 3 carte, ne scegli 1 — <b>3 della stessa categoria = sinergia</b>, e se i rulli fanno <b>jackpot</b> ricevi una seconda carta bonus. Dopo 2 pause senza carte rare, la slot te ne garantisce una. Le <b>Scintille di Conoscenza</b> cadono dai nemici e a fine ondata. Le carte <b>edificio</b> le piazzi tu: fantasma verde/rosso nell'area del villaggio, clic per confermare, e gli abitanti vanno a costruirla in fasi visibili.</p>
         <p><b>CICLO ANCESTRALE (modalità aggiuntiva):</b> di <b>giorno</b> costruisci e ti fortifichi mentre il sole scende (pulsante <b>Tramonto</b> per anticipare la notte e guadagnare Scintille); al <b>tramonto</b> l'orda annuncia la contromossa alle tue fortificazioni — mura alte chiamano i Fossori, torri chiamano Corridori e Sputatori, fuoco chiama la Pelle di Cenere, villaggio aperto chiama i Cacciatori; di <b>notte</b> combatti al buio intorno al falò. <b>12 notti</b>, cambio era ogni 3, Apex alle notti 3, 6, 9 e 12. All'alba: Slot delle Scoperte con contromossa garantita, e si ricomincia.</p>
         <p><b style="color:#ff8f8f">HORDE DNA:</b> l'orda osserva il tuo danno dominante (fuoco, area, proiettili) e dove combatti. A inizio <b>ondata 4</b> e <b>ondata 8</b> muta e te lo annuncia: resistenza al fuoco, formazione di scudi o fossori che puntano al villaggio. La slot successiva ti offrirà sempre una <b>contromossa</b> sigillata.</p>
+        <p><b>MURA E ASSEDIO:</b> muri, cancello ed edifici sono <b>solidi</b>. L'orda li aggira cercando un varco; se il villaggio è chiuso li <b>assalta</b> fino a farli crollare (barra della vita e numeri sopra l'edificio). Il <b>cancello</b> lascia passare te e gli abitanti, ma è il punto più debole: lì si raduna l'assedio. I <b>Fossori</b> scavano sotto le mura, l'<b>Apex</b> le sfonda, gli <b>Sputatori</b> tirano da oltre. In pausa e di giorno gli abitanti <b>riparano</b> ciò che è rimasto in piedi. Trappole e fosse non bloccano: chi ci passa ne paga il prezzo.</p>
         <p>Se il <b>cuore del villaggio</b> cade, la run finisce. Se cadi tu, rinasci al falò con <b>3 secondi di invulnerabilità</b> e un'onda d'urto che allontana l'orda — ma perdi il 20% delle Scintille. Vinci completando l'ondata 12 o abbattendo il Cavaliere Nero.</p></div>
         <div class="row" style="margin-top:18px"><button class="btn ghost back-btn">← Indietro</button><span class="muted">Esc per tornare al menù</span></div>
       </div>
@@ -2323,7 +2325,8 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p>Texture fotografiche del menù (ardesia, roccia, pelle, corteccia, muschio, osso, bronzo e ferro): <b>Poly Haven</b> (CC0) — slate_floor, rock_face_03, castle_wall_slates, brown_leather, leather_red_03, bark_brown_01, mossy_rock, leather_white, rusty_metal_02.</p>
         <p>Modelli 3D del campione, dell'orda e degli Apex: <b>Quaternius</b> (CC0) — Universal Base Characters, Modular Character Outfits: Fantasy, Universal Animation Library, Ultimate Monsters e animali animati. Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
-        <p>v0.11.7 «La Slot che Gira»: la Slot delle Scoperte riparte sempre a ogni pausa e a ogni alba del Ciclo Ancestrale (rune animate anche al primo giro), suono di selezione del menù principale in pietra e legno.</p>
+        <p>v0.12.0 «Le Mura»: collisioni vere — muri, cancello ed edifici fermano l'orda, che li assalta e li fa crollare; muri a tratto trascinato (clic inizio, clic fine, Scintille oltre la lunghezza gratis); cancello attraversabile da Campione e abitanti ma punto debole dell'assedio; l'orda cerca varchi e cancello; Fossori sotto le mura, Apex che sfonda; riparazione in pausa e di giorno.</p>
+      <p>v0.11.7 «La Slot che Gira»: la Slot delle Scoperte riparte sempre a ogni pausa e a ogni alba del Ciclo Ancestrale (rune animate anche al primo giro), suono di selezione del menù principale in pietra e legno.</p>
       <p>v0.11.6 «La Terra Dipinta»: terreno, legno e pietra della mappa con le texture dipinte di Codex (colore dipinto, rilievo e fili d'erba conservati); cornici delle carte di legno e di pietra con le texture di Codex; luce e colori di ogni era più vicini alla palette delle carte; il Campione ha un bordo di luce ambra e un alone caldo sotto i piedi, più forte di notte nel Ciclo Ancestrale.</p>
         <p>v0.11.5 «I Sette Quadri»: l'intro racconta la storia con i 7 quadri dipinti di Codex a quattro strati in parallasse (la selce nel buio, la prima fiamma, lo stesso fuoco nelle quattro ere in dissolvenza, il campione con lo stemma), con scintille, luce del fuoco, braci e fumo; le volte successive l'intro breve mostra il campione e lo stemma.</p>
         <p>v0.11.4 «Le Icone»: le 7 voci del menù principale hanno le icone dipinte di Codex (falò, sole e luna, pietre runiche, zanne, mano rupestre, ingranaggio, pergamena) a 40 px.</p>
@@ -6000,21 +6003,21 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     var CARDS = [
       /* ===== EDIFICI (20) — li piazzi tu, gli abitanti li costruiscono ===== */
       mkCard('torre','Torre di Guardia','Watchtower',0,'edifici','rara','Torre di legno con arcieri: tira da sola sui nemici entro 30 passi. Piazzala dove l\'orda entra.'),
-      mkCard('muro','Muro di Pali','Palisade Wall',0,'edifici','comune','Segmento di palizzata appuntita: l\'orda rallenta a ridosso dei pali e il cuore subisce meno danni.'),
+      mkCard('muro','Muro di Pali','Palisade Wall',0,'edifici','comune','Palizzata appuntita che tracci tu (clic inizio, clic fine): l\'orda non passa e deve abbatterla. 8 m gratis, poi 2 ✦ al metro.','Lunghezza gratis · vita 140 al metro'),
       mkCard('trappola','Trappola a Spuntoni','Spike Trap',0,'edifici','comune','Fossa con spuntoni d\'osso: le bestie che la calpestano vengono infilzate e rallentate.'),
       mkCard('magazzino','Magazzino','Storehouse',0,'edifici','comune','Capanna-granaio con giare e casse: le Scintille raccolte valgono di più e il cuore si rigenera piano.','Scintille raccolte <b>+{a}% → +{b}%</b> · cuore <b>+{l}/s</b>',[0,15]),
       mkCard('pozzo','Pozzo','Well',0,'edifici','comune','Acqua fresca nel villaggio: il campione vicino al pozzo recupera vita.','Cura vicino al pozzo <b>{a}/s → {b}/s</b>',[2,1.5]),
       mkCard('mercato','Mercato','Market',0,'edifici','rara','Banchi e tende degli scambi: ogni ondata respinta rende Scintille extra.','Scintille a fine ondata <b>+{a} → +{b}</b>',[4,4]),
       mkCard('forgia','Forgia da Campo','Field Forge',1,'edifici','rara','+18% a tutti i danni e abitanti più rapidi a costruire. Il motore di ogni civiltà.'),
       mkCard('fucinaBronzo','Fucina del Bronzo','Bronze Foundry',1,'edifici','rara','Crogioli e stampi di bronzo: le armi del campione colpiscono più forte.','Danno armi <b>+{a}% → +{b}%</b>',[0,12]),
-      mkCard('cancello','Cancello Rinforzato','Reinforced Gate',1,'edifici','comune','Porta di legno e bronzo con punte: rallenta e ferisce chi la forza.','Danno al passaggio <b>{a} → {b}</b> · rallenta del 55%',[10,7]),
+      mkCard('cancello','Cancello Rinforzato','Reinforced Gate',1,'edifici','comune','Porta di legno e bronzo da mettere nei varchi delle mura: tu e gli abitanti passate, l\'orda deve sfondarla e chi la forza si ferisce.','Danno a chi la forza <b>{a} → {b}</b> · più debole dei muri',[10,7]),
       mkCard('stalla','Stalla','Stable',1,'edifici','comune','Cavalli e finimenti: scatto più pronto e corsa più leggera.','Ricarica scatto <b>−{a}% → −{b}%</b>',[0,10]),
       mkCard('balestraFissa','Balestra Fissa','Mounted Ballista',2,'edifici','rara','Grande balestra su perno: dardi pesanti che perforano le file nemiche a lunga gittata.'),
       mkCard('fossa','Fossa con Pece','Pitch Pit',2,'edifici','rara','Fossa di pece ardente: chi la attraversa brucia e avanza a fatica tra le fiamme.'),
       mkCard('torrePietra','Torre di Pietra','Stone Tower',2,'edifici','rara','Torre in pietra squadrata: frecce pesanti e gittata lunga.','Danno torre <b>{a} → {b}</b>',[26,12]),
       mkCard('fossaAcqua','Fossa con Acqua','Water Moat',2,'edifici','comune','Fossato pieno d\'acqua scura: l\'orda guadagna a fatica e si sparpaglia.','Rallentamento <b>{a}% → {b}%</b>',[45,7]),
       mkCard('campanile','Campanile d\'Allarme','Alarm Bell Tower',2,'edifici','rara','La campana suona a distesa: le bestie vicine restano stordite e lente.','Stordimento <b>{a}s → {b}s</b> ogni 9s', [1.2,0.4]),
-      mkCard('muroPietra','Muro di Pietra','Stone Wall',2,'edifici','rara','Mura squadrate con merli: l\'orda si impiglia e il cuore è protetto.','Cuore <b>−{a}% → −{b}%</b> danni · rallenta del 60%',[8,7]),
+      mkCard('muroPietra','Muro di Pietra','Stone Wall',2,'edifici','rara','Mura squadrate con merli che tracci tu: reggono più del doppio dei pali e il cuore è protetto. 8 m gratis, poi 4 ✦ al metro.','Cuore <b>−{a}% → −{b}%</b> danni · vita 330 al metro',[8,7]),
       mkCard('trabucchino','Trabucchino','Small Trebuchet',3,'edifici','epica','Macchina d\'assedio feudale: scaglia macigni sul gruppo di nemici più denso.'),
       mkCard('torreBalestrieri','Torre con Balestrieri','Crossbow Tower',3,'edifici','epica','Torre di pietra con merli e stendardo: volate rapide di quadrelli dall\'alto.'),
       mkCard('torreMago','Torre del Mago','Mage Tower',3,'edifici','epica','Richiede la magia: dalla cima, dardi arcani che rimbalzano tra le bestie.','Dardo arcano <b>{a} → {b}</b> · rimbalza su 3 bestie',[34,15]),
@@ -6334,7 +6337,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var a = lv, b = lv + 1;
       switch(card.id){
         case 'torre': return 'Danno torre <b>' + (a ? (15+a*8) : '0') + ' → ' + (15+b*8) + '</b> · edifici in campo <b>' + a + ' → ' + b + '</b>';
-        case 'muro': return 'Orda rallentata ai pali <b>' + (a ? Math.min(65, 38+a*7) : '0') + '% → ' + Math.min(65, 38+b*7) + '%</b> · cuore <b>−' + Math.min(45, a*9) + '% → −' + Math.min(45, b*9) + '%</b> danni';
+        case 'muro': return 'Pali gratis <b>' + (a ? (7+a) + ' m → ' : '') + (7+b) + ' m</b> · cuore <b>−' + Math.min(45, a*9) + '% → −' + Math.min(45, b*9) + '%</b> danni';
         case 'trappola': return 'Spuntoni <b>' + (a ? (14+a*8) : '0') + ' → ' + (14+b*8) + '</b> danni a chi la calpesta · rallenta del 45%';
         case 'forgia': return 'Tutti i danni <b>+' + a*18 + '% → +' + b*18 + '%</b> · costruzioni più rapide';
         case 'balestraFissa': return 'Dardo pesante <b>' + (a ? (34+a*16) : '0') + ' → ' + (34+b*16) + '</b> · perfora <b>' + (a ? 2+a : '0') + ' → ' + (2+b) + '</b> bestie';
@@ -6531,7 +6534,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (knock){
         var kx = en.x - sx, kz = en.z - sz, kl = Math.sqrt(kx*kx + kz*kz) || 1;
         var km = en.type==='brute' || en.type==='apex' ? 0.15 : 1;
+        var okx = en.x, okz = en.z;
         en.x += kx/kl * knock * km; en.z += kz/kl * knock * km;
+        if (solids.length && moveCrossesWall(okx, okz, en.x, en.z)){ en.x = okx; en.z = okz; }
       }
       if (en.hp > 0 && (crit || applied >= 14) && Math.random() < 0.4)
         sfx('beastHurt', { x: en.x, z: en.z, rate: en.type === 'brute' || en.type === 'apex' ? 0.62 : 1, vol: en.type === 'apex' ? 0.9 : 0.55 });
@@ -7216,31 +7221,30 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         var tx = toHeart ? 0 : p.x, tz = toHeart ? 0 : p.z;
         var dx = tx - en.x, dz = tz - en.z, dl = Math.sqrt(dx*dx + dz*dz) || 1;
         dx /= dl; dz /= dl;
+        var tdx = dx, tdz = dz; // direzione vera verso il bersaglio
+        var stF = foeSteer(en, toHeart, dx, dz, dl); if (stF){ dx = stF.x; dz = stF.z; } // v0.12: percorso attorno alle mura
         var spd = en.speed * (en.rootT > 0 ? 0 : en.slowF);
         // edifici di controllo: muri, trappole, fosse e barricate rallentano a ridosso
-        for (var bi2=0; bi2<G.buildings.length; bi2++){ var bd = G.buildings[bi2];
-          if (!bd.built) continue;
+        for (var bi2=0; bi2<zoneBlds.length; bi2++){ var bd = zoneBlds[bi2]; // solo trappole e fosse (v0.12)
+          if (!bd.built || bd.dead) continue;
           var bd2 = dist2(en.x, en.z, bd.x, bd.z);
-          if (bd.id === 'muro' && bd2 < 3.4*3.4) spd *= (1 - Math.min(0.65, 0.38 + cardLvl('muro')*0.07));
-          else if (bd.id === 'muroPietra' && bd2 < 3.8*3.8) spd *= 0.4;
-          else if (bd.id === 'cancello' && bd2 < 3.2*3.2) spd *= 0.45;
-          else if (bd.id === 'trappola' && bd2 < 2.6*2.6) spd *= 0.55;
+          if (bd.id === 'trappola' && bd2 < 2.6*2.6) spd *= 0.55; // v0.12: muri e cancello non rallentano più, ora fermano
           else if (bd.id === 'fossa' && bd2 < 2.9*2.9) spd *= 0.6;
           else if (bd.id === 'fossaAcqua' && bd2 < 3.2*3.2) spd *= (1 - Math.min(0.75, 0.45 + cardLvl('fossaAcqua')*0.07));
         }
         if (cardLvl('barricata') > 0 && dist2(en.x, en.z, 0, 0) < 6.5*6.5)
           spd *= (1 - Math.min(0.65, 0.3 + cardLvl('barricata')*0.08));
-        if (en.type === 'apex'){ updateApex(en, dt, dx, dz, dl, toHeart); continue; }
+        if (en.type === 'apex'){ var apx = en.x, apz = en.z; updateApex(en, dt, tdx, tdz, dl, toHeart); apexThrough(en, apx, apz, dt); continue; }
         // spitter: si ferma e sputa
         if (en.type === 'spitter' && !toHeart && dl < 17 && dl > 6){
-          en.face = Math.atan2(dx, dz);
+          en.face = Math.atan2(tdx, tdz);
           en.spitCd -= dt;
           // gocce acide che colano mentre la sacca si carica
           if (en.spitCd < 0.45 && Math.random() < 0.35)
             spawnParticles(en.x + dx*0.6, groundH(en.x, en.z) + 0.8, en.z + dz*0.6, 1, 0x7dff8a, 0.5, 0.3, -4, 0.2);
           if (en.spitCd <= 0){
             en.spitCd = 2.6; en.atkAnimT = 1;
-            fireProj(en.x, en.z, groundH(en.x,en.z)+1, dx*15, dz*15, 0, 9, 'proj', 0, true, 0, 'spit');
+            fireProj(en.x, en.z, groundH(en.x,en.z)+1, tdx*15, tdz*15, 0, 9, 'proj', 0, true, 0, 'spit');
             sfx('spitter', { x: en.x, z: en.z });
           }
           continue;
@@ -7253,6 +7257,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         // leggera separazione casuale per non compenetrarsi del tutto
         en.x += Math.sin(G.time*1.7 + en.seed*13)*0.35*dt;
         en.z += Math.cos(G.time*1.5 + en.seed*17)*0.35*dt;
+        foeCollide(en, cfg, dt, dx, dz); // v0.12: muri ed edifici solidi, assedio
         var rr2 = en.x*en.x + en.z*en.z;
         if (rr2 > 95*95){ en.x *= 0.98; en.z *= 0.98; }
         // contatto
@@ -8150,6 +8155,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         if (dist2(x, z, sp.x, sp.z) < Math.pow(sp.r + foot*0.72, 2)) return false;
       }
       for (var j=0;j<G.buildings.length;j++){ var b = G.buildings[j];
+        if (b.seg){ if (pointSegDist(x, z, b.seg.ax, b.seg.az, b.seg.bx, b.seg.bz) < foot*0.85 + WALL_SPEC[b.id].hw + 0.35) return false; continue; }
         if (dist2(x, z, b.x, b.z) < Math.pow((foot + b.foot)*0.92 + 0.9, 2)) return false;
       }
       return true;
@@ -8157,6 +8163,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     function startPlacement(id){
       if (G.placing) cancelPlacement(true);
       closeSlot(true);
+      if (isWallId(id)){ startWallPlacement(id); return; } // v0.12: muro a tratto trascinato
       var ghost = makeBuilding(id);
       var mats = [];
       ghost.traverse(function(o){
@@ -8180,6 +8187,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (!G.placing) return;
       var pt = placementPoint();
       var pl = G.placing;
+      if (pl.seg){ updateWallPlacement(pt); return; }
       pl.x = pt.x; pl.z = pt.z;
       pl.valid = placementValid(pt.x, pt.z, pl.foot);
       pl.obj.position.set(pt.x, groundH(pt.x, pt.z), pt.z);
@@ -8194,6 +8202,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     function confirmPlacement(){
       if (!G.placing) return false;
       var pl = G.placing;
+      if (pl.seg) return confirmWallPlacement();
       if (!pl.valid){ showToast('Posizione non valida: troppo vicino a un edificio, al falò o fuori dall\'area del villaggio.'); sfx('shield'); return false; }
       var hi = G.hand.indexOf(pl.id);
       if (hi >= 0) G.hand.splice(hi, 1);
@@ -8214,7 +8223,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     }
     function cancelPlacement(silent){
       if (!G || !G.placing) { if (buildRing) buildRing.visible = false; return; }
-      scene.remove(G.placing.obj);
+      if (G.placing.obj) scene.remove(G.placing.obj);
       G.placing = null;
       buildRing.visible = false; placeRing.visible = false;
       document.getElementById('placeHint').classList.remove('on');
@@ -8238,8 +8247,568 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (slotBtn) slotBtn.textContent = !G.slotFreeUsed ? 'Slot delle Scoperte · giro gratis' : 'Slot · giro 15 ✦';
     }
 
+
+    /* =====================================================================
+       v0.12.0 «Le Mura» — COLLISIONI VERE (proposta Bubu, approvata da Nicholas 13/12/2026)
+       - muri, cancello ed edifici costruiti sono SOLIDI: l'orda si ferma, li attacca e li abbatte
+       - muri a tratto trascinato (clic inizio → clic fine), costo per lunghezza
+       - cancello: passano Campione e abitanti, l'orda deve sfondarlo (più debole: punto d'assedio)
+       - mappa di percorso (campo di distanze) verso il falò e verso il Campione: l'orda aggira i muri
+         e cerca buchi e cancello; se il villaggio è chiuso assedia dove conviene
+       - Fossori scavano sotto, Apex sfonda rallentato, Sputatori tirano oltre le mura
+       - trappole e fosse restano zone d'effetto (non solide)
+       ===================================================================== */
+    var WALL_SPEC = {
+      muro:       { free: 8, max: 22, perM: 2, hpM: 140, hw: 0.36, min: 1.5 },
+      muroPietra: { free: 8, max: 22, perM: 4, hpM: 330, hw: 0.5,  min: 1.5 },
+      cancello:   { free: 5, max: 5,  perM: 0, hpFlat: 950, hw: 0.4, min: 2.6 }
+    };
+    var BLD_HP = { capanna: 420, torre: 520, torrePietra: 950, torreBalestrieri: 850, torreMago: 800, castelloMinore: 2400,
+      campanile: 600, trabucchino: 600, balestraFissa: 520, pozzo: 380, magazzino: 520, mercato: 480, forgia: 560,
+      fucinaBronzo: 620, stalla: 480 };
+    var SIEGE_MUL = 1.0;          // danno agli edifici = danno del morso del nemico
+    function isSolidId(id){ return id !== 'trappola' && id !== 'fossa' && id !== 'fossaAcqua'; }
+    function isWallId(id){ return !!WALL_SPEC[id]; }
+    function bldName(id){ var c = cardById(id); return c ? c.name : id; }
+    function buildingMaxHp(b){
+      var lv = Math.max(1, cardLvl(b.id));
+      var sp = WALL_SPEC[b.id];
+      var base = b.seg ? (sp.hpFlat || sp.hpM * b.seg.len) : (BLD_HP[b.id] || 450);
+      return Math.round(base * (1 + 0.12*(lv - 1)) * (1 + 0.3*(G ? G.era : 0)));
+    }
+    /* --- geometria di base --- */
+    function segClosest(px, pz, ax, az, bx, bz, out){
+      var dx = bx - ax, dz = bz - az, l2 = dx*dx + dz*dz;
+      var t = l2 > 1e-6 ? ((px - ax)*dx + (pz - az)*dz) / l2 : 0;
+      t = t < 0 ? 0 : (t > 1 ? 1 : t);
+      out.x = ax + dx*t; out.z = az + dz*t; out.t = t;
+      return out;
+    }
+    var _cp = { x: 0, z: 0, t: 0 };
+    function pointSegDist(px, pz, ax, az, bx, bz){
+      segClosest(px, pz, ax, az, bx, bz, _cp);
+      var dx = px - _cp.x, dz = pz - _cp.z; return Math.sqrt(dx*dx + dz*dz);
+    }
+    function segsCross(ax, az, bx, bz, cx, cz, dx, dz){
+      function o(px, pz, qx, qz, rx, rz){ return (qx - px)*(rz - pz) - (qz - pz)*(rx - px); }
+      var d1 = o(cx, cz, dx, dz, ax, az), d2 = o(cx, cz, dx, dz, bx, bz), d3 = o(ax, az, bx, bz, cx, cz), d4 = o(ax, az, bx, bz, dx, dz);
+      return ((d1 > 0) !== (d2 > 0)) && ((d3 > 0) !== (d4 > 0));
+    }
+    function segSegDist(ax, az, bx, bz, cx, cz, dx, dz){
+      if (segsCross(ax, az, bx, bz, cx, cz, dx, dz)) return 0;
+      return Math.min(pointSegDist(ax, az, cx, cz, dx, dz), pointSegDist(bx, bz, cx, cz, dx, dz),
+                      pointSegDist(cx, cz, ax, az, bx, bz), pointSegDist(dx, dz, ax, az, bx, bz));
+    }
+
+    /* --- muri: mesh a lunghezza libera (pali, pietra squadrata, cancello di legno e bronzo) --- */
+    function makeWallSeg(id, len, inSign){
+      var g = new THREE.Group();
+      var base = partGroup(g), body = partGroup(g), roof = partGroup(g);
+      g.userData.parts = { base: base, body: body, roof: roof };
+      g.userData.foot = 0.6; g.userData.muzzleY = 1.8;
+      var s = inSign || 1, i, n, half = len/2;
+      if (id === 'muro'){
+        n = Math.max(3, Math.round(len / 0.55));
+        for (i = 0; i < n; i++){
+          var px = -half + 0.22 + i * (len - 0.44) / Math.max(1, n - 1), ph = 2.0 + (i%3)*0.22;
+          var post = cyl(0.15, 0.19, ph, MAT.bark, px, ph/2, 0, base, 6);
+          post.rotation.z = (i%2 ? 0.025 : -0.02);
+          var tip = new THREE.Mesh(new THREE.ConeGeometry(0.16, 0.5, 6), MAT.woodDark);
+          tip.position.set(px, ph + 0.22, 0); roof.add(tip);
+        }
+        box(len, 0.16, 0.14, MAT.woodDark, 0, 1.45, 0.24*s, body);
+        box(len, 0.14, 0.14, MAT.woodDark, 0, 0.75, 0.24*s, body);
+        for (var bx = -half + 0.9; bx < half - 0.5; bx += 1.7){
+          var brace = cyl(0.07, 0.09, 1.9, MAT.woodDark, bx, 0.8, 0.75*s, body, 5);
+          brace.rotation.x = -0.72*s;
+        }
+      } else if (id === 'muroPietra'){
+        box(len, 2.5, 0.85, MAT.stone, 0, 1.25, 0, base);
+        box(len + 0.1, 0.3, 0.95, MAT.stone, 0, 2.55, 0, body);
+        n = Math.max(2, Math.round(len / 0.88));
+        for (i = 0; i < n; i++) box(0.55, 0.65, 0.9, MAT.stone, -half + 0.35 + i * (len - 0.7) / Math.max(1, n - 1), 2.95, 0, roof);
+        for (i = 0; i < Math.floor(len / 2.6); i++) box(0.9, 0.2, 0.9, MAT.woodDark, -half + 1.3 + i*2.6, 0.3, 0.1*s, body);
+      } else { // cancello
+        n = Math.max(4, Math.round(len / 0.58));
+        for (i = 0; i < n; i++){
+          var px2 = -half + 0.2 + i * (len - 0.4) / Math.max(1, n - 1), ph2 = 2.3 + (i%3)*0.24;
+          if (Math.abs(px2) < 0.8) continue; // vano della porta
+          cyl(0.16, 0.2, ph2, MAT.bark, px2, ph2/2, 0, base, 6);
+          var tip3 = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.5, 6), MAT.bronze);
+          tip3.position.set(px2, ph2 + 0.22, 0); roof.add(tip3);
+        }
+        cyl(0.24, 0.28, 3.3, MAT.woodDark, -0.95, 1.65, 0, base, 7);
+        cyl(0.24, 0.28, 3.3, MAT.woodDark, 0.95, 1.65, 0, base, 7);
+        box(2.2, 0.26, 0.3, MAT.woodDark, 0, 3.2, 0, body);
+        box(len, 0.2, 0.16, MAT.bronze, 0, 1.65, 0.26*s, body);
+        box(len, 0.18, 0.16, MAT.woodDark, 0, 0.8, 0.26*s, body);
+        box(1.6, 2.2, 0.16, MAT.woodDark, 0, 1.1, 0, body);
+        for (i = 0; i < 3; i++) box(1.62, 0.1, 0.18, MAT.bronze, 0, 0.45 + i*0.7, 0, body);
+      }
+      if (len > 3.5){
+        cyl(0.04, 0.04, 1.6, MAT.woodDark, 0, (id === 'muroPietra' ? 3.3 : 2.9) + 0.8, 0, roof, 5);
+        var fl = box(0.8, 0.46, 0.04, MAT.banner, 0.42, (id === 'muroPietra' ? 3.3 : 2.9) + 1.35, 0, roof); fl.castShadow = false;
+      }
+      g.traverse(function(o){ if (o.isMesh) o.castShadow = true; });
+      return g;
+    }
+    function placeWallObj(obj, ax, az, bx, bz){
+      var mx = (ax + bx)/2, mz = (az + bz)/2;
+      obj.position.set(mx, groundH(mx, mz), mz);
+      obj.rotation.y = Math.atan2(-(bz - az), bx - ax);
+      obj.userData.baseX = mx; obj.userData.baseZ = mz;
+    }
+    function wallInSign(ax, az, bx, bz){ // +1 se il lato +z locale guarda verso il falò
+      var th = Math.atan2(-(bz - az), bx - ax), lx = Math.sin(th), lz = Math.cos(th);
+      var mx = (ax + bx)/2, mz = (az + bz)/2;
+      return (lx * -mx + lz * -mz) >= 0 ? 1 : -1;
+    }
+
+    /* --- ostacoli solidi e griglie --- */
+    var SG_HALF = 22, SG_CELL = 0.5, SG_N = 88;           // campo di percorso (celle da 0,5 m)
+    var SC_N = 44;                                          // celle da 1 m per le liste di collisione
+    var solids = [], solidCells = null, solidsDirty = true, fieldDirty = false;
+    var heartField = null, playerField = null, solidPen = null;
+    var hfCool = 0, pfCool = 0, pfCell = -1, solidFrame = 0, bldNumT = 0, crollToastT = 0;
+    var ruins = [];
+    function solidR(b){ return b.foot * 0.85; }
+    var zoneBlds = []; // trappole e fosse costruite: zone d'effetto per l'orda
+    function rebuildSolids(){
+      solids = []; zoneBlds = [];
+      if (!G || !G.buildings) return;
+      G.buildings.forEach(function(b){ if (b.built && !b.dead && !isSolidId(b.id)) zoneBlds.push(b); });
+      G.buildings.forEach(function(b){
+        b.solid = null;
+        if (!b.built || b.dead || !isSolidId(b.id)) return;
+        var o;
+        if (b.seg) o = { k: 's', ax: b.seg.ax, az: b.seg.az, bx: b.seg.bx, bz: b.seg.bz, hw: WALL_SPEC[b.id].hw, b: b,
+                         gate: b.id === 'cancello', cap: b.id === 'cancello' ? 6 : Math.max(4, Math.round(b.seg.len * 1.5)) };
+        else o = { k: 'c', x: b.x, z: b.z, r: solidR(b), b: b, gate: false, cap: 5 + Math.round(b.foot * 1.5) };
+        o.atkFrame = -1; o.atkN = 0;
+        b.solid = o; solids.push(o);
+      });
+      solidCells = new Array(SC_N * SC_N);
+      solids.forEach(function(o, oi){
+        var m = 1.4, x0, x1, z0, z1;
+        if (o.k === 'c'){ x0 = o.x - o.r - m; x1 = o.x + o.r + m; z0 = o.z - o.r - m; z1 = o.z + o.r + m; }
+        else { x0 = Math.min(o.ax, o.bx) - o.hw - m; x1 = Math.max(o.ax, o.bx) + o.hw + m; z0 = Math.min(o.az, o.bz) - o.hw - m; z1 = Math.max(o.az, o.bz) + o.hw + m; }
+        for (var cz = Math.max(0, Math.floor(z0 + SG_HALF)); cz <= Math.min(SC_N - 1, Math.floor(z1 + SG_HALF)); cz++)
+          for (var cx = Math.max(0, Math.floor(x0 + SG_HALF)); cx <= Math.min(SC_N - 1, Math.floor(x1 + SG_HALF)); cx++){
+            if (o.k === 's' && pointSegDist(cx - SG_HALF + 0.5, cz - SG_HALF + 0.5, o.ax, o.az, o.bx, o.bz) > o.hw + m + 0.71) continue;
+            var ci = cz * SC_N + cx; (solidCells[ci] || (solidCells[ci] = [])).push(o);
+          }
+      });
+      solidPen = null; fieldDirty = true;
+    }
+    // costo d'attraversamento di un ostacolo nel campo: cancello «più debole» = punto d'assedio preferito
+    function solidPenalty(o){ var hp = Math.max(60, o.b.hp); return o.gate ? hp / 10 : hp / 2; }
+    function rebuildPen(){
+      solidPen = new Float32Array(SG_N * SG_N);
+      solids.forEach(function(o){
+        var pen = solidPenalty(o), inf = 0.55, x0, x1, z0, z1;
+        if (o.k === 'c'){ x0 = o.x - o.r - inf; x1 = o.x + o.r + inf; z0 = o.z - o.r - inf; z1 = o.z + o.r + inf; }
+        else { x0 = Math.min(o.ax, o.bx) - o.hw - inf; x1 = Math.max(o.ax, o.bx) + o.hw + inf; z0 = Math.min(o.az, o.bz) - o.hw - inf; z1 = Math.max(o.az, o.bz) + o.hw + inf; }
+        for (var gz = Math.max(0, Math.floor((z0 + SG_HALF)/SG_CELL)); gz <= Math.min(SG_N - 1, Math.floor((z1 + SG_HALF)/SG_CELL)); gz++)
+          for (var gx = Math.max(0, Math.floor((x0 + SG_HALF)/SG_CELL)); gx <= Math.min(SG_N - 1, Math.floor((x1 + SG_HALF)/SG_CELL)); gx++){
+            var wx = (gx + 0.5)*SG_CELL - SG_HALF, wz = (gz + 0.5)*SG_CELL - SG_HALF, d;
+            if (o.k === 'c'){ var ddx = wx - o.x, ddz = wz - o.z; d = Math.sqrt(ddx*ddx + ddz*ddz) - o.r; }
+            else d = pointSegDist(wx, wz, o.ax, o.az, o.bx, o.bz) - o.hw;
+            if (d < inf){ var i = gz*SG_N + gx; if (pen > solidPen[i]) solidPen[i] = pen; }
+          }
+      });
+    }
+    // Dijkstra su griglia 88×88 (8 vicini, niente tagli d'angolo dentro gli ostacoli)
+    var _hp = [], _hd = [];
+    function heapPush(i, d){ var k = _hp.length; _hp.push(i); _hd.push(d);
+      while (k > 0){ var p = (k - 1) >> 1; if (_hd[p] <= d) break; _hp[k] = _hp[p]; _hd[k] = _hd[p]; k = p; }
+      _hp[k] = i; _hd[k] = d; }
+    function heapPop(){ var top = _hp[0], last = _hp.pop(), ld = _hd.pop(), n = _hp.length;
+      if (n){ var k = 0; while (true){ var c = 2*k + 1; if (c >= n) break; if (c + 1 < n && _hd[c+1] < _hd[c]) c++; if (_hd[c] >= ld) break; _hp[k] = _hp[c]; _hd[k] = _hd[c]; k = c; }
+        _hp[k] = last; _hd[k] = ld; }
+      return top; }
+    var NB = [[1,0,10],[-1,0,10],[0,1,10],[0,-1,10],[1,1,14],[1,-1,14],[-1,1,14],[-1,-1,14]];
+    function buildField(seedFn){
+      if (!solidPen) rebuildPen();
+      var N = SG_N, F = new Float64Array(N*N), i; // 64 bit: con float32 l'arrotondamento rilancia i nodi all'infinito
+      for (i = 0; i < N*N; i++) F[i] = 1e9;
+      _hp.length = 0; _hd.length = 0;
+      seedFn(F);
+      for (i = 0; i < N*N; i++) if (F[i] < 1e9) heapPush(i, F[i]);
+      while (_hp.length){
+        var d0 = _hd[0], c = heapPop();
+        if (d0 > F[c]) continue;
+        var cx = c % N, cz = (c / N) | 0;
+        for (var k = 0; k < 8; k++){
+          var nx = cx + NB[k][0], nz = cz + NB[k][1];
+          if (nx < 0 || nz < 0 || nx >= N || nz >= N) continue;
+          if (k >= 4 && (solidPen[cz*N + nx] > 0 || solidPen[nz*N + cx] > 0)) continue;
+          var j = nz*N + nx, nd = d0 + NB[k][2] + solidPen[j];
+          if (nd < F[j]){ F[j] = nd; heapPush(j, nd); }
+        }
+      }
+      return F;
+    }
+    function buildHeartField(){
+      heartField = buildField(function(F){
+        for (var gz = 0; gz < SG_N; gz++) for (var gx = 0; gx < SG_N; gx++){
+          var wx = (gx + 0.5)*SG_CELL - SG_HALF, wz = (gz + 0.5)*SG_CELL - SG_HALF;
+          if (wx*wx + wz*wz < 1.7*1.7) F[gz*SG_N + gx] = 0;
+        }
+      });
+    }
+    function buildPlayerField(){
+      var p = G.player, inside = Math.abs(p.x) < SG_HALF - 0.3 && Math.abs(p.z) < SG_HALF - 0.3;
+      playerField = buildField(function(F){
+        if (inside){ F[Math.floor((p.z + SG_HALF)/SG_CELL)*SG_N + Math.floor((p.x + SG_HALF)/SG_CELL)] = 0; return; }
+        for (var k = 0; k < SG_N; k++){ // bordo: distanza dal Campione fuori dalla griglia
+          [[k,0],[k,SG_N-1],[0,k],[SG_N-1,k]].forEach(function(c){
+            var wx = (c[0] + 0.5)*SG_CELL - SG_HALF, wz = (c[1] + 0.5)*SG_CELL - SG_HALF;
+            var dd = Math.sqrt((wx - p.x)*(wx - p.x) + (wz - p.z)*(wz - p.z)) * 20;
+            var i = c[1]*SG_N + c[0]; if (dd < F[i]) F[i] = dd;
+          });
+        }
+      });
+    }
+    var _fd = { x: 0, z: 0 };
+    function fieldDir(F, x, z){
+      if (!F) return null;
+      var gx = Math.floor((x + SG_HALF)/SG_CELL), gz = Math.floor((z + SG_HALF)/SG_CELL);
+      if (gx < 1 || gz < 1 || gx >= SG_N - 1 || gz >= SG_N - 1) return null;
+      var i = gz*SG_N + gx, best = F[i], bi = -1, bx = 0, bz = 0;
+      for (var k = 0; k < 8; k++){
+        var nx = gx + NB[k][0], nz = gz + NB[k][1], j = nz*SG_N + nx;
+        if (F[j] < best){ best = F[j]; bi = j; bx = nx; bz = nz; }
+      }
+      if (bi < 0) return null;
+      var tx = (bx + 0.5)*SG_CELL - SG_HALF - x, tz = (bz + 0.5)*SG_CELL - SG_HALF - z, tl = Math.sqrt(tx*tx + tz*tz) || 1;
+      _fd.x = tx/tl; _fd.z = tz/tl; return _fd;
+    }
+    /* --- collisioni: spinta fuori + scivolamento lungo il bordo --- */
+    var _hit = { o: null, nx: 0, nz: 0 };
+    function pushOut(ent, rad, who){
+      _hit.o = null;
+      if (!solids.length || !solidCells) return _hit;
+      var cx = Math.floor(ent.x + SG_HALF), cz = Math.floor(ent.z + SG_HALF);
+      if (cx < 0 || cz < 0 || cx >= SC_N || cz >= SC_N) return _hit;
+      var list = solidCells[cz*SC_N + cx]; if (!list) return _hit;
+      for (var pass = 0; pass < 2; pass++){
+        for (var i = 0; i < list.length; i++){
+          var o = list[i]; if (o.gate && who !== 'foe') continue;
+          var px, pz, R;
+          if (o.k === 'c'){ px = o.x; pz = o.z; R = o.r + rad; }
+          else { segClosest(ent.x, ent.z, o.ax, o.az, o.bx, o.bz, _cp); px = _cp.x; pz = _cp.z; R = o.hw + rad; }
+          var dx = ent.x - px, dz = ent.z - pz, d2 = dx*dx + dz*dz;
+          if (d2 < R*R){
+            var d = Math.sqrt(d2);
+            if (d < 1e-4){ dx = ent.x || 0.01; dz = ent.z || 0.01; d = Math.sqrt(dx*dx + dz*dz); } // al centro: spingi verso l'esterno
+            ent.x = px + dx/d*R; ent.z = pz + dz/d*R;
+            _hit.o = o; _hit.nx = dx/d; _hit.nz = dz/d;
+          }
+        }
+      }
+      return _hit;
+    }
+    function overlapSolid(x, z, rad){
+      if (!solids.length || !solidCells) return null;
+      var cx = Math.floor(x + SG_HALF), cz = Math.floor(z + SG_HALF);
+      if (cx < 0 || cz < 0 || cx >= SC_N || cz >= SC_N) return null;
+      var list = solidCells[cz*SC_N + cx]; if (!list) return null;
+      for (var i = 0; i < list.length; i++){ var o = list[i], d;
+        if (o.k === 'c'){ var dx = x - o.x, dz = z - o.z; d = Math.sqrt(dx*dx + dz*dz) - o.r; }
+        else d = pointSegDist(x, z, o.ax, o.az, o.bx, o.bz) - o.hw;
+        if (d < rad) return o; }
+      return null;
+    }
+    function moveCrossesWall(ox, oz, nx, nz){
+      for (var i = 0; i < solids.length; i++){ var o = solids[i];
+        if (o.k === 's' && segsCross(ox, oz, nx, nz, o.ax, o.az, o.bx, o.bz)) return true; }
+      return false;
+    }
+    function foeRad(en){ return 0.38 * ETYPES[en.type].scale + 0.15; }
+    // direzione dell'orda: campo di percorso dentro la griglia, linea retta fuori
+    function foeSteer(en, toHeart, dx, dz, dl){
+      if (!solids.length || en.digger || dl < 2.2) return null;
+      if (Math.abs(en.x) > SG_HALF - 1 || Math.abs(en.z) > SG_HALF - 1) return null;
+      return fieldDir(toHeart ? heartField : playerField, en.x, en.z);
+    }
+    // dopo il passo: collisione, e se l'ostacolo sbarra la strada lo si assalta
+    function foeCollide(en, cfg, dt, dx, dz){
+      if (!solids.length) return;
+      if (en.digger){ // i Fossori passano SOTTO muri ed edifici: terra sollevata
+        var od = overlapSolid(en.x, en.z, 0.2);
+        if (od && Math.random() < 0.45) spawnParticles(en.x, groundH(en.x, en.z) + 0.3, en.z, 2, 0x6b543a, 2.2, 0.45, -3, 1.4);
+        en.under = !!od;
+        return;
+      }
+      var h = pushOut(en, foeRad(en), 'foe');
+      if (!h.o) return;
+      var into = -(dx*h.nx + dz*h.nz);
+      if (into < 0.45) return; // scivola lungo il bordo
+      var o = h.o;
+      if (o.atkFrame !== solidFrame){ o.atkFrame = solidFrame; o.atkN = 0; }
+      if (o.atkN >= o.cap){ // in attesa: si allarga lungo l'ostacolo invece di impilarsi
+        var sg = (en.seed % 2 < 1) ? 1 : -1;
+        en.x += -h.nz * sg * 1.3 * dt; en.z += h.nx * sg * 1.3 * dt;
+        return;
+      }
+      o.atkN++;
+      en.face = Math.atan2(-h.nx, -h.nz);
+      if (en.atkCd <= 0){
+        en.atkCd = 1.0; en.atkAnimT = 1;
+        damageBuilding(o.b, cfg.dmg * SIEGE_MUL, en.x - h.nx*0.4, en.z - h.nz*0.4);
+      }
+    }
+    function apexThrough(en, px, pz, dt){ // l'Apex sfonda: rallentato, colpi pesanti agli edifici, mai incastrato
+      if (!solids.length) return;
+      var o = overlapSolid(en.x, en.z, 1.6);
+      if (!o) return;
+      en.x = px + (en.x - px) * 0.35; en.z = pz + (en.z - pz) * 0.35;
+      en.apexBldCd = (en.apexBldCd || 0) - dt;
+      if (en.apexBldCd <= 0){
+        en.apexBldCd = 0.55;
+        damageBuilding(o.b, ETYPES.apex.dmg * 3, en.x, en.z);
+        G.shake = Math.max(G.shake, 0.18);
+      }
+    }
+    /* --- danni, crollo, riparazione --- */
+    function damageBuilding(b, dmg, sx, sz){
+      if (!b || !b.built || b.dead) return;
+      var before = b.hp / b.maxHp;
+      b.hp -= dmg; b.hitT = 0.2;
+      b.numAcc = (b.numAcc || 0) + dmg; b.numX = sx; b.numZ = sz;
+      b.sfxT = (b.sfxT || 0);
+      if (b.sfxT <= 0){ b.sfxT = 0.3; sfx(b.id === 'muroPietra' || b.id === 'torrePietra' || b.id === 'castelloMinore' ? 'shield' : 'woodChop', { x: sx, z: sz, vol: 0.32 }); }
+      if (Math.random() < 0.35) spawnParticles(sx, groundH(sx, sz) + 1.1, sz, 2, b.id === 'muroPietra' ? 0x9a948a : 0x8a6a44, 2.2, 0.35, -4, 1);
+      if (b.hp <= 0){ destroyBuilding(b); return; }
+      var after = b.hp / b.maxHp;
+      if (Math.floor(before*3) !== Math.floor(after*3)) fieldDirty = true; // la strada più comoda cambia
+    }
+    function destroyBuilding(b){
+      if (b.dead) return;
+      b.dead = true; b.hp = 0;
+      if (b.numAcc >= 1){ bldFloat(b, b.numAcc); b.numAcc = 0; }
+      var ix = G.buildings.indexOf(b); if (ix >= 0) G.buildings.splice(ix, 1);
+      removeBldBar(b);
+      ruins.push({ obj: b.obj, t: 0, lean: (Math.random() < 0.5 ? -1 : 1) * rr(0.5, 0.9), y0: b.obj.position.y });
+      var pts = b.seg ? Math.max(2, Math.round(b.seg.len / 2.5)) : 1;
+      for (var i = 0; i < pts; i++){
+        var f = pts === 1 ? 0.5 : i / (pts - 1);
+        var px = b.seg ? b.seg.ax + (b.seg.bx - b.seg.ax)*f : b.x, pz = b.seg ? b.seg.az + (b.seg.bz - b.seg.az)*f : b.z;
+        spawnParticles(px, groundH(px, pz) + 1.2, pz, 18, 0x8a7a66, 4.5, 0.8, -3, 2);
+      }
+      sfx('woodBreak', { x: b.x, z: b.z, vol: 0.9 }); sfx('boom', { x: b.x, z: b.z, vol: 0.5 });
+      G.shake = Math.max(G.shake, 0.22);
+      if (b.id === 'capanna' && typeof VG !== 'undefined' && VG){
+        VG.smoke = VG.smoke.filter(function(s){ if (Math.abs(s.userData.x - b.x) < 0.1 && Math.abs(s.userData.z - b.z) < 0.1){ VG.grp.remove(s); return false; } return true; });
+      }
+      if (crollToastT <= 0){
+        crollToastT = 1.6;
+        showToast('Crollato: ' + bldName(b.id) + (b.id === 'capanna' ? ' — 2 posti letto persi.' : b.id === 'cancello' ? ' — l\'orda entra dal cancello!' : '!'));
+      }
+      glog('buildingDestroyed', { card: b.id });
+      solidsDirty = true;
+    }
+    function bldFloat(b, amount){
+      var y = groundH(b.numX, b.numZ) + (b.seg ? 2.6 : (b.obj.userData.muzzleY || 2.5) * 0.7 + 1);
+      spawnFloat(b.numX, y, b.numZ, String(Math.max(1, Math.round(amount))), '#ffb38a', false, false, amount);
+    }
+    // barra della vita sopra l'edificio (solo quando è danneggiato)
+    var BAR_BG = new THREE.SpriteMaterial({ color: 0x160d07, transparent: true, opacity: 0.78, depthWrite: false });
+    function ensureBldBar(b){
+      if (b.bar) return b.bar;
+      var bg = new THREE.Sprite(BAR_BG), fm = new THREE.SpriteMaterial({ color: 0x7dff8a, transparent: true, opacity: 0.95, depthWrite: false });
+      var fg = new THREE.Sprite(fm); fg.center.set(0, 0.5);
+      scene.add(bg); scene.add(fg);
+      var w = b.seg ? Math.min(3.2, 1.2 + b.seg.len * 0.12) : 2.0;
+      var y = groundH(b.x, b.z) + (b.seg ? (b.id === 'muroPietra' ? 4.0 : 3.4) : Math.max(3.2, (b.obj.userData.muzzleY || 2.5) + 1.6));
+      b.bar = { bg: bg, fg: fg, w: w, y: y };
+      bg.position.set(b.x, y, b.z); bg.scale.set(w + 0.12, 0.26, 1); bg.renderOrder = 998; fg.renderOrder = 999;
+      return b.bar;
+    }
+    function removeBldBar(b){ if (!b.bar) return; scene.remove(b.bar.bg); scene.remove(b.bar.fg); b.bar.fg.material.dispose(); b.bar = null; }
+    function updateBldBar(b){
+      var f = b.hp / b.maxHp;
+      if (f >= 0.999){ if (b.bar){ b.bar.bg.visible = false; b.bar.fg.visible = false; } return; }
+      var bar = ensureBldBar(b);
+      bar.bg.visible = bar.fg.visible = true;
+      bar.fg.position.set(b.x - bar.w/2, bar.y, b.z);
+      bar.fg.scale.set(Math.max(0.01, bar.w * f), 0.16, 1);
+      bar.fg.material.color.setHex(f > 0.6 ? 0x7dff8a : f > 0.3 ? 0xffc14d : 0xff5a4a);
+    }
+    function completeBuildingHp(b){ b.maxHp = buildingMaxHp(b); b.hp = b.maxHp; b.numAcc = 0; b.hitT = 0; solidsDirty = true; }
+    /* --- tick: griglie, numeri, scossoni, crolli, riparazioni --- */
+    function solidsTick(dt){
+      if (!G || !G.buildings) return;
+      solidFrame++;
+      if (solidsDirty){ solidsDirty = false; rebuildSolids(); }
+      hfCool -= dt; pfCool -= dt; crollToastT -= dt;
+      if (solids.length){
+        if (fieldDirty && hfCool <= 0){ fieldDirty = false; hfCool = 0.4; solidPen = null; buildHeartField(); pfCell = -1; }
+        var p = G.player, cell = Math.floor((p.z + SG_HALF)/SG_CELL)*SG_N + Math.floor((p.x + SG_HALF)/SG_CELL);
+        if (pfCool <= 0 && (cell !== pfCell || !playerField)){ pfCool = 0.25; pfCell = cell; buildPlayerField(); }
+      } else { heartField = null; playerField = null; }
+      bldNumT -= dt;
+      var flushNums = bldNumT <= 0; if (flushNums) bldNumT = 0.35;
+      var repair = G.phase === 'pause' && villagers.length > 0;
+      var rate = 0.045 + 0.01 * Math.min(6, villagers.length);
+      for (var i = 0; i < G.buildings.length; i++){
+        var b = G.buildings[i];
+        if (!b.built || b.dead || !b.maxHp) continue;
+        if (b.sfxT > 0) b.sfxT -= dt;
+        if (flushNums && b.numAcc >= 1){ bldFloat(b, b.numAcc); b.numAcc = 0; }
+        if (repair && b.hp < b.maxHp){
+          var before = b.hp / b.maxHp;
+          b.hp = Math.min(b.maxHp, b.hp + b.maxHp * rate * dt);
+          if (Math.random() < 0.06) spawnParticles(b.x + rr(-1, 1), groundH(b.x, b.z) + 1.2, b.z + rr(-1, 1), 1, 0xffd98a, 1.4, 0.4, 0.6, 0.8);
+          if (Math.floor(before*3) !== Math.floor((b.hp / b.maxHp)*3)) fieldDirty = true;
+        }
+        var o = b.obj, ud = o.userData;
+        if (ud.baseX === undefined){ ud.baseX = o.position.x; ud.baseZ = o.position.z; }
+        var dmgF = 1 - b.hp / b.maxHp;
+        if (b.hitT > 0){
+          b.hitT -= dt;
+          var j = Math.sin(G.time * 70) * 0.06 * (b.hitT / 0.2);
+          o.position.x = ud.baseX + j; o.position.z = ud.baseZ - j * 0.6;
+        } else { o.position.x = ud.baseX; o.position.z = ud.baseZ; }
+        o.rotation.z = dmgF > 0.35 ? (dmgF - 0.35) * 0.09 : 0; // si inclina quando è malridotto
+        if (dmgF > 0.66 && Math.random() < 0.03) spawnParticles(b.x + rr(-1, 1), groundH(b.x, b.z) + 1.6, b.z + rr(-1, 1), 1, 0x5a5048, 1, 0.6, 1.2, 1.2);
+        updateBldBar(b);
+      }
+      for (var r = ruins.length - 1; r >= 0; r--){
+        var ru = ruins[r]; ru.t += dt;
+        ru.obj.rotation.z = ru.lean * Math.min(1, ru.t / 0.7) * 0.9;
+        ru.obj.position.y = ru.y0 - Math.max(0, ru.t - 0.3) * 2.6;
+        if (ru.t > 1.6){ scene.remove(ru.obj); ruins.splice(r, 1); }
+      }
+    }
+    function resetSolids(oldG){
+      if (oldG && oldG.buildings) oldG.buildings.forEach(removeBldBar);
+      ruins.forEach(function(ru){ scene.remove(ru.obj); }); ruins = [];
+      solids = []; zoneBlds = []; solidCells = null; solidPen = null; heartField = null; playerField = null; solidsDirty = true; pfCell = -1;
+    }
+
+    /* --- piazzamento dei muri: tratto trascinato --- */
+    function wallSnap(x, z, exclude){
+      var best = null, bd = 1.4*1.4;
+      G.buildings.forEach(function(b){
+        if (!b.seg || b === exclude) return;
+        [[b.seg.ax, b.seg.az], [b.seg.bx, b.seg.bz]].forEach(function(e){
+          var d = dist2(x, z, e[0], e[1]); if (d < bd){ bd = d; best = { x: e[0], z: e[1] }; }
+        });
+      });
+      return best;
+    }
+    function wallFreeLen(id){ var sp = WALL_SPEC[id]; return sp.free + (id === 'muro' ? Math.max(0, cardLvl(id) - 1) : 0); }
+    function wallMaxLen(id){
+      var sp = WALL_SPEC[id], free = wallFreeLen(id);
+      if (!sp.perM) return sp.max;
+      return Math.min(sp.max, free + Math.floor((G.sparks || 0) / sp.perM));
+    }
+    function wallCost(id, len){ var sp = WALL_SPEC[id]; return sp.perM ? Math.ceil(Math.max(0, len - wallFreeLen(id)) * sp.perM) : 0; }
+    function wallValid(id, ax, az, bx, bz){
+      var sp = WALL_SPEC[id], len = Math.sqrt((bx - ax)*(bx - ax) + (bz - az)*(bz - az));
+      if (len < sp.min - 0.01) return 'corto';
+      if (Math.sqrt(ax*ax + az*az) > BUILD_R + 0.6 || Math.sqrt(bx*bx + bz*bz) > BUILD_R + 0.6) return 'fuori';
+      if (pointSegDist(0, 0, ax, az, bx, bz) < 4.2) return 'falò';
+      for (var i = 0; i < VILLAGE_SPOTS.length; i++){ var s = VILLAGE_SPOTS[i];
+        if (s.x === 0 && s.z === 0) continue;
+        if (pointSegDist(s.x, s.z, ax, az, bx, bz) < s.r * 0.7 + sp.hw) return 'edificio'; }
+      for (var j = 0; j < G.buildings.length; j++){ var b = G.buildings[j];
+        if (b.seg){
+          var share = dist2(ax, az, b.seg.ax, b.seg.az) < 0.01 || dist2(ax, az, b.seg.bx, b.seg.bz) < 0.01
+                   || dist2(bx, bz, b.seg.ax, b.seg.az) < 0.01 || dist2(bx, bz, b.seg.bx, b.seg.bz) < 0.01;
+          if (share) continue;
+          if (segSegDist(ax, az, bx, bz, b.seg.ax, b.seg.az, b.seg.bx, b.seg.bz) < sp.hw + WALL_SPEC[b.id].hw + 0.15) return 'muro';
+        } else if (pointSegDist(b.x, b.z, ax, az, bx, bz) < solidR(b) + sp.hw + 0.3) return 'edificio';
+      }
+      return '';
+    }
+    var WALL_WHY = { corto: 'troppo corto', fuori: 'fuori dall\'area del villaggio', 'falò': 'troppo vicino al falò', edificio: 'passa sopra un edificio', muro: 'si sovrappone a un altro muro' };
+    function ghostify(obj){
+      var mats = [];
+      obj.traverse(function(o){
+        if (o.isMesh){ o.material = o.material.clone(); o.material.transparent = true; o.material.opacity = 0.55; o.material.depthWrite = false; o.castShadow = false; mats.push(o.material); }
+      });
+      return mats;
+    }
+    function startWallPlacement(id){
+      G.placing = { id: id, seg: true, stage: 0, obj: null, mats: [], x: 6, z: 6, ax: 0, az: 0, bx: 0, bz: 0, len: 0, glen: -1, valid: false, why: '', foot: 0.6 };
+      buildRing.visible = true; placeRing.visible = true;
+      document.getElementById('placeHint').classList.add('on');
+      glog('placementStart', { card: id, seg: true });
+      updatePlacement();
+    }
+    function updateWallPlacement(pt){
+      var pl = G.placing, sp = WALL_SPEC[pl.id], hint = document.getElementById('placeHint'), name = bldName(pl.id);
+      var snap = wallSnap(pt.x, pt.z);
+      if (pl.stage === 0){
+        var sx = snap ? snap.x : pt.x, sz = snap ? snap.z : pt.z;
+        pl.x = sx; pl.z = sz;
+        pl.valid = Math.sqrt(sx*sx + sz*sz) <= BUILD_R + 0.6 && Math.sqrt(sx*sx + sz*sz) > 4.2;
+        if (pl.obj){ scene.remove(pl.obj); pl.obj = null; pl.glen = -1; }
+        placeRing.position.set(sx, groundH(sx, sz) + 0.12, sz); placeRing.scale.set(0.9, 0.9, 1);
+        placeRing.material.color.setHex(pl.valid ? (snap ? 0xffd23e : 0x7dff8a) : 0xff5a5a);
+        hint.textContent = name + ': clic sul punto di INIZIO' + (snap ? ' (agganciato al muro)' : '') + ' · Esc annulla';
+        hint.classList.toggle('bad', !pl.valid);
+        return;
+      }
+      var ex = pt.x, ez = pt.z, dx = ex - pl.ax, dz = ez - pl.az, len = Math.sqrt(dx*dx + dz*dz), maxL = wallMaxLen(pl.id);
+      if (len > maxL && len > 0){ ex = pl.ax + dx/len*maxL; ez = pl.az + dz/len*maxL; len = maxL; }
+      var snapE = wallSnap(ex, ez);
+      if (snapE){ var sl = Math.sqrt(dist2(snapE.x, snapE.z, pl.ax, pl.az)); if (sl <= maxL + 0.3 && sl > 0.5){ ex = snapE.x; ez = snapE.z; len = sl; } else snapE = null; }
+      pl.bx = ex; pl.bz = ez; pl.len = len;
+      pl.why = wallValid(pl.id, pl.ax, pl.az, ex, ez);
+      var cost = wallCost(pl.id, len);
+      if (!pl.why && cost > G.sparks) pl.why = 'scintille';
+      pl.valid = !pl.why;
+      var gl = Math.round(Math.max(0.5, len) * 4) / 4;
+      if (gl !== pl.glen){
+        if (pl.obj) scene.remove(pl.obj);
+        pl.obj = makeWallSeg(pl.id, gl, wallInSign(pl.ax, pl.az, ex, ez)); pl.mats = ghostify(pl.obj); setBuildPhase(pl.obj, 1);
+        scene.add(pl.obj); pl.glen = gl;
+      }
+      if (len > 0.05) placeWallObj(pl.obj, pl.ax, pl.az, ex, ez);
+      var tint = pl.valid ? 0x8aff9a : 0xff6b6b;
+      pl.mats.forEach(function(m){ if (m.color) m.color.setHex(tint); });
+      placeRing.position.set(ex, groundH(ex, ez) + 0.12, ez); placeRing.scale.set(0.9, 0.9, 1);
+      placeRing.material.color.setHex(pl.valid ? (snapE ? 0xffd23e : 0x7dff8a) : 0xff5a5a);
+      hint.textContent = name + ': ' + len.toFixed(1) + ' m' + (sp.perM ? ' · ' + (cost ? cost + ' ✦' : 'gratis') + ' (' + wallFreeLen(pl.id) + ' m gratis, poi ' + sp.perM + ' ✦/m, max ' + sp.max + ' m)' : '')
+        + (pl.why ? ' — ' + (pl.why === 'scintille' ? 'Scintille insufficienti' : WALL_WHY[pl.why]) : ' — clic per confermare') + ' · tasto destro: ricomincia';
+      hint.classList.toggle('bad', !pl.valid);
+    }
+    function confirmWallPlacement(){
+      var pl = G.placing;
+      if (pl.stage === 0){
+        if (!pl.valid){ showToast('Inizio non valido: dentro l\'area del villaggio e lontano dal falò.'); sfx('shield'); return false; }
+        pl.ax = pl.x; pl.az = pl.z; pl.stage = 1; sfx('build', { vol: 0.4 });
+        updatePlacement();
+        return false;
+      }
+      if (!pl.valid){ showToast('Muro non valido: ' + (pl.why === 'scintille' ? 'Scintille insufficienti.' : (WALL_WHY[pl.why] || 'posizione') + '.')); sfx('shield'); return false; }
+      return commitWall(pl.id, pl.ax, pl.az, pl.bx, pl.bz);
+    }
+    function commitWall(id, ax, az, bx, bz){
+      var len = Math.sqrt(dist2(ax, az, bx, bz)), cost = wallCost(id, len);
+      if (wallValid(id, ax, az, bx, bz) || cost > G.sparks) return false;
+      G.sparks -= cost;
+      var hi = G.hand.indexOf(id); if (hi >= 0) G.hand.splice(hi, 1);
+      var obj = makeWallSeg(id, len, wallInSign(ax, az, bx, bz));
+      placeWallObj(obj, ax, az, bx, bz); scene.add(obj);
+      var total = Math.max(2.2, (5.2 - cardLvl('forgia')*0.7) * clamp(len / 5, 0.7, 3.2));
+      var site = { id: id, obj: obj, x: (ax + bx)/2, z: (az + bz)/2, foot: 0.6, seg: { ax: ax, az: az, bx: bx, bz: bz, len: len },
+                   built: false, progress: 0, total: total, cd: rr(0.2, 0.8) };
+      G.buildings.push(site); G.buildQueue.push(site);
+      setBuildPhase(obj, 0.03);
+      glog('placementConfirm', { card: id, len: Math.round(len*10)/10, cost: cost });
+      if (G.placing) cancelPlacement(true);
+      showToast('Gli abitanti costruiscono: ' + bldName(id) + ' (' + len.toFixed(1) + ' m' + (cost ? ', ' + cost + ' ✦' : '') + ')…');
+      sfx('build'); refreshPauseBar();
+      return true;
+    }
+
     /* ---------- Costruzioni degli abitanti ---------- */
     function updateBuilds(dt){
+      solidsTick(dt);
       var dm = dmgMul();
       // cantieri: fondamenta -> struttura -> tetto, abitanti sul posto
       var site = null;
@@ -8250,7 +8819,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         setBuildPhase(b.obj, clamp(b.progress, 0.03, 1));
         if (Math.random() < 0.35) spawnParticles(b.x + rr(-1.2,1.2), 0.7, b.z + rr(-1.2,1.2), 1, 0xa87f4a, 1.4, 0.4, -2, 0.8);
         if (b.progress >= 1 && !b.built){
-          b.built = true; setBuildPhase(b.obj, 1);
+          b.built = true; setBuildPhase(b.obj, 1); completeBuildingHp(b);
           sfx('bell', { vol: 0.5 }); showToast(cardById(b.id).name + ' completata!');
           glog('buildingDone', { card: b.id }); villageOnBuilt(b);
         }
@@ -8364,14 +8933,19 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       // abitanti: al cantiere o in giro per il villaggio allargato
       villagers.forEach(function(vil, idx){
         var target = G.buildQueue.length ? G.buildQueue[0] : null;
-        if (target){
+        if (target && target.seg){ // lungo il muro, dal lato del villaggio
+          var sg = target.seg, tf = ((idx % 3) + 0.5) / 3, wx2 = sg.ax + (sg.bx - sg.ax)*tf, wz2 = sg.az + (sg.bz - sg.az)*tf;
+          var nl = sg.len || 1, nx2 = -(sg.bz - sg.az)/nl, nz2 = (sg.bx - sg.ax)/nl;
+          if (nx2 * -wx2 + nz2 * -wz2 < 0){ nx2 = -nx2; nz2 = -nz2; }
+          vil.tx = wx2 + nx2*1.3; vil.tz = wz2 + nz2*1.3;
+        } else if (target){
           var ang = idx * 2.2 + 0.6;
           vil.tx = target.x + Math.cos(ang)*(target.foot + 0.9);
           vil.tz = target.z + Math.sin(ang)*(target.foot + 0.9);
         } else if (Math.random() < 0.004){ villagerWander(vil); }
         var dx = vil.tx - vil.x, dz = vil.tz - vil.z, dl = Math.sqrt(dx*dx + dz*dz);
         var working = !!(target && dl < 0.7) || (!target && vil.act === 'chop' && dl < 0.5);
-        if (dl > 0.4){ vil.x += dx/dl*3.1*dt; vil.z += dz/dl*3.1*dt; }
+        if (dl > 0.4){ vil.x += dx/dl*3.1*dt; vil.z += dz/dl*3.1*dt; pushOut(vil, 0.35, 'vil'); }
         vil.g.position.set(vil.x, groundH(vil.x, vil.z), vil.z);
         vil.g.rotation.y = dl > 0.4 ? Math.atan2(dx, dz) : (target ? Math.atan2(target.x - vil.x, target.z - vil.z) : (vil.face !== undefined ? vil.face : vil.g.rotation.y));
         animateHumanoid(vil.g, performance.now()/1000 + vil.phase, dl > 0.4 ? 3 : 0, working);
@@ -8541,7 +9115,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       updateAim();
       if (G.placing){
         updatePlacement();
-        if (e.button === 2) cancelPlacement();
+        if (e.button === 2){ if (G.placing.seg && G.placing.stage === 1){ G.placing.stage = 0; updatePlacement(); } else cancelPlacement(); }
         else if (e.button === 0) confirmPlacement();
         return;
       }
@@ -8647,11 +9221,17 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       G.moveX = mx; G.moveZ = mz;
       var spd = 9 * (1 + cardLvl('stivali')*0.08 + cardLvl('passoLeggero')*0.06 + (G.auraT > 0 ? 0.12 : 0)) * (p.dashT > 0 ? 3.1 : 1);
       if (p.dashT > 0) spawnParticles(p.x, groundH(p.x,p.z)+0.55, p.z, 2, 0xc9b8ff, 0.7, 0.32, 0.2, 0.5); // scia dello scatto
+      var _ox = p.x, _oz = p.z;
       if (ml > 0.05){
         p.dashDirX = mx; p.dashDirZ = mz;
         p.x += mx * spd * dt; p.z += mz * spd * dt;
       } else if (p.dashT > 0 && p.dashDirX !== undefined){
         p.x += p.dashDirX * spd * dt; p.z += p.dashDirZ * spd * dt;
+      }
+      if (solids.length){ // a piccoli passi: anche lo scatto si ferma o scivola sul muro
+        var mvx = p.x - _ox, mvz = p.z - _oz, nst = Math.max(1, Math.ceil(Math.sqrt(mvx*mvx + mvz*mvz) / 0.3));
+        p.x = _ox; p.z = _oz;
+        for (var st = 0; st < nst; st++){ p.x += mvx/nst; p.z += mvz/nst; pushOut(p, 0.45, 'hero'); }
       }
       var rr3 = Math.sqrt(p.x*p.x + p.z*p.z);
       if (rr3 > ARENA_R){ p.x *= ARENA_R/rr3; p.z *= ARENA_R/rr3; }
@@ -8832,7 +9412,8 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       projs.forEach(function(p){ p.active = false; });
       crates.forEach(function(c){ c.alive = true; c.mesh.visible = true; });
       if (old && old.buildings) old.buildings.forEach(function(b){ scene.remove(b.obj); });
-      if (old && old.placing) scene.remove(old.placing.obj);
+      if (old && old.placing && old.placing.obj) scene.remove(old.placing.obj);
+      resetSolids(old);
       slotState.offers = []; slotState.spinning = false; slotState.jackpot = false; slotState.revealed = false; slotState.synergy = false;
       if (old && old.allies) old.allies.forEach(function(al){ al.slot.used = false; al.slot.g.visible = false; });
       mouseAttack = false; touchAttack = false; padAttack = false;
@@ -10164,9 +10745,18 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       giveSparks: function(n){ if (G) G.sparks += n; },
       giveCard: function(id){ var c = cardById(id); if (c) applyCard(c, false); },
       startPlacement: function(id){ startPlacement(id); },
-      placeAt: function(x, z){ if (!G.placing) return false; G.placing.x = x; G.placing.z = z; G.placing.valid = placementValid(x, z, G.placing.foot); G.placing.obj.position.set(x, groundH(x,z), z); return confirmPlacement(); },
+      placeWall: function(id, ax, az, bx, bz){ if (!G) return false; return commitWall(id, ax, az, bx, bz); },
+      wallCheck: function(id, ax, az, bx, bz){ return wallValid(id, ax, az, bx, bz) || 'ok'; },
+      solids: function(){ return solids.map(function(o){ return { id: o.b.id, k: o.k, gate: o.gate, hp: Math.round(o.b.hp), maxHp: o.b.maxHp, cap: o.cap }; }); },
+      hitBuilding: function(i, d){ var b = G.buildings[i]; if (b) damageBuilding(b, d || 100, b.x, b.z); return b ? Math.round(b.hp) : null; },
+      completeBuilds: function(){ G.buildQueue.forEach(function(b){ b.progress = 1; }); },
+      fieldAt: function(x, z, heart){ var f = fieldDir(heart ? heartField : playerField, x, z); return f ? { x: Math.round(f.x*100)/100, z: Math.round(f.z*100)/100 } : null; },
+      placeAt: function(x, z){ if (!G.placing) return false;
+        if (G.placing.seg){ var rl = Math.sqrt(x*x + z*z) || 1, tx = -z/rl, tz = x/rl, hl = G.placing.id === 'cancello' ? 1.6 : 2.5;
+          return commitWall(G.placing.id, x - tx*hl, z - tz*hl, x + tx*hl, z + tz*hl); }
+        G.placing.x = x; G.placing.z = z; G.placing.valid = placementValid(x, z, G.placing.foot); G.placing.obj.position.set(x, groundH(x,z), z); return confirmPlacement(); },
       placing: function(){ return G.placing ? { id: G.placing.id, valid: G.placing.valid, x: G.placing.x, z: G.placing.z } : null; },
-      buildings: function(){ return G.buildings.map(function(b){ return { id: b.id, x: Math.round(b.x*10)/10, z: Math.round(b.z*10)/10, built: b.built, progress: Math.round(b.progress*100)/100 }; }); },
+      buildings: function(){ return G.buildings.map(function(b){ return { id: b.id, x: Math.round(b.x*10)/10, z: Math.round(b.z*10)/10, built: b.built, progress: Math.round(b.progress*100)/100, hp: b.hp !== undefined ? Math.round(b.hp) : null, maxHp: b.maxHp || null, len: b.seg ? Math.round(b.seg.len*10)/10 : null }; }); },
       villagers: function(){ return villagers.length; },
       invuln: function(){ return G.player.invulnT; },
       log: function(){ return G.log.slice(); },
@@ -10179,7 +10769,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.11.7',
+      version: 'v0.12.0',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });

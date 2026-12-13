@@ -1,12 +1,12 @@
 {
-  "version": "0.11.7",
+  "version": "0.12.0",
   "released": "2026-12-13",
-  "notes": "La Slot che Gira: la Slot delle Scoperte riparte sempre a ogni pausa e a ogni alba del Ciclo Ancestrale, rune animate anche al primo giro; nuovo suono di selezione del menù principale in pietra e legno.",
+  "notes": "Le Mura: muri, cancello ed edifici ora fermano l'orda, che li assalta e li fa crollare. Muri a tratto trascinato (clic inizio, clic fine). Il cancello lascia passare te e gli abitanti ma è il punto debole dell'assedio. L'orda cerca varchi e cancello; i Fossori scavano sotto, l'Apex sfonda. Gli abitanti riparano in pausa e di giorno.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "8969260730fa119ef4d12cb18276c709dc0e91bc87d31ddd43c0452b107835a0",
-      "size": 20598875
+      "sha256": "a919ba6ff52df1f4e857b73fdb16772bb32af9184765ea417ccba156225c95e1",
+      "size": 20635501
     }
   }
 }
