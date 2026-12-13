@@ -1,12 +1,12 @@
 {
-  "version": "0.11.1",
-  "released": "2026-12-12",
-  "notes": "Ciclo Ancestrale + Le Lingue: bandiere all'avvio e transizione intro sul fuoco (Claude), modalità giorno/notte (Bubu)",
+  "version": "0.11.2",
+  "released": "2026-12-13",
+  "notes": "Lo Stemma: lo stemma dipinto del gioco nell'intro e nel menù",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "9aaed110fe43bc6ee132477c2a520d90c7541e097a399fbe4e243748e22985a9",
-      "size": 18569710
+      "sha256": "642c0fdc543fd03ccbb22df8d0dc8857db49461e594c6dafe14622cf1a3e4798",
+      "size": 18720380
     }
   }
 }
