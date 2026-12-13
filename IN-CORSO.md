@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | **App .exe + sito v0.11.5**: ripacchettamento Electron payload live v0.11.5, icona stemma; allineamento sito ufficiale | App Electron / sito ufficiale | 13/12 | src/index.html non toccato (codice solo Claude) |
 | Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 
 
