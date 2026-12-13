@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 003, cinque quadri rimanenti dell’intro | `assets/intro/`, `assets/ASSETS.md` | 13/12/2026 | Branch `codex/intro-quadri` |
+| Codex | Richiesta 003, cinque quadri finali dell’intro | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) · Selce, Bronzo, Ferro, Feudale e Campione, con quattro piani, compositi e punti degli effetti. |
 
 
 
@@ -24,7 +24,6 @@
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
-- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): stile dei quadri 2 e 3 **approvato da Nicholas il 13/12**: Codex può procedere con i quadri 1, 4, 5, 6 e 7.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
