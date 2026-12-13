@@ -154,6 +154,14 @@
 | `assets/intro/07-campione/medio.webp` | Quadro 7 · Il campione, scena nel piano medio (fuoco: 18% 76%) | 2400 × 1350 | 53752 | OpenAI ImageGen | 2026-12-13 | [intro-07-campione](#intro-07-campione) |
 | `assets/intro/07-campione/primo.webp` | Quadro 7 · Il campione, primo piano | 2400 × 1350 | 176954 | OpenAI ImageGen | 2026-12-13 | [intro-07-campione](#intro-07-campione) |
 | `assets/intro/07-campione/completo.webp` | Quadro 7 · Il campione, composizione di controllo da quattro strati | 1920 × 1080 | 161522 | OpenAI ImageGen | 2026-12-13 | [intro-07-campione](#intro-07-campione) |
+| `assets/models/orda-bestiale/bear.glb` | Bruto · Orso Cel Shading 3D animato (5 clip: Idle, Walk, Run, Attack, Death; ~495 KB gzip) | 3D GLB · 7508 facce | 1128116 | WildMesh_3D (CC BY 4.0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/bear_alpha.glb` | Mini-Boss · Orso Alfa 3D animato con occhi rossi e zanne (4 clip: Idle, Run, Attack, Death; ~119 KB gzip) | 3D GLB · 740 facce | 294236 | Khyoocumber (CC BY 4.0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/stag.glb` | Cervo Possente 3D animato (5 clip: Idle, Walk, Gallop, Attack, Death; ~153 KB gzip) | 3D GLB | 415264 | Quaternius (CC0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/fox.glb` | Divisore + Cuccioli · Volpe 3D animata (5 clip: Idle, Walk, Gallop, Attack, Death; ~136 KB gzip) | 3D GLB | 342996 | Quaternius (CC0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/husky.glb` | Corridore · Lupo Branco 3D animato variante scura (5 clip: Idle, Walk, Gallop, Attack, Death; ~136 KB gzip) | 3D GLB | 342516 | Quaternius (CC0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/rat.glb` | Fossore · Ratto Scavatore 3D animato (5 clip: Idle, Walk, Run, Attack, Death; ~159 KB gzip) | 3D GLB | 513404 | Quaternius (CC0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/snake.glb` | Sputatore · Serpente 3D animato con zanne (4 clip: Idle, Walk, Attack, Jump; ~56 KB gzip) | 3D GLB | 220172 | Quaternius (CC0) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
+| `assets/models/orda-bestiale/anteprima-3d.png` | Anteprima render reale Three.js dei 7 modelli 3D dell'Orda Bestiale | 1520 × 731 | 125541 | Three.js (render verifica) | 2026-12-13 | [orda-bestiale-3d](#orda-bestiale-3d) |
 
 ## Prompt di generazione
 
@@ -440,3 +448,7 @@ Paint a new 16:9 widescreen original ERA OF TEETH ending frame. The young champi
 | `#mat_legno` | Legno di capanne, casse, staccionate | `assets/textures/legno-quercia.webp` (Codex) | Stagionato (−22% saturazione, −28% luminosità); ricavata da Claude |
 | `#mat_pietra` | Pietre, rocce, basamenti | `assets/textures/pietra-arenaria.webp` (Codex) | Colore di Codex × crepe e licheni della pietra precedente; ricavata da Claude |
 | `--tex-legno`, `--tex-pietra` (CSS) | Cornici delle carte di legno e di pietra | `legno-quercia.webp`, `pietra-arenaria.webp` (Codex) | Usate così come consegnate |
+
+### orda-bestiale-3d
+
+Modelli 3D animati `.glb` approvati da Nicholas il 13/12/2026 per sostituire i 5 mostri fantasy (`orc`, `yeti`, `dragon`, `goleling`, `slime`) con vere bestie 3D coerenti con il Campione e gli abitanti. Tutti i file sono stati ottimizzati tagliando le animazioni superflue (solo le 4–5 clip standard lette da `qClipFor`), convertendo `KHR_materials_pbrSpecularGlossiness` in `pbrMetallicRoughness` su `bear.glb`, comprimendo le texture RGB opache e verificandoli nel bundle Three.js + GLTFLoader reale di `src/index.html` con 0 errori. Dettaglio licenze CC0 / CC BY 4.0 e crediti in `assets/models/orda-bestiale/CREDITS.md`.
