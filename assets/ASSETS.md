@@ -440,3 +440,7 @@ Paint a new 16:9 widescreen original ERA OF TEETH ending frame. The young champi
 | `#mat_legno` | Legno di capanne, casse, staccionate | `assets/textures/legno-quercia.webp` (Codex) | Stagionato (−22% saturazione, −28% luminosità); ricavata da Claude |
 | `#mat_pietra` | Pietre, rocce, basamenti | `assets/textures/pietra-arenaria.webp` (Codex) | Colore di Codex × crepe e licheni della pietra precedente; ricavata da Claude |
 | `--tex-legno`, `--tex-pietra` (CSS) | Cornici delle carte di legno e di pietra | `legno-quercia.webp`, `pietra-arenaria.webp` (Codex) | Usate così come consegnate |
+
+## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
+
+Non generati con l'IA: modelli di terzi CC0 e CC BY 4.0. Elenco, ruoli, verifica delle licenze e testo di attribuzione in `assets/models/ORDA-BESTIALE-LICENZE.md`.
