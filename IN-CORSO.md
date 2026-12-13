@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Horde DNA · Pelle di Cenere** (proposta e illustrazione di Codex, branch `codex/horde-dna-pelle-di-cenere`, già su main): avviso con illustrazione e testo su due righe, illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | `src/index.html`: banner mutazioni, Codex dell'orda | 13/12 16:50 | Il sigillo «◆ Contromossa» nella slot c'è già |
 | Bubu | Icona .exe app Electron da `assets/brand/icona.ico` (stemma v0.11.2) + allineamento sito v0.11.2 | App Windows / sito, NON src/index.html | 13/12 | Ordine Nicholas 13/12; codice gioco solo Claude in questo giro |
 
 
