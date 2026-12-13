@@ -16,12 +16,13 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | **Brief collisioni vere per Claude**: proposta in `docs/proposte/2026-12-13-collisioni-vere.md` (nemici fermati da muri/capanne, HP edifici, Fossori bypass, campione scivola) | docs/proposte + IN-CORSO | 13/12 | src/index.html non toccato (codice solo Claude) |
 
 
 ## In attesa / da decidere
 
 - **Codex — richiesta 005 Orda bestiale** (`docs/richieste/codex-005-orda-bestiale.md`): 3 prove (Corridore lupo, Bruto orso, Portascudo cinghiale + Corridore Pelle di Cenere) in attesa; ok di Nicholas prima delle altre tre bestie e delle varianti per era. Decisione Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia» (supera «unico lupo Apex»).
+
+- **Proposta collisioni vere** (`docs/proposte/2026-12-13-collisioni-vere.md`, brief Bubu su richiesta Nicholas 13/12): muri/capanne/edifici fermano l'orda, HP edifici e distruzione, Fossori bypass scavando, Campione scivola e dash non attraversa; priorità alta prima dell'integrazione orda bestiale. In attesa di Claude (fattibilità/performance, implementazione) e giudizio Nicholas in playtest Ciclo 3 notti.
 
 
 
@@ -33,6 +34,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.7 «La Slot che Gira»** (playtest di Nicholas): Slot delle Scoperte che non girava riparata (stato azzerato a ogni pausa e alba del Ciclo, timer del giro tracciati, rune animate anche al primo giro); suono di selezione del menù principale in pietra e legno, discreto anche scorrendo veloce | Pubblicata 13/12, verificata live (manifest + sha256). Test automatici OK in run classica e Ciclo Ancestrale; **MANUAL TEST REQUIRED** sul PC di Nicholas (giro della slot e suono del menù) |
 | Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
 | Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
