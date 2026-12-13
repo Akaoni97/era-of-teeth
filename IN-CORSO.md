@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 004, completamento delle icone del menù | `assets/menu/`, `assets/ASSETS.md` | 13/12/2026 | WebP 128×128, visualizzazione a 40 px · PR #7 |
 
 
 
@@ -23,7 +24,6 @@
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
-- **Codex — richiesta 004** (`docs/richieste/codex-004-icone-menu.md`): icone menù principale, 3 prove (GIOCA, Codex, Opzioni) a dimensione reale 26/30 px in attesa dell'ok di Nicholas prima delle altre 4. Decisione Nicholas 13/12: «Brief icone a Codex».
 - **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): stile dei quadri 2 e 3 **approvato da Nicholas il 13/12**: Codex può procedere con i quadri 1, 4, 5, 6 e 7.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
@@ -35,12 +35,13 @@
 | Chi | Cosa | Risultato |
 |---|---|---|
 | Codex | Richiesta 004, tre prove icone menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · GIOCA, Codex dell’Orda e Opzioni, con confronto a 26/30 px e 40 px. |
+| Claude | **Release v0.11.3 «Pelle di Cenere»**: avviso Horde DNA con l'illustrazione di Codex e testo su due righe; illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | Pubblicata 13/12 · verificata live e in automatico a 1366×768 e 1920×1080 · MANUAL TEST REQUIRED in partita |
+| Bubu | **Icona .exe stemma v0.11.2**: app Windows ripacchettata con `assets/brand/icona.ico` (7/7 icone RT_ICON verificate), payload live v0.11.2 hash verificato, config 0.11.2 | Zip aggiornato 13/12 · MANUAL TEST REQUIRED (avvio/icona sul PC di Nicholas; cache icone Explorer possibile) |
 | Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
 | Bubu | **Release v0.11.1 «Ciclo Ancestrale e Le Lingue»** (riparazione): merge a 3 vie base v0.10.3 + v0.10.4 Claude (bandiere lingue all'avvio, via sirene intro, transizione intro→menù sul fuoco) + v0.11.0 Bubu (Ciclo Ancestrale), sovrascritta per base vecchia | Pubblicata 12/12 e verificata live (manifest e hash payload) · MANUAL TEST REQUIRED (giudizio Ciclo Ancestrale: ritmo giorno/notte, buio, FPS notturni sul PC di Nicholas) |
 | Claude | **Release v0.10.4 «Le Lingue»**: bandiere delle lingue all'avvio, via le sirene dall'intro, transizione intro→menù sul fuoco | Pubblicata 12/12, poi sovrascritta dalla v0.11.0 su base v0.10.3; ripristinata nella v0.11.1 |
 | Bubu | **Release v0.11.0 «Ciclo Ancestrale»**: modalità Giorno/Notte (giorno costruzione a tempo, tramonto annuncio Horde DNA sulle fortificazioni, notte ondata al buio, alba Slot con contromossa, 12 notti, run classica intatta) integrata sopra v0.10.3 | Pubblicata 12/12 su «buta dentro il ciclo ancestrale» di Nicholas · MANUAL TEST REQUIRED (ritmo, buio, FPS notturni sul suo PC) |
 | Claude | **Release v0.10.3 «Il Fuoco Eterno»**: intro dipinta a strati sui quadri di Nicholas, audio dal primo tasto, testi IT/EN/FR/ES secondo la lingua del sistema | Pubblicata 12/12 22:20 · verificata live · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
-| Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
 | Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. **Stile approvato da Nicholas il 13/12** · Codex sbloccato sugli altri cinque quadri |
 | Claude | **24 illustrazioni dell'Età del Bronzo** (Codex, PR #5) integrate nel gioco (`CARD_IMG`, ora 53) | In `src/index.html` dal 12/12 21:15, **non pubblicata** · verificato in gioco: le carte Bronzo nella slot mostrano l'illustrazione, 0 errori |
 | Claude | **Release v0.10.2 «Le Carte del Bronzo»**: 24 illustrazioni di Codex per le carte del Bronzo | Pubblicata 12/12 21:25 su via libera di Nicholas · manifest e hash del payload verificati live |
