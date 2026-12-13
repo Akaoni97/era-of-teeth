@@ -16,13 +16,13 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
 ## In attesa / da decidere
 
 - **Codex — richiesta 005 Orda bestiale** (`docs/richieste/codex-005-orda-bestiale.md`): 3 prove (Corridore lupo, Bruto orso, Portascudo cinghiale + Corridore Pelle di Cenere) in attesa; ok di Nicholas prima delle altre tre bestie e delle varianti per era. Decisione Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia» (supera «unico lupo Apex»).
 
-- **Proposta collisioni vere** (`docs/proposte/2026-12-13-collisioni-vere.md`, brief Bubu su richiesta Nicholas 13/12): muri/capanne/edifici fermano l'orda, HP edifici e distruzione, Fossori bypass scavando, Campione scivola e dash non attraversa; priorità alta prima dell'integrazione orda bestiale. In attesa di Claude (fattibilità/performance, implementazione) e giudizio Nicholas in playtest Ciclo 3 notti.
 
 
 

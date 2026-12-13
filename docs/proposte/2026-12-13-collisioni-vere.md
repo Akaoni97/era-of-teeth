@@ -1,6 +1,10 @@
 # Collisioni vere: muri, capanne ed edifici fermano l'orda
 
-**Stato:** PROPOSTA — in attesa di Claude (implementazione) e Nicholas (giudizio)
+**Stato:** APPROVATA da Nicholas il 13/12/2026 — implementazione Claude, release diretta (scelta di Nicholas: «Sì, e pubblica subito»)
+
+**Scelte di Nicholas (13/12):** muri a **tratto trascinato** (clic inizio, clic fine, costo per lunghezza); **cancello chiuso ma più debole** (passano Campione e abitanti, l'orda deve sfondarlo: punto d'assedio).
+
+**Aggiunte di Claude dopo la lettura del codice:** (1) i nemici oggi camminano in linea retta: serve una mappa di percorso verso il falò, ricalcolata solo quando si costruisce, così l'orda aggira i muri e punta a buchi e cancello; (2) la regola di piazzamento lascia ~1 m tra edifici: muri e cancello devono potersi unire per chiudere il perimetro.
 **Classe:** STRUCTURAL (cambia il senso di fortificarsi, in run classica e Ciclo Ancestrale)
 **Priorità:** ALTA — prima dell'integrazione dell'orda bestiale (richiesta Codex 005): le bestie nuove devono nascere in un mondo solido, non da rifare dopo.
 **Autore brief:** Bubu, su richiesta di Nicholas (13/12/2026: «Lo scontro fra personaggi e ostacoli capanne, muri e i nemici come siamo messi?» → brief a Claude, che dirige i lavori; codice solo Claude, `src/index.html` non toccato da Bubu).
