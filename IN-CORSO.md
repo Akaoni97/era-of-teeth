@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Tre prove delle carte Feudali | assets/cards e assets/ASSETS.md | 13/12/2026 | Castello Minore, Spadone, Specchio di Ghiaccio. Serie completa in attesa di approvazione. |
 
 
 ## In attesa / da decidere
@@ -41,6 +40,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Tre prove Feudali: Castello Minore, Spadone e Specchio di Ghiaccio | Branch codex/feudal-age-cards · Archivio, copie da gioco e anteprima. Le altre 18 carte attendono la conferma dello stile. |
 | Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
 | Claude | **Release v0.13.0 «L'Orda Bestiale»** (decisione di Nicholas: solo bestie vere animate in 3D): via orc/yeti/dragon/goleling/slime; incorporati bear, bear_alpha, stag, fox, husky, rat, snake (+ wolf, bull, spider). Ruoli: Corridori lupi/husky, Divisori e Mini volpi, Sputatori serpenti, Portascudo toro con scudo e zanne, Bruti orso/cervo, Orso Alfa mini-boss (ondate 5, 7, 8, 10, 11), Fossori ratti (ragni di notte nel Ciclo). Occhi rossi, tinte d'era, Pelle di Cenere; crediti CC BY 4.0 (licenze verificate sulle pagine Sketchfab, vedi `assets/models/ORDA-BESTIALE-LICENZE.md`). La richiesta Codex 005 (orda bestiale 2D) è superata dai modelli 3D | Pubblicata 13/12, verificata live (manifest + sha256). **MANUAL TEST REQUIRED**: leggibilità dei ruoli in ondata piena, FPS, Orso Alfa |
