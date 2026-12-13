@@ -342,3 +342,11 @@ Studio cleanup of the supplied 16:9 dawn painting. Keep the sky colors, EXACT hi
 | `assets/intro/originale-notte-quattro-ere.png` («Quattro ere attorno al fuoco eterno») | Intro, quadro 1: la notte del primo fuoco | 1672×941 | Generata da Nicholas con ChatGPT (immagini OpenAI) | 12/12/2026 | *Da fornire da Nicholas* |
 | `assets/intro/originale-tramonto-ere.png` | Intro, quadro 2: le quattro ere intorno al fuoco al tramonto | 1672×941 | Generata da Nicholas con ChatGPT (immagini OpenAI) | 12/12/2026 | *Da fornire da Nicholas* |
 | `assets/intro/notte_{cielo,terra,primo,completo}.webp`, `assets/intro/tramonto_{cielo,terra,primo,completo}.webp` | Strati per la parallasse (cielo / terra / primo piano), ricavati da Claude dagli originali: maschere a mano e ricostruzione delle parti nascoste | 1672×941 | Derivati degli originali | 12/12/2026 | — |
+
+## Stemma (13/12/2026)
+
+| File | Uso | Dimensioni | Modello | Data | Prompt |
+|---|---|---|---|---|---|
+| `assets/brand/stemma-originale.jpg` | Stemma del gioco (originale con sfondo) | 2048×2048 | Generato da Nicholas con ChatGPT (immagini OpenAI) | 13/12/2026 | Prompt di partenza scritto da Claude: «Emblem for a video game called "ERA OF TEETH". Painterly, textured, mature style… crown of curved white beast fangs… single living flame… four small symbols (stone axe, bronze anvil, iron sword, castle tower)… no text» (il risultato contiene comunque il titolo inciso) |
+| `assets/brand/stemma.png`, `stemma-{512,256,128}.webp` | Stemma ritagliato da Claude (sfondo trasparente): intro, menù, icona della finestra | 1696×1895 e ridotti | Derivati | 13/12/2026 | — |
+| `assets/brand/icona-1024.png`, `assets/brand/icona.ico` | Icona dell'app Windows (da applicare nel progetto Electron) | 1024×1024; ICO 16–256 | Derivati | 13/12/2026 | — |

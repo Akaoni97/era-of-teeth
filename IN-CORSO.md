@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Stemma dipinto** di Nicholas: ritaglio, intro (logo), menù, favicon, file icona per l'app | `src/index.html`: logo dell'intro e intestazione del menù; `assets/brand/` | 13/12 15:30 | Pubblico appena verificato |
 
 
 
@@ -34,6 +33,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
 | Bubu | **Release v0.11.1 «Ciclo Ancestrale e Le Lingue»** (riparazione): merge a 3 vie base v0.10.3 + v0.10.4 Claude (bandiere lingue all'avvio, via sirene intro, transizione intro→menù sul fuoco) + v0.11.0 Bubu (Ciclo Ancestrale), sovrascritta per base vecchia | Preparata 12/12, upload in corso · MANUAL TEST REQUIRED (gate lingue, intro, Ciclo sul PC di Nicholas) |
 | Claude | **Release v0.10.4 «Le Lingue»**: bandiere delle lingue all'avvio, via le sirene dall'intro, transizione intro→menù sul fuoco | Pubblicata 12/12, poi sovrascritta dalla v0.11.0 su base v0.10.3; ripristinata nella v0.11.1 |
 | Bubu | **Release v0.11.0 «Ciclo Ancestrale»**: modalità Giorno/Notte (giorno costruzione a tempo, tramonto annuncio Horde DNA sulle fortificazioni, notte ondata al buio, alba Slot con contromossa, 12 notti, run classica intatta) integrata sopra v0.10.3 | Pubblicata 12/12 su «buta dentro il ciclo ancestrale» di Nicholas · MANUAL TEST REQUIRED (ritmo, buio, FPS notturni sul suo PC) |
