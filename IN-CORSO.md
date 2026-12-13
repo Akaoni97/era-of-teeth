@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **HUD Reliquia** (approvato da Nicholas, `docs/proposte/2026-12-13-hud-reliquia.md`): materiali reali per era, medaglione Campione, Bussola, Altare del Falò, castoni, binario XP, Apex predatorio; stessi ID DOM | `src/index.html`: HUD (CSS/HTML/JS di aggiornamento), opzione FPS | 13/12 22:40 | release dopo verifica 1920×1080 e 1366×768 + robot |
 
 
 ## In attesa / da decidere

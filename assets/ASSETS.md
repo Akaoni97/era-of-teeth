@@ -220,7 +220,6 @@
 | `assets/frames/reliquia-slot-1920.webp` | Simulazione Slot a 1920 × 1080: Pietra, Bronzo, Ferro | 1920 × 1080 | 128664 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
 | `assets/frames/reliquia-slot-1366.webp` | Simulazione Slot a 1366 × 768: Bronzo, Ferro, Feudale | 1366 × 768 | 131400 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
 | `assets/frames/reliquia-codex.webp` | Confronto delle quattro miniature Codex | 820 × 370 | 52178 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
-<<<<<<< HEAD
 | `assets/cards/castelloMinore.webp` | Castello Minore, archivio | 800 × 600 | 90950 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
 | `assets/cards/castelloMinore@game.webp` | Castello Minore, copia di gioco | 400 × 300 | 31328 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
 | `assets/cards/spadone.webp` | Spadone, archivio | 800 × 600 | 91034 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
@@ -265,7 +264,6 @@
 | `assets/cards/cuoreDrago.webp` | Cuore di Drago, archivio | 800 × 600 | 77800 | OpenAI ImageGen | 2026-12-13 | [feudale-atlante-5](#feudale-atlante-5) |
 | `assets/cards/cuoreDrago@game.webp` | Cuore di Drago, copia di gioco | 400 × 300 | 25866 | OpenAI ImageGen | 2026-12-13 | [feudale-atlante-5](#feudale-atlante-5) |
 | `assets/cards/anteprima-feudale.webp` | 21 carte Feudali, vista pulita e con etichetta simulata | 1488 × 1184 | 380860 | Composizione dei WebP di gioco | 2026-12-13 | [feudale-serie](#feudale-serie) |
-=======
 | `assets/hud/hud-pietra.webp` | Superficie interna HUD Età della Pietra (pelle conciata su legno), archivio | 512 × 512 | 29256 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-pietra](#hud-reliquia-pietra) |
 | `assets/hud/hud-pietra@game.webp` | Superficie interna HUD Età della Pietra, copia di gioco | 256 × 256 | 5568 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-pietra](#hud-reliquia-pietra) |
 | `assets/hud/hud-bronzo.webp` | Superficie interna HUD Età del Bronzo (bronzo martellato e patina), archivio | 512 × 512 | 45910 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-bronzo](#hud-reliquia-bronzo) |
@@ -279,7 +277,6 @@
 | `assets/hud/anteprima-ferro.webp` | Anteprima HUD Reliquia · Età del Ferro + Notte + Assedio | 1187 × 698 | 48626 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-feudale.webp` | Anteprima HUD Reliquia · Età Feudale + Pausa costruzione | 1187 × 698 | 54872 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-apex-arrivo.webp` | Anteprima sequenza predatoria arrivo Apex | 1536 × 731 | 34628 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
->>>>>>> origin/codex/hud-reliquia
 
 ## Prompt di generazione
 
