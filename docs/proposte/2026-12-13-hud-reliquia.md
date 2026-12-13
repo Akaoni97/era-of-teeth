@@ -1,6 +1,6 @@
 # HUD Reliquia — interfaccia materica per era e arrivo Apex
 
-**Stato: APPROVATA da Nicholas il 13/12/2026** (stile materico con veri materiali dipinti delle 4 ere e sequenza predatoria Apex verificati su anteprima interattiva).
+**Stato: APPROVATA da Nicholas il 13/12/2026 · IMPLEMENTATA da Claude in v0.14.0 «L'HUD Reliquia» (13/12/2026, pubblicata e verificata live)** (stile materico con veri materiali dipinti delle 4 ere e sequenza predatoria Apex verificati su anteprima interattiva).
 **Giudizio di Nicholas:** l'HUD attuale (5 scatole semitrasparenti da prototipo + barra Apex magenta) stona con il livello raggiunto da carte Reliquia, stemma, menù premium e Orda Bestiale 3D. Ha approvato l'HUD costruito con materiali reali per era (pelle e ossa, bronzo martellato con patina, ferro battuto con rivetti, pietra da castello con stoffa cremisi e ceralacca) e l'arrivo Apex cupo/predatorio (senza viola/rosa).
 **Ruoli:** texture interne e anteprime su branch `codex/hud-reliquia` (`assets/hud/`); integrazione HTML/CSS/JS in `src/index.html` a cura di **Claude** (dopo v0.13.1).
 

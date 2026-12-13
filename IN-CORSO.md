@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **HUD Reliquia** (approvato da Nicholas, `docs/proposte/2026-12-13-hud-reliquia.md`): materiali reali per era, medaglione Campione, Bussola, Altare del Falò, castoni, binario XP, Apex predatorio; stessi ID DOM | `src/index.html`: HUD (CSS/HTML/JS di aggiornamento), opzione FPS | 13/12 22:40 | release dopo verifica 1920×1080 e 1366×768 + robot |
 
 
 ## In attesa / da decidere
@@ -41,6 +40,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.14.0 «L'HUD Reliquia»** (proposta approvata da Nicholas): 4 materiali HUD di Codex incorporati, cornici/castoni/binario/sigillo ricavati all'avvio dalle cornici Reliquia; medaglione Campione (runa ambra del Mago, tremito ai colpi), Bussola (ondata, tempo, era, avanzamento, arco Sole/Luna inciso nel Ciclo), sigillo Horde DNA ossidiana/osso/rosso, Altare del Falò con «Sotto assedio», castoni LMB e RMB/R, binario XP; Apex con avviso predatorio ~2,2 s e barra in ossidiana con tacche 66%/33%. Tutti gli ID DOM conservati. FPS spostato nelle Opzioni (spento di base) | Pubblicata 13/12, verificata live (manifest + sha256). Prove automatiche a 1920×1080 e 1366×768 (4 ere, Ciclo notte, Mago, Apex, assedio, pausa: 0 errori); robot: run classica 12/12 e Ciclo senza errori né blocchi. **MANUAL TEST REQUIRED**: leggibilità a ondata piena, durata/impatto dell'avviso Apex, cambio materiale tra ere, FPS, layout touch |
 | Claude | **Release v0.13.3 «Le Cornici Giuste»** (playtest Nicholas: «le scritte vanno sopra la pietra»): testo delle carte Reliquia dentro il pannello scuro, misurato per ogni cornice (Feudale lontano dal sigillo); rimpicciolimento automatico solo se il testo non ci sta (Codex: 100/100 dentro, 33 ridotte, minimo 72%); categoria e rarità come targhette sull'illustrazione. Robot: aiuti anche al tramonto del Ciclo | Pubblicata 13/12, verificata live. **MANUAL TEST REQUIRED**: leggibilità del testo ridotto sulle carte piccole |
 | Claude | **Release v0.13.2 «Le Cento Carte»**: 21 illustrazioni Feudali di Codex (PR #13) nel gioco, **100/100 carte illustrate**; testo delle carte Feudali spostato dal sigillo di ceralacca della cornice. Robot di collaudo: run classica e Ciclo intere senza errori | Pubblicata 13/12, verificata live |
 | Claude | **Release v0.13.1 «Le Reliquie del Ferro»**: cornici Reliquia di Codex verificate e corrette (alone di focus e bagliore contromossa sulla cornice), 26 illustrazioni del Ferro nel gioco (79/100), andatura delle bestie dalla velocità vera (fermo/passo/corsa, zampe a ritmo, curve morbide), nuovo suono dei colpi sintetizzato. Nuovo **robot di collaudo** `tools/playtest-bot.mjs` (`npm run playtest`): run classica + Ciclo intere senza errori né blocchi | Pubblicata 13/12, verificata live. **MANUAL TEST REQUIRED**: suono dei colpi, movimento delle bestie |
