@@ -16,8 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Horde DNA · Pelle di Cenere** (proposta e illustrazione di Codex, branch `codex/horde-dna-pelle-di-cenere`, già su main): avviso con illustrazione e testo su due righe, illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | `src/index.html`: banner mutazioni, Codex dell'orda | 13/12 16:50 | Il sigillo «◆ Contromossa» nella slot c'è già |
-| Bubu | Icona .exe app Electron da `assets/brand/icona.ico` (stemma v0.11.2) + allineamento sito v0.11.2 | App Windows / sito, NON src/index.html | 13/12 | Ordine Nicholas 13/12; codice gioco solo Claude in questo giro |
 
 
 
@@ -36,6 +34,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Icona .exe stemma v0.11.2**: app Windows ripacchettata con `assets/brand/icona.ico` (7/7 icone RT_ICON verificate), payload live v0.11.2 hash verificato, config 0.11.2 | Zip aggiornato 13/12 · MANUAL TEST REQUIRED (avvio/icona sul PC di Nicholas; cache icone Explorer possibile) |
 | Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
 | Bubu | **Release v0.11.1 «Ciclo Ancestrale e Le Lingue»** (riparazione): merge a 3 vie base v0.10.3 + v0.10.4 Claude (bandiere lingue all'avvio, via sirene intro, transizione intro→menù sul fuoco) + v0.11.0 Bubu (Ciclo Ancestrale), sovrascritta per base vecchia | Pubblicata 12/12 e verificata live (manifest e hash payload) · MANUAL TEST REQUIRED (giudizio Ciclo Ancestrale: ritmo giorno/notte, buio, FPS notturni sul PC di Nicholas) |
 | Claude | **Release v0.10.4 «Le Lingue»**: bandiere delle lingue all'avvio, via le sirene dall'intro, transizione intro→menù sul fuoco | Pubblicata 12/12, poi sovrascritta dalla v0.11.0 su base v0.10.3; ripristinata nella v0.11.1 |
