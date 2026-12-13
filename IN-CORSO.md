@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | **Brief collisioni vere per Claude**: proposta in `docs/proposte/2026-12-13-collisioni-vere.md` (nemici fermati da muri/capanne, HP edifici, Fossori bypass, campione scivola) | docs/proposte + IN-CORSO | 13/12 | src/index.html non toccato (codice solo Claude) |
 
 
 ## In attesa / da decidere
