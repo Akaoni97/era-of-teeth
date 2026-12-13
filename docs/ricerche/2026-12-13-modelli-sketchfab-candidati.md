@@ -1,14 +1,3 @@
-# Modelli Sketchfab candidati — ricerca Bubu 13/12/2026
-
-> **Per controllo di Claude/OpenBot** (ordine di Nicholas, 13/12/2026: «metti tutto nella repo che faccio controllare tutto da OpenBot»).
->
-> - Ricerca Bubu del 13/12/2026: prima sul filtro di Nicholas (downloadable + licenza CC0), poi allargata a CC-BY su sua richiesta («cerca altro, edifici, tutto ciò che ci può venire bene per il gioco»).
-> - **Niente è stato scaricato** e niente entra nel gioco senza l'ok di Nicholas, che approva prima guardando le prove.
-> - **A Claude/OpenBot**: controllare licenze esatte, stile (maturo/painterly, niente cartoon), rig/animazioni e peso di ogni candidato serio, e proporre le prove da mostrare a Nicholas.
-> - Collegamento: richiesta Codex 005 Orda bestiale (`docs/richieste/codex-005-orda-bestiale.md`) — i candidati bestie qui sotto sono alternative/complementi alle prove dipinte; CC-BY richiede attribuzione nei crediti e registro in `assets/ASSETS.md`.
-
----
-
 # Modelli Sketchfab candidati — ERA OF TEETH
 
 Ricerca 13/12/2026 su filtro Nicholas: downloadable + licenza `7c23a1ba438d4306920229c12afcb5f9` = **CC0 Public Domain** (verificato via API `/v3/licenses`; parametro API `license=cc0`). Nessun download, nessun login. **Niente entra nel gioco senza ok di Nicholas.**
@@ -90,3 +79,41 @@ Ora esistono candidati veri: lupo animato (Stylized Wolf, Alpha Wolf), orso real
 | [Campfire](https://sketchfab.com/3d-models/none-fb573067b02f49e193e293b6112e7712) | Tactical_Beard | CC-BY | 412 | Falò leggerissimo |
 
 Rischi comuni: attribuzione CC-BY obbligatoria in crediti/ASSETS.md; stile da verificare visivamente prima dell'ok (lowpoly/stylized possono stonare col maturo painterly); peso texture non noto da API; rig/clip bestie da provare in motore.
+
+## Personaggi per le 4 ere (13/12/2026)
+Ricerca API Sketchfab: downloadable, CC0/CC-BY, <60k facce, preferenza riggati/animati e stile maturo. Nessun download/login; Nicholas approva prima. **Verdetto:** non esiste un quartetto coerente stesso volto/stile; i candidati animati maturi sono pochi, molti sono low-poly/cartoon o con 1 sola clip. Firma Campione (cresta zanne, cicatrice rossa, mantello sinistro, occhi ambra) va aggiunta come accessori/texture in ogni caso.
+
+### Età della Pietra
+| Modello | Autore | Licenza | Anim | Facce | Stile/giudizio |
+|---|---|---|---|---|---|
+| [Barbarian Sword](https://sketchfab.com/3d-models/none-40b7e5247fc746589c11ffb704f4601c) | I.V.S. Art | CC-BY | 12 | 3.868 | Hand-painted low-poly, idle/walk/run/attack; tag cartoon, da rimaterializzare materico. Miglior funzionalità Pietra |
+| [Barbarian Warrior](https://sketchfab.com/3d-models/none-ee6c917eaf564186a77a70ddba691e19) | Stuffin3D.com | CC0 | 0 | 29.665 | Barbaro muscoloso pelliccia/tatuaggi, PBR, T-pose rig-ready AI; maturo ma da riggare/animare |
+| [Caveman](https://sketchfab.com/3d-models/none-c40196d300df412e87a6b855a5c7b551) | Max Shapovalov | CC-BY | 0 | 6.514 | Low-poly con rig dichiarato; stile da verificare, rischio cartoon |
+
+### Età del Bronzo
+| Modello | Autore | Licenza | Anim | Facce | Stile/giudizio |
+|---|---|---|---|---|---|
+| [Ancient indian warrior](https://sketchfab.com/3d-models/none-dba79e75dd7e4c32aa9867bd231f7914) | RustyGREINDER | CC-BY | 1 | 40.706 | Armatura antica game-ready, protagonista; autore chiede avviso nei commenti, 1 clip |
+| [Free Game Character - Ancient](https://sketchfab.com/3d-models/none-19e18c8e8d5941deb3f9dd0a2a349b56) | Kaan Tezcan | CC-BY | 1 | 52.076 | Mixamo-rigged, armatura antica; pesante ma sotto soglia, volto/firma da aggiungere |
+| [Greek Mythology Warrior](https://sketchfab.com/3d-models/none-513a348aa1374e6f8befe311453738a3) | mburakgozutok | CC-BY | 0 | 9.974 | Bronzo greco/elmo corinzio realistico; statico, riferimento o rig da fare |
+
+### Età del Ferro
+| Modello | Autore | Licenza | Anim | Facce | Stile/giudizio |
+|---|---|---|---|---|---|
+| [Animated Warrior](https://sketchfab.com/3d-models/none-b554d2a933134a2788832982afae359e) | Fikso | CC-BY | 28 | 15.982 | PBR stylized, spadone, set animazioni ricco; miglior funzionalità Ferro |
+| [Stylized viking (rigify rig)](https://sketchfab.com/3d-models/none-54757df4c7c34a63a0f48916d33fd2f3) | SlagPerch 3D | CC-BY | 8 | 45.888 | PBR 2K, mocap, tag cartoonish/beginner; pesante e coerenza dubbia |
+| [Virtual model Armor Svend](https://sketchfab.com/3d-models/none-4130491785d7482eb81142d127722c0d) | ChamberSu | CC-BY | 1 | 40.718 | Armatura medievale Mixamo/UE5 game-ready; 1 clip, serie Svend con varianti tunica/armatura |
+
+### Età Feudale
+| Modello | Autore | Licenza | Anim | Facce | Stile/giudizio |
+|---|---|---|---|---|---|
+| [Armored King](https://sketchfab.com/3d-models/none-e3978fb660cf47278485d44eeba488ef) | Calviking073 | CC-BY | 4 | 17.291 | Cavaliere/re corazzato rigged/animated PBR WIP; equilibrato |
+| [Medieval Knight \| Sculpture \| Game ready](https://sketchfab.com/3d-models/none-6cdd055b4afa41eb9360dbbfe75c7f10) | by__Rx | CC-BY | 1 | 41.654 | Sculpt ZBrush maturo, Mixamo idle; solo 1 clip, volto coperto da elmo |
+| [Knight with Cape](https://sketchfab.com/3d-models/none-6640834cd5b64771ad99105b3c16c1a0) | HI3D.cc | CC-BY | 3 | 15.160 | Nero/oro + mantello rosso, idle/walk/run; AI auto-rig, mantello/spada pesati male sulle gambe |
+
+### Quartetto consigliato per prova
+1. Pietra: Barbarian Sword — animazioni complete, leggero.
+2. Bronzo: Ancient indian warrior — armatura antica credibile.
+3. Ferro: Animated Warrior — 28 animazioni PBR.
+4. Feudale: Armored King — rig/animazioni e peso equilibrati.
+Coerenza tra loro **bassa** (autori/stili diversi): prova visiva affiancata obbligatoria, rimaterializzazione palette ere + firma Campione comune. Alternativa più matura ma più lavoro: Stuffin3D Barbarian CC0 + Greek Mythology Warrior + Armor Svend + Medieval Knight Sculpture, con rig/animazioni da costruire/retargeting Mixamo.

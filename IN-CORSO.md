@@ -16,10 +16,12 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta `docs/proposte/2026-12-13-campione-unico-quaternius.md` + catalogo Sketchfab aggiornato sezione personaggi ere | `docs/proposte/`, `docs/ricerche/`, IN-CORSO · src/index.html non toccato | 13/12 21:20 | per controllo Claude/OpenBot, in coda Orda Bestiale 3D |
 
 
 ## In attesa / da decidere
+
+- **Campione unico Quaternius potenziato** (`docs/proposte/2026-12-13-campione-unico-quaternius.md`, APPROVATA Nicholas 13/12): Claude/OpenBot controlla e prepara prove visive stesso uomo 4 ere + mago a dimensione reale; ok Nicholas prima di integrazione in `src/index.html`. In coda Orda Bestiale 3D (v0.13.0 live). Catalogo Sketchfab aggiornato con sezione personaggi ere.
+
 
 - **Catalogo Sketchfab da controllare** (`docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, ricerca Bubu 13/12 CC0 + CC-BY, niente scaricato): Claude/OpenBot controlla licenze/stile/rig e propone prove; Nicholas approva prima di qualsiasi introduzione. Collegato a richiesta 005 Orda bestiale.
 
@@ -38,6 +40,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
 | Claude | **Release v0.13.0 «L'Orda Bestiale»** (decisione di Nicholas: solo bestie vere animate in 3D): via orc/yeti/dragon/goleling/slime; incorporati bear, bear_alpha, stag, fox, husky, rat, snake (+ wolf, bull, spider). Ruoli: Corridori lupi/husky, Divisori e Mini volpi, Sputatori serpenti, Portascudo toro con scudo e zanne, Bruti orso/cervo, Orso Alfa mini-boss (ondate 5, 7, 8, 10, 11), Fossori ratti (ragni di notte nel Ciclo). Occhi rossi, tinte d'era, Pelle di Cenere; crediti CC BY 4.0 (licenze verificate sulle pagine Sketchfab, vedi `assets/models/ORDA-BESTIALE-LICENZE.md`). La richiesta Codex 005 (orda bestiale 2D) è superata dai modelli 3D | Pubblicata 13/12, verificata live (manifest + sha256). **MANUAL TEST REQUIRED**: leggibilità dei ruoli in ondata piena, FPS, Orso Alfa |
 | Bubu | **Personaggi Sketchfab per le 4 ere**: ricerca CC0/CC-BY downloadable <60k facce, 3 candidati per era nel catalogo Sketchfab, quartetto prova consigliato | Catalogo aggiornato 13/12 in goal files e `docs/ricerche/`; nessun quartetto coerente stesso volto, prova visiva e ok Nicholas prima · src/index.html non toccato |
 | Bubu | **Catalogo modelli Sketchfab in repo**: ricerca CC0 (filtro Nicholas) + allargata CC-BY edifici/props/bestie animate, copia in `docs/ricerche/` per controllo Claude/OpenBot | In repo 13/12, in attesa controllo licenze/stile/rig e prove; niente scaricato, ok Nicholas prima · src/index.html non toccato |
