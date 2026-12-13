@@ -27,7 +27,7 @@
 
 
 
-- **Carte Reliquia + Codex richiesta 006 cornici** (`docs/proposte/2026-12-13-carte-reliquia.md`, `docs/richieste/codex-006-cornici-carte.md`): decisione Nicholas 13/12 «Reliquia: cornice materiale per era» (illustrazioni ok, layout esterno troppo cartoon). Codex: 3 prove cornici Pietra/Bronzo/Feudale, ok Nicholas prima di Ferro/rarità/serie; Claude: layout e integrazione dopo le prove.
+- **Carte Reliquia, richiesta Codex 006**: Nicholas ha approvato le quattro cornici. Integrate nello Slot e nel Codex sul branch `codex/reliquia-in-gioco` con Orda Bestiale v0.13.0. Varianti di rarità e sigillo di contromossa restano da realizzare.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
