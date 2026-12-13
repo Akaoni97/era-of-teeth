@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | **Brief carte Reliquia** (scelta Nicholas 13/12: illustrazioni ok, layout esterno troppo cartoon): proposta layout + richiesta Codex 006 cornici materiale per era | `docs/proposte/2026-12-13-carte-reliquia.md`, `docs/richieste/codex-006-cornici-carte.md` | 13/12 19:54 | src/index.html non toccato; Claude layout/integrazione, Codex cornici |
 | Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
