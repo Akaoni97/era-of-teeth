@@ -131,8 +131,13 @@ async function playRun(modo) {
         await page.evaluate(m => (m ? __EOT.dusk() : __EOT.ready()), st.ciclo);
       }
     }
-    const r = await page.evaluate(([n, dt]) => __EOT.sim(n, dt), [STEP, DT]);
-    if (r) { cur.worstMs = Math.max(cur.worstMs, r.worst); cur.simMs.push(r.worst); }
+    const r = await page.evaluate(([mortale, n, dt]) => { // fuori dall'ondata (pausa, giorno, tramonto) valgono gli stessi aiuti
+      const G = __EOT.G(); if (!mortale) G.heart = 1e6;
+      const before = G.heartDmgTotal || 0, out = __EOT.sim(n, dt);
+      out.lost = (G.heartDmgTotal || 0) - before; if (!mortale && G.state === 'playing') G.heart = G.heartMax || 500;
+      return out;
+    }, [MORTALE, STEP, DT]);
+    if (r) { cur.worstMs = Math.max(cur.worstMs, r.worst); cur.simMs.push(r.worst); cur.heartDmg = (cur.heartDmg || 0) + (r.lost || 0); }
   }
   if (cur) waves.push(cur);
   const final = await page.evaluate(() => ({ state: __EOT.G().state, wave: __EOT.G().wave, won: !!__EOT.G().won, kills: __EOT.G().kills, loopError: __EOT.loopError() }));
