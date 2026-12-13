@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 004, completamento delle icone del menù | `assets/menu/`, `assets/ASSETS.md` | 13/12/2026 | WebP 128×128, visualizzazione a 40 px · PR #7 |
 
 
 
@@ -34,7 +33,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
-| Codex | Richiesta 004, tre prove icone menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · GIOCA, Codex dell’Orda e Opzioni, con confronto a 26/30 px e 40 px. |
+| Codex | Richiesta 004, icone del menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · Sette WebP trasparenti 128×128, anteprima in menù a 40 px. |
 | Claude | **Release v0.11.3 «Pelle di Cenere»**: avviso Horde DNA con l'illustrazione di Codex e testo su due righe; illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | Pubblicata 13/12 · verificata live e in automatico a 1366×768 e 1920×1080 · MANUAL TEST REQUIRED in partita |
 | Bubu | **Icona .exe stemma v0.11.2**: app Windows ripacchettata con `assets/brand/icona.ico` (7/7 icone RT_ICON verificate), payload live v0.11.2 hash verificato, config 0.11.2 | Zip aggiornato 13/12 · MANUAL TEST REQUIRED (avvio/icona sul PC di Nicholas; cache icone Explorer possibile) |
 | Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
