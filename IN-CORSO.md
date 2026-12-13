@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Stile visivo della mappa** (via libera di Nicholas): texture dipinte di Codex (`assets/textures/`), luce e colori sulla palette delle carte, Campione più leggibile; Ciclo Ancestrale intatto | `src/index.html`: scena 3D (terreno, materiali, luce per era, campione) e cornici delle carte | 13/12 18:25 | |
 | Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
 | Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 
