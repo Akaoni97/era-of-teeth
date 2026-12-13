@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 006, tre cornici Reliquia | [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11) · Pietra, Bronzo e Feudale, con anteprime singole, Slot e Codex. |
+| Codex | Richiesta 006, revisione delle quattro cornici Reliquia | `assets/frames/`, `assets/ASSETS.md` | 13/12/2026 | Materiali più realistici e aggiunta del Ferro · PR #11 |
 | Claude | **Orda Bestiale 3D** (decisione di Nicholas: solo bestie vere animate, via orc/yeti/dragon/goleding/slime): 7 nuovi .glb (bear, bear_alpha, stag, fox, husky, rat, snake) incorporati in qmodelsJson, ruoli dell'orda riassegnati, Orso Alfa mini-boss, crediti CC BY 4.0 | `src/index.html`: qmodelsJson, modelli/ruoli nemici, crediti; `AGENTS.md` | 13/12 20:15 | release diretta |
 
 
