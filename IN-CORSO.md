@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Orda Bestiale 3D** (decisione di Nicholas: solo bestie vere animate, via orc/yeti/dragon/goleding/slime): 7 nuovi .glb (bear, bear_alpha, stag, fox, husky, rat, snake) incorporati in qmodelsJson, ruoli dell'orda riassegnati, Orso Alfa mini-boss, crediti CC BY 4.0 | `src/index.html`: qmodelsJson, modelli/ruoli nemici, crediti; `AGENTS.md` | 13/12 20:15 | release diretta |
 
 
 ## In attesa / da decidere
