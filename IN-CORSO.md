@@ -29,7 +29,7 @@
 
 
 
-- **Carte Reliquia, richiesta Codex 006**: quattro cornici aggiornate nella [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11). In attesa dell’ok di Nicholas prima di rarità e sigillo di contromossa. Claude cura il layout e l’integrazione dopo le prove.
+- **Carte Reliquia, richiesta Codex 006**: Nicholas ha approvato le quattro cornici. Integrate nello Slot e nel Codex nella [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11). Varianti di rarità e sigillo di contromossa restano da realizzare.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
@@ -39,7 +39,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
-| Codex | Richiesta 006, revisione delle quattro cornici Reliquia | [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11) · Materiali più realistici, nuova cornice Ferro e anteprime aggiornate. |
+| Codex | Richiesta 006, quattro cornici Reliquia e integrazione nello Slot e nel Codex | [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11) · Cornici approvate da Nicholas e integrate nel sorgente giocabile. |
 | Bubu | **Catalogo modelli Sketchfab in repo**: ricerca CC0 (filtro Nicholas) + allargata CC-BY edifici/props/bestie animate, copia in `docs/ricerche/` per controllo Claude/OpenBot | In repo 13/12, in attesa controllo licenze/stile/rig e prove; niente scaricato, ok Nicholas prima · src/index.html non toccato |
 | Claude | **Release v0.12.0 «Le Mura»** (collisioni vere, proposta Bubu approvata da Nicholas): muri a tratto trascinato, cancello punto d'assedio, edifici solidi con vita e crollo, percorso dell'orda, Fossori sotto, Apex sfonda, riparazione in pausa | Pubblicata 13/12, verificata live (manifest + sha256). Esito e test in `docs/proposte/2026-12-13-collisioni-vere.md`. **MANUAL TEST REQUIRED**: FPS a ondata piena, durata assedi, muro trascinato |
 | Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
