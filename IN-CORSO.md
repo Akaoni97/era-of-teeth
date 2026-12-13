@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | **Catalogo modelli Sketchfab in repo** per controllo Claude/OpenBot: copia ricerca CC0 + CC-BY in `docs/ricerche/` | `docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, `IN-CORSO.md` | 13/12 sera | src/index.html non toccato |
 | Claude | **Orda Bestiale 3D** (decisione di Nicholas: solo bestie vere animate, via orc/yeti/dragon/goleding/slime): 7 nuovi .glb (bear, bear_alpha, stag, fox, husky, rat, snake) incorporati in qmodelsJson, ruoli dell'orda riassegnati, Orso Alfa mini-boss, crediti CC BY 4.0 | `src/index.html`: qmodelsJson, modelli/ruoli nemici, crediti; `AGENTS.md` | 13/12 20:15 | release diretta |
 
 
