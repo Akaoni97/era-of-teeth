@@ -16,8 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
-| Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
+| Claude | **Bug critico Slot delle Scoperte ferma** (run classica e Ciclo Ancestrale) + **suono di selezione del menù principale** più materico (playtest di Nicholas) | `src/index.html`: slot (openSlot/spinSlot/rune, stato tra pause), uiSound del menù | 13/12 18:40 | |
 
 
 ## In attesa / da decidere
@@ -34,6 +33,8 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
+| Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.6 «La Terra Dipinta»** (stile visivo della mappa, via libera di Nicholas): texture dipinte di Codex su terreno, legno e pietra (con rilievo conservato) e sulle cornici delle carte; palette per era sui colori delle carte; Campione con bordo di luce ambra e alone a terra | Pubblicata 13/12 · verificato in automatico: Età della Pietra, Età del Ferro, tramonto del Ciclo Ancestrale, 0 errori, FPS di prova invariati · MANUAL TEST REQUIRED (FPS e notte vera sul PC di Nicholas) |
 | Claude | **Release v0.11.5 «I Sette Quadri»**: intro con i 7 quadri di Codex a 4 strati in parallasse (selce → fiamma → 4 ere in dissolvenza → campione con stemma), scintille, luce del fuoco, braci e fumo; intro breve = campione e stemma; i 2 quadri di Nicholas restano in `assets/intro/` ma escono dal payload | Pubblicata 13/12 · strati ricompressi a 1920×1080 (28 strati = 1,8 MB) · payload 20,6 MB (prima 18,8) · verificati tutti i momenti, IT/EN, intro breve, arrivo nel menù, 0 errori · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | **Richiesta 003 completa**: cinque quadri finali dell'intro (Selce, Bronzo, Ferro, Feudale, Campione) con quattro piani, compositi e punti degli effetti | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) unita su main il 13/12 · tutti e 7 i quadri in `assets/intro/` |
