@@ -1,12 +1,12 @@
 {
-  "version": "0.13.2",
+  "version": "0.13.3",
   "released": "2026-12-13",
-  "notes": "Le Cento Carte: le 21 illustrazioni dell'Età Feudale, ora tutte e 100 le carte hanno il loro quadro.",
+  "notes": "Le Cornici Giuste: sulle carte il testo resta dentro il pannello scuro di ogni cornice, senza finire sulla pietra, e si rimpicciolisce da solo solo quando serve; categoria e rarità sono targhette sull'illustrazione.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "8b708f0fa530f38737512304375c54688beff186e7196ae4fb982673e8959875",
-      "size": 24041056
+      "sha256": "ca7cd7200a57ac1998e4307e208d00dc89e90798f2830d1d09073f011cad619c",
+      "size": 24042719
     }
   }
 }
