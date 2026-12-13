@@ -1,12 +1,12 @@
 {
-  "version": "0.11.6",
+  "version": "0.11.7",
   "released": "2026-12-13",
-  "notes": "La Terra Dipinta: mappa con le texture dipinte di Codex, colori delle ere come le carte, Campione più leggibile",
+  "notes": "La Slot che Gira: la Slot delle Scoperte riparte sempre a ogni pausa e a ogni alba del Ciclo Ancestrale, rune animate anche al primo giro; nuovo suono di selezione del menù principale in pietra e legno.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "34321a91346059a0f8386a49aea3630cd6fa0143d3a87ec62c63a484eba74f67",
-      "size": 20594915
+      "sha256": "8969260730fa119ef4d12cb18276c709dc0e91bc87d31ddd43c0452b107835a0",
+      "size": 20598875
     }
   }
 }
