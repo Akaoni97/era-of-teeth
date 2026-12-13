@@ -23,7 +23,7 @@
 
 
 - **Stile visivo della mappa** (texture dipinte, luce e colori sulla palette delle carte, campione più leggibile): proposta di Claude.
-- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): i quadri 1, 4, 5, 6 e 7 attendono l’approvazione dello stile dei quadri 2 e 3.
+- **Codex — richiesta 003** (`docs/richieste/codex-003-intro.md`): stile dei quadri 2 e 3 **approvato da Nicholas il 13/12**: Codex può procedere con i quadri 1, 4, 5, 6 e 7.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
@@ -38,7 +38,7 @@
 | Bubu | **Release v0.11.0 «Ciclo Ancestrale»**: modalità Giorno/Notte (giorno costruzione a tempo, tramonto annuncio Horde DNA sulle fortificazioni, notte ondata al buio, alba Slot con contromossa, 12 notti, run classica intatta) integrata sopra v0.10.3 | Pubblicata 12/12 su «buta dentro il ciclo ancestrale» di Nicholas · MANUAL TEST REQUIRED (ritmo, buio, FPS notturni sul suo PC) |
 | Claude | **Release v0.10.3 «Il Fuoco Eterno»**: intro dipinta a strati sui quadri di Nicholas, audio dal primo tasto, testi IT/EN/FR/ES secondo la lingua del sistema | Pubblicata 12/12 22:20 · verificata live · MANUAL TEST REQUIRED (fluidità e audio sul PC di Nicholas) |
 | Codex | Pelle di Cenere: avviso e contromossa | Proposta e illustrazione pronte per revisione nel branch `codex/horde-dna-pelle-di-cenere` |
-| Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. Verifica nella build di prova e approvazione visiva da Nicholas |
+| Codex | Richiesta 003: quadri di prova 2 e 3 dell’intro | Consegnati sul branch `codex/intro-quadri`, quattro strati e anteprima per ciascun quadro. **Stile approvato da Nicholas il 13/12** · Codex sbloccato sugli altri cinque quadri |
 | Claude | **24 illustrazioni dell'Età del Bronzo** (Codex, PR #5) integrate nel gioco (`CARD_IMG`, ora 53) | In `src/index.html` dal 12/12 21:15, **non pubblicata** · verificato in gioco: le carte Bronzo nella slot mostrano l'illustrazione, 0 errori |
 | Claude | **Release v0.10.2 «Le Carte del Bronzo»**: 24 illustrazioni di Codex per le carte del Bronzo | Pubblicata 12/12 21:25 su via libera di Nicholas · manifest e hash del payload verificati live |
 | Codex | Richiesta 002 completata: 21 carte del Bronzo | Consegnate per revisione nella [PR #5](https://github.com/Akaoni97/era-of-teeth/pull/5), dopo l’approvazione delle tre prove della PR #4. Verificate le 42 copie WebP da archivio e da gioco |
