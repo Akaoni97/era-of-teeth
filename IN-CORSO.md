@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Stemma dipinto** di Nicholas: ritaglio, intro (logo), menù, favicon, file icona per l'app | `src/index.html`: logo dell'intro e intestazione del menù; `assets/brand/` | 13/12 15:30 | Pubblico appena verificato |
 
 
 
