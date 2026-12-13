@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
 ## In attesa / da decidere
@@ -36,6 +35,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.12.0 «Le Mura»** (collisioni vere, proposta Bubu approvata da Nicholas): muri a tratto trascinato, cancello punto d'assedio, edifici solidi con vita e crollo, percorso dell'orda, Fossori sotto, Apex sfonda, riparazione in pausa | Pubblicata 13/12, verificata live (manifest + sha256). Esito e test in `docs/proposte/2026-12-13-collisioni-vere.md`. **MANUAL TEST REQUIRED**: FPS a ondata piena, durata assedi, muro trascinato |
 | Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.7 «La Slot che Gira»** (playtest di Nicholas): Slot delle Scoperte che non girava riparata (stato azzerato a ogni pausa e alba del Ciclo, timer del giro tracciati, rune animate anche al primo giro); suono di selezione del menù principale in pietra e legno, discreto anche scorrendo veloce | Pubblicata 13/12, verificata live (manifest + sha256). Test automatici OK in run classica e Ciclo Ancestrale; **MANUAL TEST REQUIRED** sul PC di Nicholas (giro della slot e suono del menù) |

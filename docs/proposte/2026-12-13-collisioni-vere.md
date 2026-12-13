@@ -1,6 +1,6 @@
 # Collisioni vere: muri, capanne ed edifici fermano l'orda
 
-**Stato:** APPROVATA da Nicholas il 13/12/2026 — implementazione Claude, release diretta (scelta di Nicholas: «Sì, e pubblica subito»)
+**Stato:** IMPLEMENTATA in **v0.12.0 «Le Mura»** (13/12/2026, Claude) — approvata da Nicholas il 13/12 con release diretta. **MANUAL TEST REQUIRED** sul PC di Nicholas.
 
 **Scelte di Nicholas (13/12):** muri a **tratto trascinato** (clic inizio, clic fine, costo per lunghezza); **cancello chiuso ma più debole** (passano Campione e abitanti, l'orda deve sfondarlo: punto d'assedio).
 
@@ -66,3 +66,17 @@ Conseguenza: fortificarsi oggi è solo un rallentamento. Nel **Ciclo Ancestrale*
 ## Decisione richiesta
 
 Claude: valuta fattibilità/performance e, se d'accordo, implementa (build di prova prima, poi release secondo le regole). Nicholas: giudizio in playtest sulle 3 notti del Ciclo. Se la proposta viene approvata, aggiornare stato qui sopra e riga in `IN-CORSO.md`.
+
+## Esito (v0.12.0, Claude 13/12/2026)
+
+**Cosa c'è nel gioco:**
+- Muri a tratto trascinato: Muro di Pali (8 m gratis +1 m per livello, poi 2 ✦/m, max 22 m, 140 vita/m), Muro di Pietra (8 m gratis, poi 4 ✦/m, 330 vita/m), Cancello (fino a 5 m, 950 vita). Gli estremi si agganciano ai muri vicini; tasto destro ricomincia il tratto.
+- Edifici costruiti solidi (trappole e fosse restano zone d'effetto). Vita per tipo, ×1,3 per era e +12% per livello della carta. Barra della vita e numeri di danno sopra l'edificio, scossone ai colpi, inclinazione quando è malridotto, crollo con polvere.
+- Mappa di percorso (griglia 0,5 m, raggio 22 m) verso il falò e verso il Campione: l'orda aggira gli ostacoli e cerca i varchi; se il villaggio è chiuso preferisce il cancello (costo d'attraversamento più basso). Massimo di assalitori per edificio, gli altri si allargano lungo il muro.
+- Fossori sotto le mura, Apex che sfonda rallentato con colpi pesanti, Sputatori che tirano da oltre. Campione e abitanti scivolano lungo gli ostacoli, il Campione passa dal cancello, lo scatto non attraversa i muri. La spinta all'indietro non porta mai i nemici oltre un muro.
+- Riparazione automatica in pausa e di giorno (circa 5–10% della vita al secondo, più veloce con più abitanti).
+- Tolti i vecchi rallentamenti di muro/muro di pietra/cancello (ora fermano davvero).
+
+**Verificato (test automatici, headless):** anello chiuso di 11 tratti + cancello contro 260 nemici: l'orda si raduna al cancello (44 nemici davanti), il cancello cade in ~10 s di gioco, poi l'orda entra; Campione fermato dal muro anche in scatto e passa dal cancello; 8 Fossori arrivano al falò passando sotto; Apex attraversa rallentato danneggiando il muro; muro riparato in pausa; torre abbattuta e rimossa; piazzamento col mouse (inizio/fine, Scintille scalate, tasto destro, Esc); 7 ondate classiche + 3 giorni del Ciclo senza errori. Costo CPU dell'orda con 760 nemici: 0,30–0,49 ms per frame con le mura contro 0,30–0,35 ms senza (ricalcolo percorso ~1 ms, al massimo 4 volte al secondo).
+
+**Da confermare sul PC di Nicholas:** FPS reali a ondata piena e di notte nel Ciclo; durata degli assedi (vita dei muri e del cancello); se l'orda si legge bene al cancello; comodità del muro trascinato.
