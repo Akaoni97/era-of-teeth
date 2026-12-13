@@ -1,12 +1,12 @@
 {
-  "version": "0.11.4",
+  "version": "0.11.5",
   "released": "2026-12-13",
-  "notes": "Le Icone: le 7 voci del menù con le icone dipinte di Codex",
+  "notes": "I Sette Quadri: l'intro racconta la storia con i 7 quadri dipinti, a strati, con luce del fuoco e braci",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "e607ce38d4569808e5b75901f18d41c8f906d84835e6e98b815d0bdfd9313008",
-      "size": 18838732
+      "sha256": "bf9d86ffc2da261a5aa52165a2b7a5e24157e1db65d309b7e346b6e0abfe3ee3",
+      "size": 20613921
     }
   }
 }
