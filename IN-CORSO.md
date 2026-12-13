@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 006, tre cornici Reliquia di prova | `assets/frames/`, `assets/ASSETS.md` | 13/12/2026 | Priorità 006 scelta da Nicholas |
 | Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
