@@ -1,12 +1,12 @@
 {
-  "version": "0.11.5",
+  "version": "0.11.6",
   "released": "2026-12-13",
-  "notes": "I Sette Quadri: l'intro racconta la storia con i 7 quadri dipinti, a strati, con luce del fuoco e braci",
+  "notes": "La Terra Dipinta: mappa con le texture dipinte di Codex, colori delle ere come le carte, Campione più leggibile",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "bf9d86ffc2da261a5aa52165a2b7a5e24157e1db65d309b7e346b6e0abfe3ee3",
-      "size": 20613921
+      "sha256": "34321a91346059a0f8386a49aea3630cd6fa0143d3a87ec62c63a484eba74f67",
+      "size": 20594915
     }
   }
 }

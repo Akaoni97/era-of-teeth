@@ -486,6 +486,15 @@ Fuoco: 18% 76%. Coordinate riferite all’intero quadro, con origine in alto a s
 
 Paint a new 16:9 widescreen original ERA OF TEETH ending frame. The young champion visible in the supplied painting is now mature, shown chest up in an imposing low angle, face turned toward viewer with determined direct amber eyes, striking diagonal faded red scar across one cheek, crown crest of curved ivory beast fangs, dark burnished iron and weathered leather, asymmetrical fur and wine-dark cloak over his own left shoulder (viewer right). A low luminous fire burning behind the shoulder on viewer left x34% y72%, casting amber rim light and the face remains strongly readable with dark clear silhouette. Deep charcoal navy forest/ash background, little texture behind upper center, upper 15% dark and quiet as reserve for a title overlay; crest entirely within the safe zone, head beginning about y19%, eyes at y46%. Foreground shoulder and a handful of dark out-of-focus rocks at bottom margin. Original hand-painted matte impasto facets with visible directional brushwork like the reference, mature cinematic, no type or logos, no photo or cartoon.
 
+## Texture della mappa v0.11.6 (13/12/2026)
+
+| File (nel gioco) | Uso | Derivata da | Note |
+|---|---|---|---|
+| `#groundTexWebp` | Terreno della mappa, 1024×1024 ripetibile | `assets/textures/terreno-pietra.webp` (Codex) | Colore dipinto di Codex × dettaglio del terreno precedente (sassi, fili d'erba), saturazione ridotta; ricavata da Claude |
+| `#mat_legno` | Legno di capanne, casse, staccionate | `assets/textures/legno-quercia.webp` (Codex) | Stagionato (−22% saturazione, −28% luminosità); ricavata da Claude |
+| `#mat_pietra` | Pietre, rocce, basamenti | `assets/textures/pietra-arenaria.webp` (Codex) | Colore di Codex × crepe e licheni della pietra precedente; ricavata da Claude |
+| `--tex-legno`, `--tex-pietra` (CSS) | Cornici delle carte di legno e di pietra | `legno-quercia.webp`, `pietra-arenaria.webp` (Codex) | Usate così come consegnate |
+
 ### ferro-prove
 
 Tre prove dell’Età del Ferro. Le coppie archivio e gioco derivano dallo stesso ritaglio 4:3. Il foglio di anteprima usa i WebP da 400 × 300 e mostra anche una simulazione dell’etichetta sul 40% inferiore destro in larghezza e sul 12% in altezza.
