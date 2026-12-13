@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Tre prove delle carte Feudali | assets/cards e assets/ASSETS.md | 13/12/2026 | Castello Minore, Spadone, Specchio di Ghiaccio. Serie completa in attesa di approvazione. |
 
 
 ## In attesa / da decidere
