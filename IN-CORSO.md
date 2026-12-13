@@ -16,11 +16,13 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Bubu | **Catalogo modelli Sketchfab in repo** per controllo Claude/OpenBot: copia ricerca CC0 + CC-BY in `docs/ricerche/` | `docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, `IN-CORSO.md` | 13/12 sera | src/index.html non toccato |
 | Claude | **Orda Bestiale 3D** (decisione di Nicholas: solo bestie vere animate, via orc/yeti/dragon/goleding/slime): 7 nuovi .glb (bear, bear_alpha, stag, fox, husky, rat, snake) incorporati in qmodelsJson, ruoli dell'orda riassegnati, Orso Alfa mini-boss, crediti CC BY 4.0 | `src/index.html`: qmodelsJson, modelli/ruoli nemici, crediti; `AGENTS.md` | 13/12 20:15 | release diretta |
 
 
 ## In attesa / da decidere
+
+- **Catalogo Sketchfab da controllare** (`docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, ricerca Bubu 13/12 CC0 + CC-BY, niente scaricato): Claude/OpenBot controlla licenze/stile/rig e propone prove; Nicholas approva prima di qualsiasi introduzione. Collegato a richiesta 005 Orda bestiale.
+
 
 - **Codex — richiesta 005 Orda bestiale** (`docs/richieste/codex-005-orda-bestiale.md`): 3 prove (Corridore lupo, Bruto orso, Portascudo cinghiale + Corridore Pelle di Cenere) in attesa; ok di Nicholas prima delle altre tre bestie e delle varianti per era. Decisione Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia» (supera «unico lupo Apex»).
 
@@ -37,6 +39,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Bubu | **Catalogo modelli Sketchfab in repo**: ricerca CC0 (filtro Nicholas) + allargata CC-BY edifici/props/bestie animate, copia in `docs/ricerche/` per controllo Claude/OpenBot | In repo 13/12, in attesa controllo licenze/stile/rig e prove; niente scaricato, ok Nicholas prima · src/index.html non toccato |
 | Claude | **Release v0.12.0 «Le Mura»** (collisioni vere, proposta Bubu approvata da Nicholas): muri a tratto trascinato, cancello punto d'assedio, edifici solidi con vita e crollo, percorso dell'orda, Fossori sotto, Apex sfonda, riparazione in pausa | Pubblicata 13/12, verificata live (manifest + sha256). Esito e test in `docs/proposte/2026-12-13-collisioni-vere.md`. **MANUAL TEST REQUIRED**: FPS a ondata piena, durata assedi, muro trascinato |
 | Bubu | **Brief carte Reliquia**: proposta layout cornice materiale per era (Pietra osso/cuoio, Bronzo inciso, Ferro battuto, Feudale pietra/sigillo) + richiesta Codex 006 cornici dipinte, prove-prima 3 carte | Proposta APPROVATA da Nicholas 13/12 in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Bubu | **Brief collisioni vere per Claude**: proposta `docs/proposte/2026-12-13-collisioni-vere.md` (stato v0.11.5 senza collisioni solide; cerchi da `foot`, nemici attaccano/distruggono edifici, Fossori bypass, performance 800–1.500 nemici) | Proposta in attesa Claude/Nicholas · src/index.html non toccato |
