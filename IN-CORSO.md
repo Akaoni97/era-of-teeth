@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.13.1**: verifica cornici Reliquia (merge Codex) + carte del Ferro nel gioco; **robot di collaudo** di una run intera (`tools/playtest-bot`); **movimento delle bestie** più naturale; **suono dei colpi** nuovo (playtest Nicholas) | `src/index.html`: carte, Slot/Codex, nemici 3D, audio; `tools/` | 13/12 21:40 | |
 
 
 ## In attesa / da decidere
