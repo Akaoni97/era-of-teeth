@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | Icona .exe app Electron da `assets/brand/icona.ico` (stemma v0.11.2) + allineamento sito v0.11.2 | App Windows / sito, NON src/index.html | 13/12 | Ordine Nicholas 13/12; codice gioco solo Claude in questo giro |
 
 
 
