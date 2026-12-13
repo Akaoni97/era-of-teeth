@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Carte Feudali** (PR #13 Codex) nel gioco: 100/100 carte illustrate, release v0.13.2 | `src/index.html`: CARD_IMG | 13/12 22:10 | |
 
 
 ## In attesa / da decidere
