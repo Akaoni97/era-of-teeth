@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Età del Ferro, tre illustrazioni di prova | `assets/cards/`, `assets/ASSETS.md` | 13/12/2026 | Branch `codex/iron-age-cards` |
 | Claude | **Intro con i 7 quadri di Codex** (selce, fiamma, pietra, bronzo, ferro, feudale, campione) a parallasse su 4 strati, luce del fuoco e braci; controllo del peso del payload; release | `src/index.html`: sola area intro | 13/12 18:10 | |
 
 
