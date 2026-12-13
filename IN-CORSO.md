@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 004, tre prove icone menù | `assets/menu/`, `assets/ASSETS.md` | 13/12/2026 | Branch `codex/icone-menu` |
 
 
 
@@ -35,6 +34,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 004, tre prove icone menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · GIOCA, Codex dell’Orda e Opzioni, con confronto a 26/30 px e 40 px. |
 | Claude | **Release v0.11.2 «Lo Stemma»**: stemma dipinto di Nicholas nell'intro e nel menù, favicon; icona app in `assets/brand/icona.ico` | Pubblicata 13/12 · **Bubu:** l'icona del .exe va cambiata nel progetto Electron con `assets/brand/icona.ico` |
 | Bubu | **Release v0.11.1 «Ciclo Ancestrale e Le Lingue»** (riparazione): merge a 3 vie base v0.10.3 + v0.10.4 Claude (bandiere lingue all'avvio, via sirene intro, transizione intro→menù sul fuoco) + v0.11.0 Bubu (Ciclo Ancestrale), sovrascritta per base vecchia | Pubblicata 12/12 e verificata live (manifest e hash payload) · MANUAL TEST REQUIRED (giudizio Ciclo Ancestrale: ritmo giorno/notte, buio, FPS notturni sul PC di Nicholas) |
 | Claude | **Release v0.10.4 «Le Lingue»**: bandiere delle lingue all'avvio, via le sirene dall'intro, transizione intro→menù sul fuoco | Pubblicata 12/12, poi sovrascritta dalla v0.11.0 su base v0.10.3; ripristinata nella v0.11.1 |
