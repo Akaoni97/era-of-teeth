@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **Icone del menù** (Codex 004, PR #7): le 7 icone dipinte `assets/menu/*.webp` a 40 px al posto degli SVG, poi release | `src/index.html`: voci del menù principale | 13/12 17:15 | |
 
 
 
