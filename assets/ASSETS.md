@@ -220,6 +220,7 @@
 | `assets/frames/reliquia-slot-1920.webp` | Simulazione Slot a 1920 × 1080: Pietra, Bronzo, Ferro | 1920 × 1080 | 128664 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
 | `assets/frames/reliquia-slot-1366.webp` | Simulazione Slot a 1366 × 768: Bronzo, Ferro, Feudale | 1366 × 768 | 131400 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
 | `assets/frames/reliquia-codex.webp` | Confronto delle quattro miniature Codex | 820 × 370 | 52178 | Composizione da asset del progetto | 2026-12-13 | [reliquia-006](#reliquia-006) |
+<<<<<<< HEAD
 | `assets/cards/castelloMinore.webp` | Castello Minore, archivio | 800 × 600 | 90950 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
 | `assets/cards/castelloMinore@game.webp` | Castello Minore, copia di gioco | 400 × 300 | 31328 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
 | `assets/cards/spadone.webp` | Spadone, archivio | 800 × 600 | 91034 | OpenAI ImageGen | 2026-12-13 | [feudale-prove](#feudale-prove) |
@@ -264,6 +265,21 @@
 | `assets/cards/cuoreDrago.webp` | Cuore di Drago, archivio | 800 × 600 | 77800 | OpenAI ImageGen | 2026-12-13 | [feudale-atlante-5](#feudale-atlante-5) |
 | `assets/cards/cuoreDrago@game.webp` | Cuore di Drago, copia di gioco | 400 × 300 | 25866 | OpenAI ImageGen | 2026-12-13 | [feudale-atlante-5](#feudale-atlante-5) |
 | `assets/cards/anteprima-feudale.webp` | 21 carte Feudali, vista pulita e con etichetta simulata | 1488 × 1184 | 380860 | Composizione dei WebP di gioco | 2026-12-13 | [feudale-serie](#feudale-serie) |
+=======
+| `assets/hud/hud-pietra.webp` | Superficie interna HUD Età della Pietra (pelle conciata su legno), archivio | 512 × 512 | 29256 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-pietra](#hud-reliquia-pietra) |
+| `assets/hud/hud-pietra@game.webp` | Superficie interna HUD Età della Pietra, copia di gioco | 256 × 256 | 5568 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-pietra](#hud-reliquia-pietra) |
+| `assets/hud/hud-bronzo.webp` | Superficie interna HUD Età del Bronzo (bronzo martellato e patina), archivio | 512 × 512 | 45910 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-bronzo](#hud-reliquia-bronzo) |
+| `assets/hud/hud-bronzo@game.webp` | Superficie interna HUD Età del Bronzo, copia di gioco | 256 × 256 | 9970 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-bronzo](#hud-reliquia-bronzo) |
+| `assets/hud/hud-ferro.webp` | Superficie interna HUD Età del Ferro (piastre ferro forgiato), archivio | 512 × 512 | 32778 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-ferro](#hud-reliquia-ferro) |
+| `assets/hud/hud-ferro@game.webp` | Superficie interna HUD Età del Ferro, copia di gioco | 256 × 256 | 8110 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-ferro](#hud-reliquia-ferro) |
+| `assets/hud/hud-feudale.webp` | Superficie interna HUD Età Feudale (pietra da castello scalpellata), archivio | 512 × 512 | 30670 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-feudale](#hud-reliquia-feudale) |
+| `assets/hud/hud-feudale@game.webp` | Superficie interna HUD Età Feudale, copia di gioco | 256 × 256 | 7888 | Google Nano Banana (Gemini ImageGen) | 2026-12-13 | [hud-reliquia-feudale](#hud-reliquia-feudale) |
+| `assets/hud/anteprima-pietra.webp` | Anteprima HUD Reliquia · Età della Pietra (materiali reali) | 1187 × 698 | 56508 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/hud/anteprima-bronzo.webp` | Anteprima HUD Reliquia · Età del Bronzo + Mago + Apex | 1187 × 698 | 57050 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/hud/anteprima-ferro.webp` | Anteprima HUD Reliquia · Età del Ferro + Notte + Assedio | 1187 × 698 | 48626 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/hud/anteprima-feudale.webp` | Anteprima HUD Reliquia · Età Feudale + Pausa costruzione | 1187 × 698 | 54872 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/hud/anteprima-apex-arrivo.webp` | Anteprima sequenza predatoria arrivo Apex | 1536 × 731 | 34628 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+>>>>>>> origin/codex/hud-reliquia
 
 ## Prompt di generazione
 
@@ -678,3 +694,25 @@ Riquadri in ordine di lettura: `ecoEre`, `destinoScritto`, `cuoreDrago`.
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
 Non generati con l'IA: modelli di terzi CC0 e CC BY 4.0. Elenco, ruoli, verifica delle licenze e testo di attribuzione in `assets/models/ORDA-BESTIALE-LICENZE.md`.
+
+## HUD Reliquia · Superfici materiche per era (13/12/2026)
+
+### hud-reliquia
+
+Proposta approvata da Nicholas il 13/12/2026 (`docs/proposte/2026-12-13-hud-reliquia.md`). Le cinque anteprime sono catturate dal prototipo HTML che combina le quattro superfici interne sotto registrate con i bordi reali ritagliati a runtime dalle quattro cornici Reliquia di Codex (`assets/frames/reliquia-{pietra,bronzo,ferro,feudale}.webp`) e gli asset già incorporati nel gioco (`07-campione`, `falo@game.webp`, `horde-dna-ash@game.webp`). Ogni coppia `hud-<era>.webp` (512 × 512 archivio) e `hud-<era>@game.webp` (256 × 256 gioco) deriva dalla stessa generazione.
+
+### hud-reliquia-pietra
+
+> Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Stone Age dark tanned animal hide leather stretched over rough hand-hewn dark oak wood, with subtle rawhide stitching scars, warm ochre-brown leather grain, and aged bone-ivory accents at the edges. Keep contrast moderate and dark enough (mid-dark warm brown tones) so bright ivory HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
+
+### hud-reliquia-bronzo
+
+> Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Bronze Age hand-hammered dark antique bronze metal plate with visible hammer dimples, subtle engraved spiral/meander reliefs, warm burnished bronze sheen, and oxidized turquoise-verdigris patina settled in the crevices. Keep overall value dark-to-medium warm bronze so bright cream HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
+
+### hud-reliquia-ferro
+
+> Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Iron Age dark hand-forged wrought iron metal plates riveted together, visible anvil hammer marks, subtle steel-blue cold edge highlights, fine battle scratches, and dark forge soot in the seams. Keep overall value dark cool charcoal-steel so bright ivory HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
+
+### hud-reliquia-feudale
+
+> Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Medieval Feudal chiseled dark castle stone masonry blocks with mortar joints and subtle carved gothic stonework texture, accented with deep heraldic crimson banner cloth grain and antique dark gold flecks in the stonework crevices. Keep overall value dark stone-charcoal and deep crimson so bright ivory/gold HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
