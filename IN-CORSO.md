@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Bug critico Slot delle Scoperte ferma** (run classica e Ciclo Ancestrale) + **suono di selezione del menù principale** più materico (playtest di Nicholas) | `src/index.html`: slot (openSlot/spinSlot/rune, stato tra pause), uiSound del menù | 13/12 18:40 | |
 
 
 ## In attesa / da decidere
@@ -33,6 +32,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.11.7 «La Slot che Gira»** (playtest di Nicholas): Slot delle Scoperte che non girava riparata (stato azzerato a ogni pausa e alba del Ciclo, timer del giro tracciati, rune animate anche al primo giro); suono di selezione del menù principale in pietra e legno, discreto anche scorrendo veloce | Pubblicata 13/12, verificata live (manifest + sha256). Test automatici OK in run classica e Ciclo Ancestrale; **MANUAL TEST REQUIRED** sul PC di Nicholas (giro della slot e suono del menù) |
 | Bubu | **App .exe v0.11.5 «I Sette Quadri»**: ripacchettata payload live v0.11.5 hash verificato, icona stemma 7/7, config 0.11.5; sito allineato dall'agente principale | Zip aggiornato 13/12 · src/index.html non toccato · MANUAL TEST REQUIRED (avvio/icona PC Nicholas) |
 | Bubu | **Design Orda bestiale + richiesta Codex 005**: ogni ruolo una bestia (Corridore lupo, Bruto orso, Sputatore gola gonfia, Portascudo cinghiale, Divisore cuccioli, Fossore talpa-lupo), firma occhi rossi/zanne/materiale era, mutazioni visibili | Design in goal files `ORDA-BESTIALE-DESIGN.md`, richiesta in repo; prove Codex in attesa ok Nicholas · src/index.html non toccato |
 | Claude | **Release v0.11.6 «La Terra Dipinta»** (stile visivo della mappa, via libera di Nicholas): texture dipinte di Codex su terreno, legno e pietra (con rilievo conservato) e sulle cornici delle carte; palette per era sui colori delle carte; Campione con bordo di luce ambra e alone a terra | Pubblicata 13/12 · verificato in automatico: Età della Pietra, Età del Ferro, tramonto del Ciclo Ancestrale, 0 errori, FPS di prova invariati · MANUAL TEST REQUIRED (FPS e notte vera sul PC di Nicholas) |
