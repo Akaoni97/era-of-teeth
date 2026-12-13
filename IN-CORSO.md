@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 004, tre prove icone menù | `assets/menu/`, `assets/ASSETS.md` | 13/12/2026 | Branch `codex/icone-menu` |
 
 
 
