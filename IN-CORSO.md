@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-
+| Bubu | Design **Orda bestiale** (ogni ruolo una bestia) + richiesta Codex 005 prove | `docs/richieste/codex-005-orda-bestiale.md`, NON src/index.html | 13/12 | Scelta Nicholas 13/12 «Orda bestiale: ogni ruolo una bestia»; codice gioco solo Claude |
 
 
 ## In attesa / da decidere
