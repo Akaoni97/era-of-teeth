@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 003, cinque quadri finali dell’intro | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) · Selce, Bronzo, Ferro, Feudale e Campione, con quattro piani, compositi e punti degli effetti. |
+| Claude | **Intro con i 7 quadri di Codex** (selce, fiamma, pietra, bronzo, ferro, feudale, campione) a parallasse su 4 strati, luce del fuoco e braci; controllo del peso del payload; release | `src/index.html`: sola area intro | 13/12 18:10 | |
 
 
 
@@ -33,6 +33,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | **Richiesta 003 completa**: cinque quadri finali dell'intro (Selce, Bronzo, Ferro, Feudale, Campione) con quattro piani, compositi e punti degli effetti | [PR #9](https://github.com/Akaoni97/era-of-teeth/pull/9) unita su main il 13/12 · tutti e 7 i quadri in `assets/intro/` |
 | Claude | **Release v0.11.4 «Le Icone»**: le 7 icone dipinte di Codex (PR #7) nel menù principale a 40 px al posto degli SVG; etichetta Ciclo Ancestrale accorciata a «12 NOTTI» (si sovrapponeva al titolo) | Pubblicata 13/12 · verificato a 1920×1080 e 1366×768: 7 icone caricate, 40×40 px, 0 errori |
 | Codex | Richiesta 004, icone del menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · Sette WebP trasparenti 128×128, anteprima in menù a 40 px. |
 | Claude | **Release v0.11.3 «Pelle di Cenere»**: avviso Horde DNA con l'illustrazione di Codex e testo su due righe; illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | Pubblicata 13/12 · verificata live e in automatico a 1366×768 e 1920×1080 · MANUAL TEST REQUIRED in partita |
