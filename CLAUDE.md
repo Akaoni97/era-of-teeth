@@ -19,7 +19,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 - L'app Windows (Electron) controlla il manifest all'avvio e ogni 30 minuti: se c'è una versione nuova la scarica, verifica lo SHA-256, fa backup `.bak` e propone il riavvio. **Non toccare `update/` a mano**: le release si pubblicano solo con `tools/publish-update.mjs` e verifica live (manifest + hash del payload scaricato da GitHub). Claude le pubblica in autonomia; Bubu dopo il via libera di Nicholas (vedi "Come si collabora").
 - `src/index.html` è il **sorgente del gioco** (un unico file HTML): si modifica solo lì e da lì si pubblicano le release.
 - `IN-CORSO.md` dice chi sta lavorando su cosa: leggilo prima di iniziare.
-- `content/*.json` contiene i dati di design (100 carte, nemici, ere, regole Horde DNA), generati dal gioco live con `tools/extract-content.mjs`: non si modificano a mano. `tools/simulate-slot.mjs` simula cosa offre la Slot delle Scoperte. `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
+- `content/*.json` contiene i dati di design (100 carte, nemici, ere, regole Horde DNA), generati dal gioco live con `tools/extract-content.mjs`: non si modificano a mano. `tools/simulate-slot.mjs` simula cosa offre la Slot delle Scoperte. `tools/playtest-bot.mjs` (`npm run playtest`) è il **robot di collaudo**: gioca una run intera classica e Ciclo Ancestrale e segnala errori, blocchi, costo della logica e danno al cuore per ondata: va lanciato prima di ogni release (vedi regola 1). `docs/GAME_DESIGN.md` il design doc, `docs/AGGIORNAMENTI.md` il sistema di update, `docs/CONTRIBUTING.md` come proporre carte.
 
 ## Leggi di design (decisioni di Nicholas: non negoziabili)
 
