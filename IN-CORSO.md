@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 003, cinque quadri rimanenti dell’intro | `assets/intro/`, `assets/ASSETS.md` | 13/12/2026 | Branch `codex/intro-quadri` |
 
 
 
