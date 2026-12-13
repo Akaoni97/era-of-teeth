@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 006, tre cornici Reliquia di prova | `assets/frames/`, `assets/ASSETS.md` | 13/12/2026 | Priorità 006 scelta da Nicholas |
+| Codex | Richiesta 006, tre cornici Reliquia | [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11) · Pietra, Bronzo e Feudale, con anteprime singole, Slot e Codex. |
 | Claude | **Collisioni vere** (proposta Bubu APPROVATA da Nicholas 13/12): muri a tratto trascinato, cancello chiuso più debole, edifici solidi con HP e crollo, mappa di percorso dell'orda, Fossori sotto i muri, Campione e abitanti che scivolano | `src/index.html`: nemici, edifici/piazzamento, movimento Campione e abitanti | 13/12 19:50 | release diretta su scelta di Nicholas |
 
 
@@ -27,7 +27,7 @@
 
 
 
-- **Carte Reliquia + Codex richiesta 006 cornici** (`docs/proposte/2026-12-13-carte-reliquia.md`, `docs/richieste/codex-006-cornici-carte.md`): decisione Nicholas 13/12 «Reliquia: cornice materiale per era» (illustrazioni ok, layout esterno troppo cartoon). Codex: 3 prove cornici Pietra/Bronzo/Feudale, ok Nicholas prima di Ferro/rarità/serie; Claude: layout e integrazione dopo le prove.
+- **Carte Reliquia, richiesta Codex 006**: le tre prove sono nella [PR #11](https://github.com/Akaoni97/era-of-teeth/pull/11). In attesa dell’ok di Nicholas prima di Ferro, rarità e sigillo di contromossa. Claude cura il layout e l’integrazione dopo le prove.
 
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
 
