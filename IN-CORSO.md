@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Icone del menù** (Codex 004, PR #7): le 7 icone dipinte `assets/menu/*.webp` a 40 px al posto degli SVG, poi release | `src/index.html`: voci del menù principale | 13/12 17:15 | |
 
 
 
@@ -34,6 +33,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Claude | **Release v0.11.4 «Le Icone»**: le 7 icone dipinte di Codex (PR #7) nel menù principale a 40 px al posto degli SVG; etichetta Ciclo Ancestrale accorciata a «12 NOTTI» (si sovrapponeva al titolo) | Pubblicata 13/12 · verificato a 1920×1080 e 1366×768: 7 icone caricate, 40×40 px, 0 errori |
 | Codex | Richiesta 004, icone del menù | [PR #7](https://github.com/Akaoni97/era-of-teeth/pull/7) · Sette WebP trasparenti 128×128, anteprima in menù a 40 px. |
 | Claude | **Release v0.11.3 «Pelle di Cenere»**: avviso Horde DNA con l'illustrazione di Codex e testo su due righe; illustrazione anche nel Codex dell'orda e al tramonto del Ciclo Ancestrale | Pubblicata 13/12 · verificata live e in automatico a 1366×768 e 1920×1080 · MANUAL TEST REQUIRED in partita |
 | Bubu | **Icona .exe stemma v0.11.2**: app Windows ripacchettata con `assets/brand/icona.ico` (7/7 icone RT_ICON verificate), payload live v0.11.2 hash verificato, config 0.11.2 | Zip aggiornato 13/12 · MANUAL TEST REQUIRED (avvio/icona sul PC di Nicholas; cache icone Explorer possibile) |
