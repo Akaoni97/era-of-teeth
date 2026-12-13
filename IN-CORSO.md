@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Claude | **Carte Feudali** (PR #13 Codex) nel gioco: 100/100 carte illustrate, release v0.13.2 | `src/index.html`: CARD_IMG | 13/12 22:10 | |
 
 
 ## In attesa / da decidere
@@ -41,7 +40,8 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
-| Claude | **Release v0.13.1 «Le Reliquie del Ferro»**: cornici Reliquia di Codex verificate e corrette (alone di focus e bagliore contromossa sulla cornice), 26 illustrazioni del Ferro nel gioco (79/100), andatura delle bestie dalla velocità vera (fermo/passo/corsa, zampe a ritmo, curve morbide), nuovo suono dei colpi sintetizzato. Nuovo **robot di collaudo** `tools/playtest-bot.mjs` (`npm run playtest`): run classica + Ciclo intere senza errori né blocchi | Pubblicata 13/12, verificata live. Da fare: 21 carte Feudali (PR #13, già in repo). **MANUAL TEST REQUIRED**: suono dei colpi, movimento delle bestie |
+| Claude | **Release v0.13.2 «Le Cento Carte»**: 21 illustrazioni Feudali di Codex (PR #13) nel gioco, **100/100 carte illustrate**; testo delle carte Feudali spostato dal sigillo di ceralacca della cornice. Robot di collaudo: run classica e Ciclo intere senza errori | Pubblicata 13/12, verificata live |
+| Claude | **Release v0.13.1 «Le Reliquie del Ferro»**: cornici Reliquia di Codex verificate e corrette (alone di focus e bagliore contromossa sulla cornice), 26 illustrazioni del Ferro nel gioco (79/100), andatura delle bestie dalla velocità vera (fermo/passo/corsa, zampe a ritmo, curve morbide), nuovo suono dei colpi sintetizzato. Nuovo **robot di collaudo** `tools/playtest-bot.mjs` (`npm run playtest`): run classica + Ciclo intere senza errori né blocchi | Pubblicata 13/12, verificata live. **MANUAL TEST REQUIRED**: suono dei colpi, movimento delle bestie |
 | Codex | Serie Feudale completa: 21 illustrazioni | [PR #13](https://github.com/Akaoni97/era-of-teeth/pull/13) · Tre prove approvate e 18 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
