@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
+| Claude | **v0.17.2 anelli del Totem in tono col dipinto** (feedback Nicholas 14/12: «fuori tono»): gli anelli diventano brace dentro le fasce scolpite del Totem dipinto, niente più linee gialle sovrapposte | `src/index.html`: CSS `.ts-rings` e `buildTotemScene` | 14/12 17:15 | release dopo verifica + robot |
 
 ## In attesa / da decidere
 
