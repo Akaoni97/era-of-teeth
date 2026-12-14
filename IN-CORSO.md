@@ -18,38 +18,15 @@
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
+| Claude | **v0.18.1 «L'Eco delle Quattro Ere»** (approvato da Nicholas: asset Codex PR #21 + brief «Primi 3 minuti» e «Audio e atmosfera 4 ere»): 5/5 mutazioni illustrate, terreni dipinti per era, segnali guida prima run, mix audio anti-saturazione, telegrafi sonori Apex, firme sonore per era, ambience/meteo | `src/index.html` (suolo 3D, Horde DNA, onboarding, modulo audio/SFX, Opzioni) | 14/12 19:20 | release dopo verifica + robot |
 
 ## In attesa / da decidere
 
-- **Audio, succo del combattimento e atmosfera per era** (`docs/proposte/2026-12-14-audio-atmosfera-4ere.md`, brief Bubu 14/12, stato PROPOSTA): mappa suoni presenti/mancanti (armi per era, Mago, telegrafi/furia Apex, eventi Reliquia/Patto, meteo, giorno/notte Ciclo), firme sonore per era riconoscibili a occhi chiusi, gerarchia volumi e mix anti-saturazione a ondata piena (budget 24 voci, aggregazione mischia, ducking, limiter), budget audio nuovo ≤0,35 MiB con sintesi WebAudio preferita, ordine mix → telegrafi → armi era → Mago → ambience/meteo → Slot. Ok Nicholas su direzione/ordine/tetto prima di integrazione.
-
-- **Primi 3 minuti e onboarding senza pareti di testo** (`docs/proposte/2026-12-14-primi-3-minuti-ritmo.md`, brief Bubu 14/12, stato PROPOSTA): cancelli qualità 1–2, micro-segnali diegetici prima run (primo clic, Scintille al Falò, prima Slot ancorata, ghost pre-agganciato), presagio Horde DNA a ondata 2 e annuncio mutazione in 3 battiti, ritmo ondate 1–3 fino al primo Apex entro 3 minuti, test sconosciuto come verifica decisiva; ≤30 KB codice, 0 asset. Ok Nicholas prima di implementare.
-
-- **Scena dipinta del Totem della Tribù, richiesta Codex 007** (`docs/richieste/codex-007-scena-totem.md`, layout aggiornato in `docs/proposte/2026-12-14-totem-scena.md`): **APPROVATA da Nicholas il 14/12** (Prova B fuoco+luna rifinita con 4 nicchie in pietra scolpita + layout Reliquia). Asset finale `assets/keyart/scena-totem@game.webp` (78,7 KB) e anteprima `assets/keyart/scena-totem-anteprima.webp` pronti su `main` per integrazione Claude in `src/index.html`.
-
-- **Piano tecnico «Payload snello»** (`docs/proposte/2026-12-14-payload-snello-audio.md`, specifica Bubu 14/12): musica 5,80 MiB fuori dal file HTML come asset versionati `update/assets/` con cache locale (Electron disco / Cache Storage sito) e fallback WebAudio immediato con crossfade, tracce nello zip .exe per offline primo avvio; gzip auto-update con ripiego grezzo e manifest retrocompatibile; pulizie intro/SFX; target payload ≤18 MiB e download ≤12,5 MiB, da fare prima del Campione 4 ere v0.18.0. Ok Nicholas prima di implementare.
-
-
 - **Villaggio ed edifici pittorici per 4 ere** (`docs/proposte/2026-12-14-villaggio-edifici-4ere.md`, brief Bubu 14/12, stato PROPOSTA): piano per rifare/migliorare i 20 edifici carta + capanne/Falò in stile pittorico materico coerente con carte Reliquia e Campione, palette/atlas per era, candidati CC0/CC-BY dal catalogo Sketchfab, budget ≤250 KB/edificio e ≤2,0 MiB per 8 nuovi dentro tetto 26 MiB (sequenza dopo Payload snello v0.17.0), ordine pilota Pietra → Bronzo → Ferro → Feudale con prove-prima. Ok Nicholas su direzione/ordine prima di download/integrazione.
-
-- **Meta-progressione «Il Totem della Tribù»** (`docs/proposte/2026-12-14-totem-e-origini.md`, brief Bubu 14/12 su richiesta Nicholas): Zanne Trofeo da Apex/ere/vittorie (resa run vinta ≈16–18), 3 Origini sbloccabili con prezzo (Cacciatore 20, Fabbro del Falò 35, Sciamano 50 Zanne), Trofei Apex attorno al Falò + Totem con anelli per vittoria, 5 Patti di Sfida ×1,5–×2, salvataggio localStorage <1 KB e 0 asset nuovi (25–40 KB codice, tetto 26 MiB). In coda a v0.15.0, passi Zanne/Trofei → Origini → Patti; ok Nicholas su numeri/fantasie prima di implementare.
-
-- **Eventi, Meteo e Horde DNA 2.0** (`docs/proposte/2026-12-14-eventi-meteo-dna2.md`, brief Bubu 14/12 su richiesta Nicholas): eventi ai margini ogni 2–3 ondate (Reliquia caduta a tempo, Altare del Patto), meteo per era con effetto reale (pioggia Ferro/fulmini, cenere pre-Apex), mutazioni Branco Accerchiante e Corazza di Ferro con contromosse garantite e illustrazioni Codex prove-prima; costo stimato ≤0,2 MiB dentro tetto 26 MiB. In coda a v0.15.0, ordine consigliato Reliquia → Branco → meteo → Patto/Corazza; ok Nicholas prima di implementare.
-
-- **Campione unico Quaternius potenziato** (`docs/proposte/2026-12-13-campione-unico-quaternius.md`, prove visive **APPROVATE da Nicholas il 14/12** in [PR #17](https://github.com/Akaoni97/era-of-teeth/pull/17)): 6 texture UV pittoriche CC0 (`assets/champion/campione-*@game.webp`, 64,3 KB totali) + scheda `docs/proposte/2026-12-14-prove-campione-quaternius.md` pronte su `main` per integrazione Claude (v0.18.0).
-
 
 - **Catalogo Sketchfab da controllare** (`docs/ricerche/2026-12-13-modelli-sketchfab-candidati.md`, ricerca Bubu 13/12 CC0 + CC-BY, niente scaricato): Claude/OpenBot controlla licenze/stile/rig e propone prove; Nicholas approva prima di qualsiasi introduzione. Collegato a richiesta 005 Orda bestiale.
 
-
-
-
-
-
-- **Carte Reliquia, richiesta Codex 006**: Nicholas ha approvato le quattro cornici. Integrate nello Slot e nel Codex sul branch `codex/reliquia-in-gioco` con Orda Bestiale v0.13.0. Varianti di rarità e sigillo di contromossa restano da realizzare.
-
 - **Lancio: non prima del 2027** (regola decisa da Nicholas il 12/12/2026, obiettivo indicativo inizio 2027). La proposta 18/26 dicembre 2026 è superata.
-
 
 ## Finito di recente
 

@@ -1,6 +1,6 @@
 # Primi 3 minuti e onboarding senza pareti di testo
 
-**Stato: PROPOSTA — in attesa ok Nicholas** (brief Bubu 14/12/2026)
+**Stato: APPROVATA da Nicholas il 14/12/2026** (brief Bubu 14/12/2026) · implementazione Claude in `v0.18.1 «L'Eco delle Quattro Ere»`
 **Cancelli di qualità coperti:** 1) divertimento nei primi 3 minuti; 2) mutazione Horde DNA capita al volo da uno sconosciuto. Secondari: prima impressione, zero blocchi.
 **Vincoli:** niente tutorial bloccanti, niente muri di testo, niente asset nuovi pesanti (budget: ≤30 KB codice, 0 asset; tetto payload 26 MiB), combattimento manuale, Horde DNA leale (annunciata + contromossa garantita).
 

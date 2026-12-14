@@ -1,6 +1,6 @@
 # Brief design — Audio, succo del combattimento e atmosfera per era
 
-**Stato: PROPOSTA** (Bubu, 14/12/2026, richiesta Nicholas) — in attesa ok di Nicholas su direzione/numeri prima di qualsiasi integrazione. Claude implementa in `src/index.html` in coda a v0.17.0 «Payload snello» (la musica esce dal file: vedi `2026-12-14-payload-snello-audio.md`); questo brief non tocca `src/index.html`, `update/` né `assets/`.
+**Stato: APPROVATA da Nicholas il 14/12/2026** (brief Bubu, richiesta Nicholas) · implementazione Claude in `v0.18.1 «L'Eco delle Quattro Ere»`: sintesi WebAudio + filtri sui sample CC0 già nel gioco, 0 nuovi sample esterni. Claude implementa in `src/index.html` in coda a v0.17.0 «Payload snello» (la musica esce dal file: vedi `2026-12-14-payload-snello-audio.md`); questo brief non tocca `src/index.html`, `update/` né `assets/`.
 
 ## Perché (cancello di qualità)
 
