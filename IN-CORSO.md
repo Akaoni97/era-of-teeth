@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.17.0 «Il Campione e la Tempesta»** (approvato da Nicholas): Campione unico Quaternius 4 ere + Mago con texture UV di Codex e 4 fix; 6 icone dipinte (Origini, Eventi/Meteo); Eventi ai margini, Meteo per era, Horde DNA 2.0 (Branco Accerchiante, Corazza di Ferro) | `src/index.html`: Campione 3D, Totem/HUD, eventi, meteo, mutazioni, Codex | 14/12 15:55 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
