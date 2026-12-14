@@ -1,12 +1,27 @@
 {
-  "version": "0.17.2",
+  "version": "0.18.0",
   "released": "2026-12-14",
-  "notes": "Brace nel Totem: gli anelli delle vittorie ora sono brace accesa dentro le fasce scolpite del Totem dipinto, in tono con il quadro; i sigilli dei Patti scendono alla base del fusto.",
+  "notes": "Payload Snello: le due colonne sonore escono dal file del gioco (−5,8 MiB) e si scaricano una volta sola, poi restano sul PC; finché non sono pronte suona la musica procedurale con dissolvenza morbida. Gli aggiornamenti si scaricano compressi.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "dd7e00bff377e897bb982d74b7fc950ef859fbc4a7d9abf77a86b69de78cefa5",
-      "size": 24777408
+      "sha256": "c99c446871584551059fc9f553fc9cf7bc7d838afd73e6d104183288bbd2f732",
+      "size": 18610755,
+      "gzUrl": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html.gz",
+      "gzSha256": "a96f374f86192a5de36edfa4d972900fe648e7876e97abb44fb26e3da1c3102e",
+      "gzSize": 12842843
+    }
+  },
+  "assets": {
+    "musicMenu": {
+      "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/assets/music-menu-v1.ogg",
+      "sha256": "8e0b7cf1fcdec94b680ea880339323f1bcbb7c52d9bf0e12ebdf3f9a5a9c0710",
+      "size": 2263301
+    },
+    "musicGame": {
+      "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/assets/music-game-v1.ogg",
+      "sha256": "91f3f70a5dd62fa14a6b0faebeb42438bb6b18088f6447e9c21ad376055eaef6",
+      "size": 2295221
     }
   }
 }
