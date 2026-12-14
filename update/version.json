@@ -1,12 +1,12 @@
 {
-  "version": "0.17.0",
+  "version": "0.17.1",
   "released": "2026-12-14",
-  "notes": "Il Campione e la Tempesta: nuovo Campione con pelli dipinte per le 4 ere e il Mago (cappuccio solo al Mago, occhi ambra, cicatrice), icone dipinte per Origini ed eventi, Reliquia caduta e Altare del Patto ai margini, meteo per era (vento, calura, pioggia con fulmini più forti, cenere ardente), nuove mutazioni Branco Accerchiante e Corazza di Ferro con contromosse garantite, voce Totem nel menu ora cliccabile.",
+  "notes": "Il Santuario Dipinto: il Totem della Tribù ora è la scena dipinta a tutto schermo. I Trofei degli Apex stanno nelle nicchie di pietra (scuri finché non li abbatti), gli anelli del Totem si accendono d'ambra a ogni vittoria, i Patti mantenuti diventano sigilli di ceralacca, e Origini e Patti si scelgono da una plancia in stile Reliquia, senza scorrere.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "f68d3025dcd95c4dab95b34d8f5a69d878c294db67dd4091a1e35a5ba7f9e71e",
-      "size": 24572496
+      "sha256": "0364d43dc87b4daf355a98cd4f9ac62d7c2a4e485072d4fe4670c2c006f3bf2c",
+      "size": 24776050
     }
   }
 }
