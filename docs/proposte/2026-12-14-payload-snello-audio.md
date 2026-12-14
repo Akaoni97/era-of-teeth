@@ -1,6 +1,6 @@
 # Payload snello — specifica tecnica (musica esterna + gzip update)
 
-**Data:** 14/12/2026 · **Autore:** Bubu · **Stato:** specifica pronta per Claude, in attesa ok Nicholas
+**Data:** 14/12/2026 · **Autore:** Bubu · **Stato:** APPROVATA da Nicholas il 14/12/2026 · implementazione Claude in `v0.18.0 «Payload Snello»` (parti A + B + C3; C1, C2 e C4 restano fuori per non toccare arte e audio approvati)
 **Base:** live v0.15.0 «I Signori dell'Orda e le Forgiature» (`update/version.json`: 24.177.306 byte = 23,06 MiB).
 **Prerequisito:** da eseguire **prima** del Campione 4 ere (v0.18.0), così outfit/modelli entrano nel margine liberato.
 **Riferimento numeri:** `docs/proposte/2026-12-14-budget-peso-payload.md` (audit v0.14.0, ripartizione esatta).
