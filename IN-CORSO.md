@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.16.3 Grotta degli Antenati** (Nicholas: «non al centro, più in là del villaggio, come una caverna»): Santuario spostato fuori dal villaggio, a nord-ovest, come imbocco di grotta con Totem e Trofei, sentiero di pietre | `src/index.html`: Santuario/Trofei 3D, props | 14/12 15:45 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
