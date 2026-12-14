@@ -16,7 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Richiesta 007: tre prove di luce del Totem | assets/totem e assets/ASSETS.md | 14/12/2026 | Branch codex/scena-totem, scena e anteprime senza integrazione |
+| Claude | **v0.16.3 Grotta degli Antenati** (Nicholas: «non al centro, più in là del villaggio, come una caverna»): Santuario spostato fuori dal villaggio, a nord-ovest, come imbocco di grotta con Totem e Trofei, sentiero di pietre | `src/index.html`: Santuario/Trofei 3D, props | 14/12 15:45 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
@@ -52,6 +52,7 @@
 
 | Chi | Cosa | Risultato |
 |---|---|---|
+| Codex | Richiesta 007: Scena dipinta del Totem | Prove A Fuoco, B Fuoco e luna, C Braci e fumo, con archivio, copia di gioco e anteprima con Trofei sul branch `codex/scena-totem`. In attesa della scelta di Nicholas. |
 | Bubu | **Chiusura v0.16.1 «Altare dei Trofei» (updater Payload Snello + exe + sito, un solo push raggruppato)**: updater Electron client gzUrl/gunzip+sha256 decompresso+.bak con fallback grezzo e assets musica sha256/offline (staging app, testato contro manifest live senza gzUrl/assets e manifest prova locale); exe ripacchettata payload live esatto 24.314.531 byte sha256 220f8ccd…70b5, icona stemma 7/7, config/package/LEGGIMI 0.16.1, updater Payload Snello presente nello zip (129.764.789 byte, sha256 b7520062…f1d7, 84 file); sito Muse incorporato v0.16.1 hash verificato prima/dopo + devlog «Il Totem della Tribù» IT/EN/FR/ES, verificato giocabile (badge v0.16.1, run/timer/input, 0 errori JS, lingue ok) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato (serve versione precedentemente approvata), attende ok Nicholas · src/update/assets repo non toccati · MANUAL TEST Nicholas: Altare/Totem sul PC, badge v0.16.1 (canale già oltre, auto-update può portare a v0.16.2) |
 | Claude | **Release v0.16.2 «Il Santuario della Tribù»** (Nicholas: «vorrei che fosse una parte della mappa ma bella visibile»): Totem e Trofei spostati in un luogo fisso dietro il Falò (0, −8,8), sempre presente anche vuoto: piattaforma a gradoni, cerchio di 9 menhir aperto verso il Falò, due bracieri con fiamma viva, alone caldo; Totem più grande con testa intagliata, braccia, cresta di zanne e occhi d'ambra che si accendono con le vittorie; Trofei su piedistalli alti. Zona non edificabile (niente edifici né muri sopra); nessuna collisione per bestie e Campione | Pubblicata 14/12, verificata live (manifest + sha256, 24.318.684 byte). Robot classica e Ciclo 12/12, 0 errori. **MANUAL TEST REQUIRED**: impatto visivo dalla camera di gioco, che non copra l'azione in battaglia a nord del villaggio |
 | Bubu | **Testi devlog v0.16.x + kit Steam/itch.io 2027** (richiesta Nicholas 14/12): devlog «Il Totem della Tribù» IT/EN/FR/ES pronto per lo spazio Muse (Zanne Trofeo, 3 Origini, Totem/Altare dei Trofei, 5 Patti, overlay Rara/Epica e sigilli Reliquia); kit pagina Steam/itch EN primario/IT secondario con descrizione breve/lunga, 5 bullet, scaletta 6 screenshot e dichiarazione IA da `assets/ASSETS.md` | Devlog in goal files `DEVLOG-V0.16-TOTEM-4-LINGUE.md`; kit `docs/proposte/2026-12-14-kit-steam-itch.md` in repo 14/12 · sito pubblico NON ripubblicato, nessuna pagina store pubblicata · src/update/assets non toccati |
