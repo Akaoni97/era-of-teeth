@@ -1,12 +1,12 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "released": "2026-12-14",
-  "notes": "Il Totem della Tribù: Zanne Trofeo permanenti da Apex, ere e vittorie; 3 Origini del Campione (Cacciatore, Fabbro del Falò, Sciamano); Trofei degli Apex e Totem con un anello per vittoria attorno al Falò; 5 Patti di Sfida dopo la prima vittoria. Carte Reliquia con incisioni Rara, bagliore Epica, sigilli Contromossa e Forgiata; Trofei dipinti nei Forzieri e a fine run.",
+  "notes": "L'Altare dei Trofei: Trofei degli Apex e Totem della Tribù raccolti su un altare di pietra illuminato accanto al Falò, con un piedistallo per Trofeo, invece di essere sparsi tra gli oggetti del villaggio.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "07c4c9152b181f4497a5528d90f0c86a18b41274c7cb5d68c50bebfd315b6594",
-      "size": 24312290
+      "sha256": "220f8ccd4072e2f159fb193d6ae61b97b703b6f49579bd4be0da9729ccde70b5",
+      "size": 24314531
     }
   }
 }
