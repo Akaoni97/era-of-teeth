@@ -304,6 +304,13 @@
 | `assets/icons/evento-reliquia.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, archivio | 256 × 256 | 24484 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
 | `assets/icons/evento-reliquia@game.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, copia di gioco | 128 × 128 | 8148 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
 | `assets/icons/anteprima-origini-eventi.webp` | Tavola delle tre prove su fondo scuro, 128 px e 40 px | 780 × 370 | 24864 | Montaggio raster (Pillow) | 2026-12-14 | [origini-eventi-tavola](#origini-eventi-tavola) |
+| `assets/icons/origine-fabbro.webp` | Origine Fabbro del Falò, martello, pinze e brace, archivio | 256 × 256 | 24058 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/origine-fabbro@game.webp` | Origine Fabbro del Falò, martello, pinze e brace, copia di gioco | 128 × 128 | 9376 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-altare.webp` | Evento Altare del Patto, pietra scolpita e fiamma rosso ossidato, archivio | 256 × 256 | 20106 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-altare@game.webp` | Evento Altare del Patto, pietra scolpita e fiamma rosso ossidato, copia di gioco | 128 × 128 | 7290 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-pioggia-fulmine.webp` | Meteo Pioggia e Fulmine, nuvola, saetta argento-ambra e gocce, archivio | 256 × 256 | 20396 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-pioggia-fulmine@game.webp` | Meteo Pioggia e Fulmine, nuvola, saetta argento-ambra e gocce, copia di gioco | 128 × 128 | 7834 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/anteprima-origini-eventi-serie.webp` | Serie di sei icone su fondo scuro, 128 px e 40 px | 780 × 664 | 47848 | Montaggio raster (Pillow) | 2026-12-14 | [origini-eventi-serie-tavola](#origini-eventi-serie-tavola) |
 | `assets/champion/campione-volto-pelle.webp` | Campione Quaternius CC0 · texture UV volto, cicatrice rossa, occhi ambra e sottotunica, archivio | 512 × 512 | 12336 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 | `assets/champion/campione-volto-pelle@game.webp` | Campione Quaternius CC0 · texture UV volto/pelle, copia di gioco | 256 × 256 | 3658 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 | `assets/champion/campione-pietra@game.webp` | Campione Quaternius CC0 · skin UV Peasant Età della Pietra (ocra, pelle, pino scuro) | 256 × 256 | 10768 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
@@ -796,6 +803,16 @@ Atlante in ordine di lettura: Cacciatore, Sciamano, Reliquia caduta. Ogni ritagl
 ### origini-eventi-tavola
 
 > Affianca Cacciatore, Sciamano e Reliquia caduta su fondo scuro. Mostra ogni copia di gioco nel riquadro di 128 px nativo e ridotta a 40 px, con nomi e dimensioni fuori dalle icone.
+
+### origini-eventi-completamento
+
+Atlante in ordine di lettura: Fabbro del Falò, Altare del Patto, Pioggia e Fulmine. Ogni ritaglio è esportato in WebP RGBA da 256 e 128 px.
+
+> One square transparent sprite sheet of THREE ORIGINAL isolated painted UI icons for historical fantasy ERA OF TEETH. Exact invisible 2x2 square grid at x=50% and y=50%, each piece independent and confined within the central 76 percent of its own quadrant, generous clear alpha gutters. Lower right cell FULLY TRANSPARENT. Absolutely no backing discs, words, letters, labels, frame, background, checkerboard, ground or cast shadow. True alpha outside object shapes. Art direction matches existing chipped-flint Hunter, stone-and-amber Shaman and warm bronze Reliquary icons: matte mature old gouache paint and rough oil drybrush, stylized coarse planar chipped facets and discreet brush texture, compressed tonal range, chunky dramatically different silhouettes at 32 to 48 pixels, strong lit edge, subdued earth and metal hues, aged wood and leather, warm amber when applicable. No cartoon/outlined illustration, neon, sheen or photoreal. TOP LEFT — Smith Origin: one iconic squat iron blacksmith hammer crossed in a compact X with a pair of recognizably forked broad-ended iron blacksmith tongs. Hammer head clearly a rectangular hammer and both long tongs arms terminate in two thick jaws, separate silhouettes, no WRENCH or scissors. Warm glow from two tiny contained ember spots where metal meets, slight umber leather wrap, cold hammered iron. TOP RIGHT — Pact Altar event: a broad carved primitive stone altar slab on a short chunky trapezoidal stone pedestal, two simple deep antique chiselled grooves, fountain of symbolic OXIDIZED BLOOD RED fire above the altar, a compact irregular rusty red flame with restrained burnt amber base, never pink or violet, altar with clear flat broad tabletop not a chest, flared bottom. BOTTOM LEFT — Rain and Lightning: one compact dark charcoal layered storm cloud, bold silver-amber jagged bolt emerging downward at center and three SEPARATE thick slate-light-blue stylized rain droplets beneath opposite corners, composition legible at 40px, no gradient background. BOTTOM RIGHT empty transparent.
+
+### origini-eventi-serie-tavola
+
+> Mostra le tre Origini e le tre icone di eventi e meteo in due righe su fondo scuro. Mostra ogni WebP da gioco a 128 e 40 px, con nomi e dimensioni fuori dalle icone.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
