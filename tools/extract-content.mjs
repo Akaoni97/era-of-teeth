@@ -36,10 +36,11 @@ function grabFn(name) {
 
 const code = [grabVar('CAT_INFO'), grabFn('mkCard'), grabVar('CARDS'), grabVar('WEAPONS'),
   grabVar('ETYPES'), grabVar('ERAS'), grabVar('MUTS'),
-  'out = { CARDS, WEAPONS, ETYPES, ERAS, MUTS };'].join('\n');
+  html.indexOf('var EN_CARD_DESC =') >= 0 ? grabVar('EN_CARD_DESC') : 'var EN_CARD_DESC = {};',
+  'out = { CARDS, WEAPONS, ETYPES, ERAS, MUTS, EN_CARD_DESC };'].join('\n');
 const ctx = { out: null };
 vm.runInNewContext(code, ctx);
-const { CARDS, WEAPONS, ETYPES, ERAS, MUTS } = ctx.out;
+const { CARDS, WEAPONS, ETYPES, ERAS, MUTS, EN_CARD_DESC } = ctx.out;
 
 // Tipo di danno per le mutazioni: dalle armi (WEAPONS.cat) + incantesimi/edifici di fuoco verificati nel codice v0.8.0.
 const FIRE_NON_WEAPON = ['pallaFuoco', 'peceEsplosiva', 'meteoriti', 'fiammaEterna', 'apocalisse', 'fossa', 'olioBollente', 'frecceIncendiarie', 'cuoreDrago'];
@@ -50,7 +51,7 @@ const meta = { source: 'update/payload/index.html', game_version: version, gener
 
 const cards = CARDS.map(c => ({
   id: c.id, name_it: c.name, name_en: c.en, era: ERA_KEYS[c.era], era_index: c.era,
-  category: c.catKey, rarity: c.rar, description_it: c.desc,
+  category: c.catKey, rarity: c.rar, description_it: c.desc, description_en: EN_CARD_DESC[c.id] || null,
   levels: c.num ? { base: c.num[0], per_level: c.num[1] } : null,
   weapon: WEAPONS[c.id] ? { ...WEAPONS[c.id] } : null,
   damage_type: WEAPONS[c.id] ? WEAPONS[c.id].cat : (FIRE_NON_WEAPON.includes(c.id) ? 'fire' : null),
