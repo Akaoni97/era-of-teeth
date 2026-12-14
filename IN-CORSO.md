@@ -16,8 +16,8 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | **Sito ufficiale v0.14.1 «Giocabilità e Camera Solida»**: gioco incorporato payload live esatto (24.133.412 byte, sha256 49db335e…b7eb verificato prima/dopo), devlog camera ancorata/Slot ferma/fendente vero/hitstop/buffer 120 ms/dash-cancel/anello mira in IT/EN/FR/ES, riferimenti versione v0.14.1, PC free to play 2027 | Spazio Muse aggiornato e incorporato verificato giocabile (badge v0.14.1, run Daily, timer/input, 0 errori; audit iframe 24 MB limite ambiente, Chromium locale OK) · link pubblico NON ripubblicato, attende ok separato Nicholas · src/index.html non toccato |
 | Claude | **v0.15.0 «I Signori dell'Orda e le Forgiature»**: Apex veri a 3 fasi (attacchi telegrafati a terra, furia a 66%/33%, rallentatore e Forziere Reliquia alla morte) + 8 Forgiature (fusioni di carte, sezione nel Codex). Solo codice/shader/WebAudio, tetto 26 MiB. Asset PR #14 rinviati (non ancora unita) | `src/index.html`: Apex, nemici, carte/Slot, Codex, audio | 14/12 13:35 | release dopo verifica + robot |
-| Bubu | **Sito ufficiale v0.14.1 «Giocabilità e Camera Solida»** (ok Nicholas 14/12): gioco incorporato payload live hash manifest, devlog 4 lingue | Spazio Muse `era-of-teeth-sito-ufficiale` (src/index.html NON toccato) | 14/12 13:27 | link pubblico NON ripubblicato senza ok separato |
 | Bubu | **Brief design Meta-progressione «Il Totem della Tribù»** (richiesta Nicholas 14/12): Zanne Trofeo da Apex/ere, 3 Origini sbloccabili (Cacciatore, Fabbro del Falò, Sciamano), Trofei attorno al Falò, Patti di Sfida, salvataggio localStorage peso quasi zero | `docs/proposte/2026-12-14-totem-e-origini.md` (src/index.html NON toccato) | 14/12 13:30 | proposta per Nicholas/Claude/OpenBot, nessuna implementazione |
 
 
