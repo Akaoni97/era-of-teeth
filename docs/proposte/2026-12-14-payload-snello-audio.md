@@ -88,3 +88,16 @@ Somma prudente A+C1+C2: 23,06 − 5,80 − 0,5 − 0,4 ≈ **16,4 MiB**; anche c
 - **Audio:** nessun buco/doppia traccia al crossfade menù↔partita, volume/muto rispettati, indicatore menù coerente.
 - **MANUAL TEST REQUIRED Nicholas:** tempi avvio a freddo e auto-update su connessione reale, qualità SFX ricompressi, fluidità intro alleggerita.
 - **Rollback:** payload precedente resta scaricabile; se la musica esterna dà problemi, una release che rimette i data-URI ripristina tutto senza toccare gli asset in repo.
+
+## Esito v0.18.0 (Claude, 14/12)
+
+| Voce | Prima (v0.17.2) | Dopo (v0.18.0) |
+|---|---:|---:|
+| Payload `index.html` | 23,63 MiB | **17,75 MiB** |
+| Download auto-update (`.gz`) | 23,63 MiB | **12,25 MiB** |
+| Musica | nel file, decodificata a ogni avvio | `update/assets/*-v1.ogg`, scaricata una volta, poi cache |
+
+- **A** fatta come da specifica. Differenza: un file aperto da disco in un browser non prova la rete (solo procedurale, nessun errore in console); il sito e l'app sì.
+- **B** fatta: `.gz` + campi additivi; il tool verifica che il `.gz` si decomprima nel payload identico.
+- **C3**: nessun vero duplicato tra le texture CSS e quelle 3D (immagini diverse al confronto pixel): non unificato. Tolte le texture della vecchia prova carte legno/pietra (−92 KB, zero cambio visivo).
+- **C1, C2, C4** non toccate (arte e audio approvati).

@@ -26,3 +26,8 @@ Niente più zip da riscaricare a mano.
 - Il payload viene accettato solo se lo SHA-256 combacia con quello nel manifest.
 - Prima della sostituzione viene salvata una copia `index.html.bak`.
 - Il manifest deve stare su HTTPS (GitHub raw lo è).
+
+## Dalla v0.18.0 «Payload Snello»
+- Il tool scrive anche `update/payload/index.html.gz`: il manifest ha `gzUrl`, `gzSha256`, `gzSize` dentro `files.index`. L'updater scarica il `.gz`, lo decomprime, verifica lo SHA-256 **del file decompresso** contro `sha256`; se qualcosa va storto scarica il file grezzo (updater vecchi lo fanno sempre).
+- Le colonne sonore stanno in `update/assets/` con la versione nel nome (`music-menu-v1.ogg`, `music-game-v1.ogg`) e nel blocco `assets` del manifest. Non si sovrascrivono mai: una traccia nuova è un file `-v2`.
+- Il tool stampa il peso grezzo e compresso, avvisa sopra 24 MiB e si rifiuta sopra 26 MiB (`--allow-oversize yes` solo con l'ok di Nicholas).
