@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Tre prove icone Origini ed Eventi | assets/icons e assets/ASSETS.md | 14/12/2026 | Cacciatore, Sciamano e Reliquia caduta; branch codex/icone-origini-eventi |
 | Bubu | Piano tecnico «Payload snello» (musica esterna/cache, gzip update, target <18–20 MiB) | docs/proposte/2026-12-14-payload-snello-audio.md + IN-CORSO.md | 14/12 | Specifica per Claude prima Campione 4 ere v0.18.0; src/index.html non toccato (Claude v0.16.0) |
 | Bubu | Registrazione giudizio Nicholas v0.14.1 (test camera/gioco) | IN-CORSO.md | 14/12 | Solo nota per Claude/OpenBot, src/index.html non toccato |
 | Bubu | Sito ufficiale v0.15.0 «I Signori dell'Orda e le Forgiature» | spazio era-of-teeth-sito-ufficiale + IN-CORSO.md | 14/12 | Incorporato payload live + devlog 4 lingue; link pubblico NON ripubblicato senza ok Nicholas; src/index.html non toccato |
@@ -61,6 +60,7 @@
 | Claude | **Release v0.13.2 «Le Cento Carte»**: 21 illustrazioni Feudali di Codex (PR #13) nel gioco, **100/100 carte illustrate**; testo delle carte Feudali spostato dal sigillo di ceralacca della cornice. Robot di collaudo: run classica e Ciclo intere senza errori | Pubblicata 13/12, verificata live |
 | Claude | **Release v0.13.1 «Le Reliquie del Ferro»**: cornici Reliquia di Codex verificate e corrette (alone di focus e bagliore contromossa sulla cornice), 26 illustrazioni del Ferro nel gioco (79/100), andatura delle bestie dalla velocità vera (fermo/passo/corsa, zampe a ritmo, curve morbide), nuovo suono dei colpi sintetizzato. Nuovo **robot di collaudo** `tools/playtest-bot.mjs` (`npm run playtest`): run classica + Ciclo intere senza errori né blocchi | Pubblicata 13/12, verificata live. **MANUAL TEST REQUIRED**: suono dei colpi, movimento delle bestie |
 | Codex | Serie completa Forgiata, Horde DNA 2.0 e trofei Apex | [PR #15](https://github.com/Akaoni97/era-of-teeth/pull/15) · Tre prove approvate da Nicholas, Corazza di Ferro e gli altri tre trofei consegnati con tavola e registro. |
+| Codex | Tre prove icone Origini ed Eventi | Cacciatore, Sciamano e Reliquia caduta, con WebP trasparenti e tavola a 128 e 40 px, sul branch `codex/icone-origini-eventi`. Fabbro, Altare e Pioggia/Fulmine attendono la conferma di Nicholas. |
 | Codex | Serie Feudale completa: 21 illustrazioni | [PR #13](https://github.com/Akaoni97/era-of-teeth/pull/13) · Tre prove approvate e 18 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
