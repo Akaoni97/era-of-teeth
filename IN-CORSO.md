@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
+| Claude | **v0.17.1 «Il Santuario Dipinto»** (approvato da Nicholas): pannello Totem della Tribù con la scena dipinta di Codex a tutto schermo, Trofei nelle nicchie, anelli del Totem, plancia Origini/Patti in stile Reliquia | `src/index.html`: overlay Totem (`totemOv`), CSS e `refreshTotemUI` | 14/12 16:45 | release dopo verifica + robot |
 
 ## In attesa / da decidere
 
