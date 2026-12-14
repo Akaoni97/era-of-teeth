@@ -2531,7 +2531,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.16.0 «Il Totem della Tribù»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.16.1 «L'Altare dei Trofei»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2751,6 +2751,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p><b>Orso Alfa</b> (mini-boss) — «Monster Bear» di <b>Khyoocumber</b>, sketchfab.com/3d-models/monster-bear-c8a66dc8d77542e4853d494f0e86f61b, licenza <b>CC BY 4.0</b> (creativecommons.org/licenses/by/4.0). Modifiche: animazioni ridotte, texture compresse, tinte d'era e occhi rossi.</p>
         <p> Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
+        <p>v0.16.1 «L'Altare dei Trofei»: Trofei degli Apex e Totem della Tribù raccolti su un altare di pietra illuminato accanto al Falò, con un piedistallo per ogni Trofeo, invece di essere sparsi tra gli oggetti del villaggio.</p>
         <p>v0.16.0 «Il Totem della Tribù»: meta-progressione permanente. Le Zanne Trofeo si guadagnano con Apex, ere e vittorie e sbloccano 3 Origini del Campione (Cacciatore, Fabbro del Falò, Sciamano); i Trofei degli Apex e il Totem con un anello per vittoria crescono attorno al Falò; dopo la prima vittoria si giurano i 5 Patti di Sfida. Sulle carte Reliquia: incisioni della Rara, bagliore dell'Epica, sigilli Contromossa e Forgiata; i Trofei dipinti nei Forzieri e a fine run.</p>
         <p>v0.15.0 «I Signori dell'Orda e le Forgiature»: gli Apex combattono in 3 fasi con attacchi telegrafati a terra da schivare con lo scatto (balzo del Lupo, carica che sfonda e calpestio del Toro, corazza che rimanda i colpi e scossa sismica del Cinghiale, fendente ad arco, scatto ombra e chiamata d'élite del Cavaliere Nero), furia a 66% e 33%; alla morte rallentatore, esplosione di braci e Forziere Reliquia con Scintille e una carta Rara o migliore garantita. 8 Forgiature: due carte giuste si fondono (Lama del Vulcano, Falò Ancestrale, Ventaglio di Frecce, Carica Impalatrice, Bastione Spinato, Cometa di Sangue, Catena del Tuono, Torre delle Braci), con la sezione nel Codex.</p>
         <p>v0.14.1 «Giocabilità e Camera Solida»: la camera resta ferma sul Campione e non si fa più trascinare dal mouse (nuova opzione «Anticipo mira camera», spenta di base); con la Slot delle Scoperte aperta la scena è del tutto ferma, rotella compresa, e nessun tasto resta incastrato; arco del fendente sul terreno con il raggio vero dell'arma, micro-pausa sui colpi pesanti, critici e uccisioni multiple, slancio in avanti; comandi tenuti in memoria per 120 ms, lo scatto interrompe l'attacco; anello di mira a terra; movimento più pronto che scivola lungo muri ed edifici.</p>
@@ -7201,6 +7202,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       spawnParticles(rr(-1,1), 1.2, rr(-1,1), 4, 0xff7a2f, 2, 0.4, -1, 1);
       // NUMERO ROSSO sopra il cuore — sempre, a ogni colpo
       spawnFloat(rr(-0.5,0.5), 3.1, rr(-0.5,0.5), '-' + Math.max(1, Math.round(applied)), '#ff5040', applied >= 20, true, applied);
+      if (G.heart <= 0 && G.botAid){ G.heart = 1; return; } // robot di collaudo con aiuti: si misura il danno, il cuore non cade
       if (G.heart <= 0){ G.heart = 0; endRun(false, 'Il cuore del villaggio è caduto'); }
     }
     // aggiornamento per-frame di vignettatura, freccia, ghost bar, flash e cure
@@ -8648,7 +8650,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     }
 
     /* --- Trofei 3D e Totem attorno al Falò: solo geometrie e materiali semplici, nessuna collisione --- */
-    var tribeGrp = null, tribeTroph = [], tribeRings = [], tribeNotches = [], tribeTop = null;
+    var tribeGrp = null, tribeTroph = [], tribeRings = [], tribeNotches = [], tribeTop = null, tribeAltar = null, tribeHalo = null;
     function buildTribe3D(){
       if (tribeGrp) return;
       tribeGrp = new THREE.Group(); scene.add(tribeGrp);
@@ -8681,7 +8683,21 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var cap = mesh(new THREE.SphereGeometry(0.27, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), iron, 0.1, 2.16, 0); t3.add(cap);
       t3.add(mesh(new THREE.BoxGeometry(0.34, 0.04, 0.05), new THREE.MeshBasicMaterial({ color: 0x0a0a0c }), 0.1, 2.0, 0.27));
       var drape = mesh(new THREE.PlaneGeometry(0.4, 0.8), cloth, 0.1, 1.45, -0.05); drape.rotation.y = 0.2; t3.add(drape);
-      tribeTroph = [at(t0, -4.7, -2.9), at(t1, 4.7, -2.9), at(t2, 4.9, 2.2), at(t3, -4.9, 2.2)];
+      // v0.16.1 Altare dei Trofei (scelta di Nicholas): tutto raccolto su una piattaforma di pietra illuminata, separata dal resto del villaggio
+      var AX = 3.6, AZ = -5.6;
+      tribeAltar = new THREE.Group(); tribeAltar.position.set(AX, groundH(AX, AZ), AZ); tribeGrp.add(tribeAltar);
+      var plat = mesh(new THREE.CylinderGeometry(2.5, 2.75, 0.32, 8), stone, 0, 0.16, 0); plat.receiveShadow = true; tribeAltar.add(plat);
+      var step = mesh(new THREE.CylinderGeometry(2.85, 3.0, 0.12, 8), new THREE.MeshStandardMaterial({ color: 0x6a645c, roughness: 1 }), 0, 0.06, 0); tribeAltar.add(step);
+      var halo = new THREE.Mesh(new THREE.RingGeometry(2.7, 4.1, 48), new THREE.MeshBasicMaterial({ color: 0xffa94a, transparent: true, opacity: 0.2, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+      halo.rotation.x = -Math.PI/2; halo.position.y = 0.05; tribeAltar.add(halo); tribeHalo = halo;
+      var SLOT = [[-1.6, 0.35], [-0.55, 1.05], [0.55, 1.05], [1.6, 0.35]];
+      [t0, t1, t2, t3].forEach(function(t, k){
+        var ped = mesh(new THREE.CylinderGeometry(0.38, 0.44, 0.22, 8), new THREE.MeshStandardMaterial({ color: 0x9a9286, roughness: 0.95 }), SLOT[k][0], 0.43, SLOT[k][1]); tribeAltar.add(ped);
+        var glow = new THREE.Mesh(new THREE.CircleGeometry(0.62, 24), new THREE.MeshBasicMaterial({ color: 0xffc070, transparent: true, opacity: 0.32, depthWrite: false, blending: THREE.AdditiveBlending }));
+        glow.rotation.x = -Math.PI/2; glow.position.set(SLOT[k][0], 0.55, SLOT[k][1]); tribeAltar.add(glow); t.userData.glow = glow;
+        t.position.set(SLOT[k][0], 0.54, SLOT[k][1]); t.rotation.y = 0; t.scale.setScalar(0.95); tribeAltar.add(t);
+      });
+      tribeTroph = [t0, t1, t2, t3];
       // Totem della Tribù: palo dietro al Falò, un anello inciso per ogni vittoria (max 12), poi bagliore ambra
       var tt = new THREE.Group();
       tt.add(mesh(new THREE.CylinderGeometry(0.26, 0.34, 3.4, 10), wood, 0, 1.7, 0));
@@ -8696,12 +8712,12 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       }
       tribeTop = mesh(new THREE.ConeGeometry(0.36, 0.6, 10), new THREE.MeshStandardMaterial({ color: 0x5a3a22, roughness: 0.8, emissive: 0xff9a3a, emissiveIntensity: 0 }), 0, 3.7, 0);
       tt.add(tribeTop);
-      at(tt, 1.6, -4.4);
-      tribeTroph.forEach(function(t){ t.scale.setScalar(1.6); }); tt.scale.setScalar(1.15); // leggibili dalla camera di gioco
+      tt.position.set(0, 0.32, -1.25); tribeAltar.add(tt); // il Totem in fondo all'altare
     }
     function updateTribe3D(){
       buildTribe3D();
-      tribeTroph.forEach(function(t, k){ t.visible = !!META.trophies[k]; });
+      tribeTroph.forEach(function(t, k){ t.visible = !!META.trophies[k]; if (t.userData.glow) t.userData.glow.visible = !!META.trophies[k]; });
+      tribeAltar.visible = META.trophies.some(function(v){ return v; }) || META.wins > 0; // l'altare compare con il primo Trofeo o la prima vittoria
       var rings = Math.min(12, META.wins);
       tribeRings.forEach(function(r, i){ r.visible = i < rings; });
       tribeNotches.forEach(function(nn, i){ nn.visible = i < META.pacts.length; });
@@ -12524,7 +12540,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       setAttack: function(on){ mouseAttack = !!on; },
       /* robot di collaudo (tools/playtest-bot.mjs): logica di gioco accelerata, senza render */
       sim: function(steps, dt, aid){ // aid (robot con aiuti): il cuore viene riempito a ogni passo, il danno si misura con heartDmgTotal
-        dt = dt || 1/30; var worst = 0, t0 = performance.now();
+        dt = dt || 1/30; var worst = 0, t0 = performance.now(); if (G) G.botAid = !!aid;
         for (var k = 0; k < (steps || 1); k++){
           if (!G || G.state !== 'playing' || G.slotOpen) break; // Slot aperta: simulazione congelata
           if (aid) G.heart = Math.max(G.heart, G.heartMax || 500);
@@ -12589,7 +12605,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.16.0',
+      version: 'v0.16.1',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
