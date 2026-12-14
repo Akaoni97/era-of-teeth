@@ -297,6 +297,13 @@
 | `assets/trophies/trofeo-cavaliere-nero.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, archivio | 256 × 256 | 14798 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
 | `assets/trophies/trofeo-cavaliere-nero@game.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, copia di gioco | 128 × 128 | 7374 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
 | `assets/anteprima-succo-boss-dna-serie.webp` | Serie completa su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 674 | 71494 | Montaggio raster (Pillow) | 2026-12-14 | [succo-serie-tavola](#succo-serie-tavola) |
+| `assets/icons/origine-cacciatore.webp` | Origine Cacciatore, selce scheggiata, piuma e laccio, archivio | 256 × 256 | 18478 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/origine-cacciatore@game.webp` | Origine Cacciatore, selce scheggiata, piuma e laccio, copia di gioco | 128 × 128 | 6888 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/origine-sciamano.webp` | Origine Sciamano, talismano di pietra, runa ambra e fumo, archivio | 256 × 256 | 14852 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/origine-sciamano@game.webp` | Origine Sciamano, talismano di pietra, runa ambra e fumo, copia di gioco | 128 × 128 | 5238 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/evento-reliquia.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, archivio | 256 × 256 | 24484 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/evento-reliquia@game.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, copia di gioco | 128 × 128 | 8148 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
+| `assets/icons/anteprima-origini-eventi.webp` | Tavola delle tre prove su fondo scuro, 128 px e 40 px | 780 × 370 | 24864 | Montaggio raster (Pillow) | 2026-12-14 | [origini-eventi-tavola](#origini-eventi-tavola) |
 
 ## Prompt di generazione
 
@@ -769,6 +776,16 @@ Riquadri in ordine di lettura: Toro di Bronzo, Cinghiale di Ferro, Cavaliere Ner
 > Affianca il sigillo a 160 px e le due mutazioni a 400 × 300. Disponi sotto i quattro trofei a 128 px, su fondo antracite con nomi e dimensioni.
 
 La tavola include le tre prove approvate e i quattro asset conclusivi.
+
+### origini-eventi-prove
+
+Atlante in ordine di lettura: Cacciatore, Sciamano, Reliquia caduta. Ogni ritaglio è esportato in WebP RGBA da 256 e 128 px.
+
+> Create one square transparent sprite sheet of THREE ORIGINAL icons for ERA OF TEETH, old-world mature video game UI. EXACT 2x2 square grid with completely invisible divisions at exactly x=50% y=50%, each piece independent and confined within the central 75 percent of its own quadrant, generous true alpha gutters. Lower right cell FULLY TRANSPARENT. Absolutely no backing discs, plaques around items, cast ground shadow, captions, letters, graphics, interface, gradients covering the canvas or white/black/checker backgrounds; true transparent empty alpha everywhere surrounding the actual objects. Art direction: old relics rendered in bold chunky stylized painterly gouache and rough oil dry-brush, broad angular facets, three or four dominant values, crisp silhouettes designed to read at 32 to 48 pixels, subtle texture, warmly lit edges. Match primitive game inventory icons with amber highlights, brown leather, dark gray minerals, antique bronze, simple recognizable shapes. Not photoreal, not vector flat outlines, not polished 3D, not cartoon, not chibi, not neon. TOP LEFT — Hunter: one clearly recognizable chipped FLINT ARROWHEAD with a central raised ridge, sharply triangular, pointed up-right, gray slate and warm gray chipped edges. Short shaft stub and strong leather lashing at its base. A single thick muted rust-brown/cream feather tied beside the leather binding, offset diagonally down-left, both form a compact coherent object. TOP RIGHT — Shaman: one compact shamanic dark rough STONE talisman, almost upright, with angular tapered shape, old antler/bone chalk along one edge and a single large incised amber fork glyph (simple pictogram, never readable text). One short thin putty-gray curl of smoke above it, close to the talisman, no halo; rune is softly lit ochre amber and readable as a graphic at 40 pixels. BOTTOM LEFT — Fallen Relic: one squat ancient stone and antique bronze RELIQUARY chest with thick stone corners, offset lid (visible slit), emitting a SINGLE short amber shaft of light upward above the central gap, shaped as a gentle tapered wedge with soft transparent edges. A warm bright seam around the lid of this precious chest clearly distinguishes it from the rune and arrowhead. Sparse restrained dark teal patina, ambient old wood-charcoal shade, no coins floating, no extra props. BOTTOM RIGHT completely empty true alpha.
+
+### origini-eventi-tavola
+
+> Affianca Cacciatore, Sciamano e Reliquia caduta su fondo scuro. Mostra ogni copia di gioco nel riquadro di 128 px nativo e ridotta a 40 px, con nomi e dimensioni fuori dalle icone.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
