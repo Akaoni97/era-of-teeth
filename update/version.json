@@ -1,15 +1,15 @@
 {
-  "version": "0.18.0",
+  "version": "0.18.1",
   "released": "2026-12-14",
-  "notes": "Payload Snello: le due colonne sonore escono dal file del gioco (−5,8 MiB) e si scaricano una volta sola, poi restano sul PC; finché non sono pronte suona la musica procedurale con dissolvenza morbida. Gli aggiornamenti si scaricano compressi.",
+  "notes": "L'Eco delle Quattro Ere: tutte e 5 le mutazioni Horde DNA illustrate; un terreno dipinto per ogni era; nella prima partita segnali guida nel mondo (primo colpo, Scintille al Falò, prima Slot, presagio dell'orda, primo Apex più clemente), disattivabili in Opzioni; audio che non satura più a ondata piena, telegrafi sonori degli Apex, battito sotto il 30%, suoni d'arma diversi per era, Mago, meteo, giorno e notte; nuovi controlli Ambience e Audio ridotto.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "c99c446871584551059fc9f553fc9cf7bc7d838afd73e6d104183288bbd2f732",
-      "size": 18610755,
+      "sha256": "f1f3b57b4a3db5a74403afb695840af3d9c73a6d06b8edc0fb9440567a385f95",
+      "size": 18923433,
       "gzUrl": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html.gz",
-      "gzSha256": "a96f374f86192a5de36edfa4d972900fe648e7876e97abb44fb26e3da1c3102e",
-      "gzSize": 12842843
+      "gzSha256": "5eec7e90b6d984dde5099e04bc804a600f924d409c44344d552163975fcd1b11",
+      "gzSize": 13063722
     }
   },
   "assets": {
