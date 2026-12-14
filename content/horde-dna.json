@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "update/payload/index.html",
-    "game_version": "0.16.1",
+    "game_version": "0.17.0",
     "generated_by": "tools/extract-content.mjs",
     "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
   },
@@ -33,6 +33,37 @@
         "meteoriti",
         "olioBollente",
         "alabarda"
+      ]
+    },
+    {
+      "id": "surround",
+      "name_it": "BRANCO ACCERCHIANTE",
+      "effect_it": "I Corridori non ti inseguono più in fila: si dividono in due archi che chiudono a tenaglia. Abbatti il capobranco di un arco e quell'arco si apre.",
+      "counters": [
+        "clavaFuoco",
+        "pallaFuoco",
+        "novaGelo",
+        "radici",
+        "trappola",
+        "fossa",
+        "torre",
+        "torrePietra"
+      ]
+    },
+    {
+      "id": "ironhide",
+      "name_it": "CORAZZA DI FERRO",
+      "effect_it": "Bruti e Portascudo portano placche dell'era: −50% danno fisico di fronte, pieno su fianco e retro. Le placche si crepano ai colpi e cadono sotto il 40% di vita.",
+      "counters": [
+        "pallaFuoco",
+        "meteoriti",
+        "catenaFulmini",
+        "novaGelo",
+        "olioBollente",
+        "trappola",
+        "fossa",
+        "fossaAcqua",
+        "lanciere"
       ]
     },
     {

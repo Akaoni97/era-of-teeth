@@ -1,7 +1,7 @@
 {
   "_meta": {
     "source": "update/payload/index.html",
-    "game_version": "0.16.1",
+    "game_version": "0.17.0",
     "generated_by": "tools/extract-content.mjs",
     "note": "Generato dal gioco live. Non modificare a mano: modifica il gioco e rigenera."
   },
@@ -20,6 +20,7 @@
       "damage_type": null,
       "requires_magic": false,
       "counters": [
+        "surround",
         "dig"
       ]
     },
@@ -54,6 +55,8 @@
       "damage_type": null,
       "requires_magic": false,
       "counters": [
+        "surround",
+        "ironhide",
         "dig"
       ]
     },
@@ -209,7 +212,9 @@
       "damage_type": "fire",
       "requires_magic": false,
       "counters": [
-        "wide"
+        "wide",
+        "surround",
+        "ironhide"
       ]
     },
     {
@@ -228,7 +233,9 @@
       "weapon": null,
       "damage_type": null,
       "requires_magic": false,
-      "counters": []
+      "counters": [
+        "surround"
+      ]
     },
     {
       "id": "fossaAcqua",
@@ -246,7 +253,9 @@
       "weapon": null,
       "damage_type": null,
       "requires_magic": false,
-      "counters": []
+      "counters": [
+        "ironhide"
+      ]
     },
     {
       "id": "campanile",
@@ -405,7 +414,8 @@
       "damage_type": "fire",
       "requires_magic": false,
       "counters": [
-        "wide"
+        "wide",
+        "surround"
       ]
     },
     {
@@ -946,7 +956,9 @@
       "damage_type": "fire",
       "requires_magic": true,
       "counters": [
-        "wide"
+        "wide",
+        "surround",
+        "ironhide"
       ]
     },
     {
@@ -966,7 +978,9 @@
       "damage_type": null,
       "requires_magic": true,
       "counters": [
-        "ash"
+        "ash",
+        "surround",
+        "ironhide"
       ]
     },
     {
@@ -1004,6 +1018,7 @@
       "damage_type": null,
       "requires_magic": true,
       "counters": [
+        "surround",
         "dig"
       ]
     },
@@ -1060,7 +1075,8 @@
       "damage_type": null,
       "requires_magic": true,
       "counters": [
-        "ash"
+        "ash",
+        "ironhide"
       ]
     },
     {
@@ -1098,7 +1114,8 @@
       "damage_type": "fire",
       "requires_magic": true,
       "counters": [
-        "wide"
+        "wide",
+        "ironhide"
       ]
     },
     {
@@ -1454,6 +1471,7 @@
       "damage_type": null,
       "requires_magic": false,
       "counters": [
+        "ironhide",
         "dig"
       ]
     },
@@ -1582,7 +1600,8 @@
       "damage_type": "fire",
       "requires_magic": false,
       "counters": [
-        "wide"
+        "wide",
+        "ironhide"
       ]
     },
     {

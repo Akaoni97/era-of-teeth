@@ -17,7 +17,6 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
-| Claude | **v0.17.0 «Il Campione e la Tempesta»** (approvato da Nicholas): Campione unico Quaternius 4 ere + Mago con texture UV di Codex e 4 fix; 6 icone dipinte (Origini, Eventi/Meteo); Eventi ai margini, Meteo per era, Horde DNA 2.0 (Branco Accerchiante, Corazza di Ferro) | `src/index.html`: Campione 3D, Totem/HUD, eventi, meteo, mutazioni, Codex | 14/12 15:55 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
@@ -53,6 +52,8 @@
 
 
 ## Finito di recente
+
+- **Claude — v0.17.0 «Il Campione e la Tempesta» pubblicata 14/12** (live verificato: manifest 0.17.0, sha256 f68d3025…e71e, 24.572.496 byte = 23,43 MiB). Campione Quaternius 4 ere + Mago con texture Codex (PR #17) e 4 fix; 6 icone Codex; Reliquia caduta + Altare del Patto; meteo per era + opzione Meteo; Horde DNA 2.0 Branco Accerchiante + Corazza di Ferro (solo run classica; il Ciclo mantiene la sua analisi notturna). Fix: voce TOTEM nel menu cliccabile (in v0.16.x il pulsante era coperto). Robot: classica 12/12 e Ciclo 12/12, 0 errori, nessun blocco. `content/*.json` rigenerati. MANUAL TEST REQUIRED: look Campione 4 ere/Mago giorno e notte, cresta, mantello/cappuccio nelle animazioni, leggibilità eventi e Patto, raffiche di vento, pioggia+fulmini, zone di cenere, tenaglia del Branco, placche che si crepano, FPS con meteo a ondata piena.
 
 
 | Chi | Cosa | Risultato |
