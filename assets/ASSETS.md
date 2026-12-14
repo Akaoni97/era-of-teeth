@@ -297,6 +297,16 @@
 | `assets/trophies/trofeo-cavaliere-nero.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, archivio | 256 × 256 | 14798 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
 | `assets/trophies/trofeo-cavaliere-nero@game.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, copia di gioco | 128 × 128 | 7374 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
 | `assets/anteprima-succo-boss-dna-serie.webp` | Serie completa su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 674 | 71494 | Montaggio raster (Pillow) | 2026-12-14 | [succo-serie-tavola](#succo-serie-tavola) |
+| `assets/champion/campione-volto-pelle.webp` | Campione Quaternius CC0 · texture UV volto, cicatrice rossa, occhi ambra e sottotunica, archivio | 512 × 512 | 12336 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-volto-pelle@game.webp` | Campione Quaternius CC0 · texture UV volto/pelle, copia di gioco | 256 × 256 | 3658 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-pietra@game.webp` | Campione Quaternius CC0 · skin UV Peasant Età della Pietra (ocra, pelle, pino scuro) | 256 × 256 | 10768 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-bronzo@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età del Bronzo (argilla, bronzo, verde acqua) | 256 × 256 | 12492 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-ferro@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età del Ferro (ferro battuto, blu ardesia) | 256 × 256 | 11944 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-feudale@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età Feudale (acciaio, rosso stendardo) | 256 × 256 | 13450 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-mago@game.webp` | Campione Quaternius CC0 · skin UV Ranger + cappuccio Percorso Mago (carbone, ambra) | 256 × 256 | 13468 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-4ere-ravvicinato.webp` | Tavola prova ravvicinata 4 ere + Percorso Mago + dettaglio volto | 1920 × 1020 | 123838 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-prima-dopo.webp` | Confronto diretto Prima (v0.15.0) vs Dopo (Quaternius potenziato) | 1600 × 920 | 67988 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-gioco-giorno-notte.webp` | Scala reale di gioco Giorno e Notte al Falò (Ciclo Ancestrale) | 1920 × 960 | 160680 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 
 ## Prompt di generazione
 
@@ -795,3 +805,9 @@ Proposta approvata da Nicholas il 13/12/2026 (`docs/proposte/2026-12-13-hud-reli
 ### hud-reliquia-feudale
 
 > Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Medieval Feudal chiseled dark castle stone masonry blocks with mortar joints and subtle carved gothic stonework texture, accented with deep heraldic crimson banner cloth grain and antique dark gold flecks in the stonework crevices. Keep overall value dark stone-charcoal and deep crimson so bright ivory/gold HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
+
+## Campione unico Quaternius potenziato · 4 ere + Mago (14/12/2026)
+
+### campione-quaternius-4ere
+
+Prove visive in esecuzione del brief approvato da Nicholas il 13/12/2026 (`docs/proposte/2026-12-13-campione-unico-quaternius.md`) e documentate in `docs/proposte/2026-12-14-prove-campione-quaternius.md`. Non sono generazioni AI: le sei texture UV (`assets/champion/campione-*.webp`) sono rielaborazioni pittoriche su Canvas2D derivate dalle mappe UV CC0 originali di **Quaternius** (`Universal Base Characters` e `Modular Character Outfits: Fantasy` — Peasant e Ranger gratuiti CC0 già in `src/index.html`), con pennellate dry-brush, 4 palette storiche vere (Pietra, Bronzo, Ferro, Feudale) + Mago, volto con cicatrice diagonale dipinta e sottotunica anti-clipping. Le tre tavole di anteprima sono render 3D reali nel motore Three.js del gioco con posa UAL `Idle_Loop`, armature/armi scolpite procedurali, cappuccio riggato `Male_Ranger_Head_Hood` sul Mago e illuminazione diurna e notturna (Falò). Licenza derivata: **CC0 1.0 Universal**.
