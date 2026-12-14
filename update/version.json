@@ -1,12 +1,12 @@
 {
-  "version": "0.16.3",
+  "version": "0.17.0",
   "released": "2026-12-14",
-  "notes": "La Grotta degli Antenati: il Totem e i Trofei lasciano il centro del villaggio e si spostano fuori, a nord-ovest, all'imbocco di una grotta di roccia con bracieri, Trofei su sporgenze di pietra e un sentiero di pietre dal villaggio.",
+  "notes": "Il Campione e la Tempesta: nuovo Campione con pelli dipinte per le 4 ere e il Mago (cappuccio solo al Mago, occhi ambra, cicatrice), icone dipinte per Origini ed eventi, Reliquia caduta e Altare del Patto ai margini, meteo per era (vento, calura, pioggia con fulmini più forti, cenere ardente), nuove mutazioni Branco Accerchiante e Corazza di Ferro con contromosse garantite, voce Totem nel menu ora cliccabile.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "9b66f3cb122bb16d9fb0b5eb6952fb3c027c104f9ef106535896cd9818eb066e",
-      "size": 24320668
+      "sha256": "f68d3025dcd95c4dab95b34d8f5a69d878c294db67dd4091a1e35a5ba7f9e71e",
+      "size": 24572496
     }
   }
 }
