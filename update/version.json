@@ -1,12 +1,12 @@
 {
-  "version": "0.15.0",
+  "version": "0.16.0",
   "released": "2026-12-14",
-  "notes": "I Signori dell'Orda e le Forgiature: Apex a 3 fasi con attacchi telegrafati a terra da schivare con lo scatto, furia a 66% e 33%, rallentatore e Forziere Reliquia alla morte (Scintille + carta Rara o migliore garantita); 8 Forgiature tra carte del mazzo con effetti in 3D, etichetta FORGIA nella Slot e sezione nel Codex.",
+  "notes": "Il Totem della Tribù: Zanne Trofeo permanenti da Apex, ere e vittorie; 3 Origini del Campione (Cacciatore, Fabbro del Falò, Sciamano); Trofei degli Apex e Totem con un anello per vittoria attorno al Falò; 5 Patti di Sfida dopo la prima vittoria. Carte Reliquia con incisioni Rara, bagliore Epica, sigilli Contromossa e Forgiata; Trofei dipinti nei Forzieri e a fine run.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "8bb1bbccfba3a3713d605bb4289ccbaa647e80ba1c2ec2a9e1e3531babf5e150",
-      "size": 24177306
+      "sha256": "07c4c9152b181f4497a5528d90f0c86a18b41274c7cb5d68c50bebfd315b6594",
+      "size": 24312290
     }
   }
 }
