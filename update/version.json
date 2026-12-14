@@ -1,12 +1,12 @@
 {
-  "version": "0.16.1",
+  "version": "0.16.2",
   "released": "2026-12-14",
-  "notes": "L'Altare dei Trofei: Trofei degli Apex e Totem della Tribù raccolti su un altare di pietra illuminato accanto al Falò, con un piedistallo per Trofeo, invece di essere sparsi tra gli oggetti del villaggio.",
+  "notes": "Il Santuario della Tribù: il Totem e i Trofei diventano un luogo della mappa sempre presente dietro il Falò, con piattaforma a gradoni, menhir, bracieri accesi e Totem intagliato; non ci si costruisce sopra.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "220f8ccd4072e2f159fb193d6ae61b97b703b6f49579bd4be0da9729ccde70b5",
-      "size": 24314531
+      "sha256": "4623ab672b3af10cac655208d8c631dfc16221dc8cf8574e39d3df604795dd2e",
+      "size": 24318684
     }
   }
 }
