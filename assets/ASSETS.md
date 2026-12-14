@@ -283,6 +283,15 @@
 | `assets/trophies/trofeo-lupo-pietra.webp` | Trofeo Apex Lupo di Pietra, archivio | 256 × 256 | 13956 | OpenAI ImageGen | 2026-12-14 | [succo-lupo-pietra](#succo-lupo-pietra) |
 | `assets/trophies/trofeo-lupo-pietra@game.webp` | Trofeo Apex Lupo di Pietra, copia di gioco | 128 × 128 | 5488 | OpenAI ImageGen | 2026-12-14 | [succo-lupo-pietra](#succo-lupo-pietra) |
 | `assets/anteprima-succo-boss-dna.webp` | Tre prove su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 450 | 35914 | Montaggio raster (Pillow) | 2026-12-14 | [succo-tavola](#succo-tavola) |
+| `assets/corazza-di-ferro.webp` | Corazza di Ferro, avviso Horde DNA 2.0, archivio | 800 × 600 | 101168 | OpenAI ImageGen | 2026-12-14 | [succo-corazza](#succo-corazza) |
+| `assets/corazza-di-ferro@game.webp` | Corazza di Ferro, avviso Horde DNA 2.0, copia di gioco | 400 × 300 | 29464 | OpenAI ImageGen | 2026-12-14 | [succo-corazza](#succo-corazza) |
+| `assets/trophies/trofeo-toro-bronzo.webp` | Trofeo Apex Toro di Bronzo, corno inciso con verderame, archivio | 256 × 256 | 14930 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-toro-bronzo@game.webp` | Trofeo Apex Toro di Bronzo, corno inciso con verderame, copia di gioco | 128 × 128 | 5178 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cinghiale-ferro.webp` | Trofeo Apex Cinghiale di Ferro, coppia di zanne in ferro battuto e rivettato, archivio | 256 × 256 | 14892 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cinghiale-ferro@game.webp` | Trofeo Apex Cinghiale di Ferro, coppia di zanne in ferro battuto e rivettato, copia di gioco | 128 × 128 | 7476 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cavaliere-nero.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, archivio | 256 × 256 | 14798 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cavaliere-nero@game.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, copia di gioco | 128 × 128 | 7374 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/anteprima-succo-boss-dna-serie.webp` | Serie completa su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 674 | 71494 | Montaggio raster (Pillow) | 2026-12-14 | [succo-serie-tavola](#succo-serie-tavola) |
 
 ## Prompt di generazione
 
@@ -717,6 +726,24 @@ Zanna scheggiata e legatura in cuoio. Entrambi i file sono WebP RGBA.
 > Affianca il sigillo a 160 px, l’avviso a 400 × 300 e il trofeo a 128 px, su fondo antracite con nomi e dimensioni.
 
 Immagine di revisione per Nicholas.
+
+### succo-corazza
+
+> One 4:3 landscape illustration, ERA OF TEETH, Horde DNA mutation CORAZZA DI FERRO. Mature stylized gouache, broken drybrush marks, sculpted angular planes like the current Pelle di Cenere and Branco Accerchiante game art. One enormous powerful realistic bull, three quarter low-angle facing LEFT, with protruding animal horns and an unmistakable actual bull face. Its shoulders and flank are covered in overlapping battered charcoal-black iron scales and broad hand-hammered riveted plates. A few simple wooden arrows glance and deflect off one shoulder with two tiny muted ember sparks: arrows visibly bounce off the hard armor, no injury. Deep charcoal and smoked blue slate with cool moonlight edge lighting, dark olive forest air, earth colored mud, one dark red eye, subtle warm metal at the impact. Shape is broad and central-left, legible at 400px, keep lower right quiet. Historical primitive forged materials, no shiny chrome, armor is on the bull not a mechanized creature. No modern elements, laser, neon, blood, human figure, words, frame, interface or logo. Full bleed brush painted image.
+
+Due risoluzioni 4:3 come l’avviso Pelle di Cenere. Il toro è ripreso di tre quarti, con le placche al centro del quadro.
+
+### succo-trofei-serie
+
+> A transparent 2 by 2 square atlas of isolated individual inventory relics for the original historical fantasy game ERA OF TEETH. True clear alpha around every object and across the entire lower-right quadrant. Four mathematically equal square cells exactly divided at center axes, with no visible grid or backdrop. Each of the first three cells has one fully independent cutout centered at the center of that cell, taking up ~76 percent of its cell and at least 10 percent clear margin to each cell edge. No object or trails crossing the center axes. TOP LEFT: one all-metal curved large ancient ox horn of hammered bronze with warm old ochre metal + visibly dark teal verdigris in recessed geometric incisions, elegant tapered silhouette. TOP RIGHT: a matched pair of thick curved hammered black iron boar tusks, each with a wide iron ferrule secured by large visible rivets, arranged as a compact paired upward arc, cool graphite and smoky blue slate, sharp readable twin tips. BOTTOM LEFT: one late medieval Black Knight's battered broken closed helmet, charcoal gray wrought iron, a visibly chipped jagged bite out of the side, dark burgundy red torn drape tied at rear and descending beside it within frame, simple classic pointed late-medieval visor, no horns or skull. BOTTOM RIGHT: fully transparent empty cell. Mature hand-painted drybrush gouache of precious archaeological objects, natural patina, chunky faded brushstrokes and crisp silhouette readability at 128 or 32 pixels, no cartoon, no glossy 3D, no room, opaque ground, cast shadows outside, strings, frame, hand, lettering, blood or neon. These should be the same visual family as a primitive chipped stone fang bound with dark leather.
+
+Riquadri in ordine di lettura: Toro di Bronzo, Cinghiale di Ferro, Cavaliere Nero. Due WebP trasparenti per ciascun trofeo.
+
+### succo-serie-tavola
+
+> Affianca il sigillo a 160 px e le due mutazioni a 400 × 300. Disponi sotto i quattro trofei a 128 px, su fondo antracite con nomi e dimensioni.
+
+La tavola include le tre prove approvate e i quattro asset conclusivi.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
