@@ -2531,7 +2531,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.16.1 «L'Altare dei Trofei»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.16.2 «Il Santuario della Tribù»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2751,6 +2751,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p><b>Orso Alfa</b> (mini-boss) — «Monster Bear» di <b>Khyoocumber</b>, sketchfab.com/3d-models/monster-bear-c8a66dc8d77542e4853d494f0e86f61b, licenza <b>CC BY 4.0</b> (creativecommons.org/licenses/by/4.0). Modifiche: animazioni ridotte, texture compresse, tinte d'era e occhi rossi.</p>
         <p> Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
+        <p>v0.16.2 «Il Santuario della Tribù»: il Totem e i Trofei diventano un luogo della mappa, sempre presente dietro il Falò: piattaforma a gradoni, cerchio di menhir, due bracieri accesi, Totem con testa intagliata, braccia e cresta di zanne (gli occhi si accendono con le vittorie), Trofei su piedistalli alti. Non ci si può costruire sopra.</p>
         <p>v0.16.1 «L'Altare dei Trofei»: Trofei degli Apex e Totem della Tribù raccolti su un altare di pietra illuminato accanto al Falò, con un piedistallo per ogni Trofeo, invece di essere sparsi tra gli oggetti del villaggio.</p>
         <p>v0.16.0 «Il Totem della Tribù»: meta-progressione permanente. Le Zanne Trofeo si guadagnano con Apex, ere e vittorie e sbloccano 3 Origini del Campione (Cacciatore, Fabbro del Falò, Sciamano); i Trofei degli Apex e il Totem con un anello per vittoria crescono attorno al Falò; dopo la prima vittoria si giurano i 5 Patti di Sfida. Sulle carte Reliquia: incisioni della Rara, bagliore dell'Epica, sigilli Contromossa e Forgiata; i Trofei dipinti nei Forzieri e a fine run.</p>
         <p>v0.15.0 «I Signori dell'Orda e le Forgiature»: gli Apex combattono in 3 fasi con attacchi telegrafati a terra da schivare con lo scatto (balzo del Lupo, carica che sfonda e calpestio del Toro, corazza che rimanda i colpi e scossa sismica del Cinghiale, fendente ad arco, scatto ombra e chiamata d'élite del Cavaliere Nero), furia a 66% e 33%; alla morte rallentatore, esplosione di braci e Forziere Reliquia con Scintille e una carta Rara o migliore garantita. 8 Forgiature: due carte giuste si fondono (Lama del Vulcano, Falò Ancestrale, Ventaglio di Frecce, Carica Impalatrice, Bastione Spinato, Cometa di Sangue, Catena del Tuono, Torre delle Braci), con la sezione nel Codex.</p>
@@ -4245,10 +4246,11 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
        che gli abitanti rivelano in fasi visibili durante la costruzione. */
     var structures = {}; // legacy: nessuna struttura fissa, tutto è piazzato dal giocatore
     var BUILD_R = 17; // raggio area costruibile intorno al falò
+    var SANCTUARY = { x: 0, z: -8.8 }; // v0.16.2 Santuario della Tribù: Totem e Trofei, dietro il Falò
     var VILLAGE_SPOTS = [ // ingombri iniziali da rispettare nel posizionamento
       { x:-9.4, z:-6.4, r:3.1 }, { x:9.8, z:-5.4, r:2.6 }, { x:-4.6, z:-12.6, r:1.6 },
       { x:-6.4, z:10.6, r:1.9 }, { x:-6.2, z:-8.8, r:1.4 }, { x:11.6, z:-7.2, r:1.7 },
-      { x:-8.4, z:7.4, r:1.5 }, { x:0, z:0, r:3.4 }
+      { x:-8.4, z:7.4, r:1.5 }, { x:0, z:0, r:3.4 }, { x:0, z:-8.8, r:3.9 }
     ];
     var buildRing = new THREE.Group();
     (function(){
@@ -8650,7 +8652,13 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     }
 
     /* --- Trofei 3D e Totem attorno al Falò: solo geometrie e materiali semplici, nessuna collisione --- */
-    var tribeGrp = null, tribeTroph = [], tribeRings = [], tribeNotches = [], tribeTop = null, tribeAltar = null, tribeHalo = null;
+    var tribeGrp = null, tribeTroph = [], tribeRings = [], tribeNotches = [], tribeTop = null, tribeAltar = null, tribeHalo = null, tribeBraziers = [];
+    function updateTribeFx(t){ // bracieri del Santuario: fiamma viva, tempo reale
+      if (!tribeAltar || !tribeAltar.visible) return;
+      for (var i = 0; i < tribeBraziers.length; i++){ var b = tribeBraziers[i], f = Math.sin(t*9 + b.ph)*0.5 + Math.sin(t*23 + b.ph*2)*0.3;
+        b.fl.scale.set(1 + f*0.08, 1 + f*0.22, 1 + f*0.08); b.fl2.scale.set(1, 1 + f*0.3, 1); b.gl.material.opacity = 0.24 + f*0.05; }
+      if (tribeHalo) tribeHalo.material.opacity = 0.2 + Math.sin(t*1.7)*0.04;
+    }
     function buildTribe3D(){
       if (tribeGrp) return;
       tribeGrp = new THREE.Group(); scene.add(tribeGrp);
@@ -8683,19 +8691,42 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var cap = mesh(new THREE.SphereGeometry(0.27, 12, 8, 0, Math.PI * 2, 0, Math.PI / 2), iron, 0.1, 2.16, 0); t3.add(cap);
       t3.add(mesh(new THREE.BoxGeometry(0.34, 0.04, 0.05), new THREE.MeshBasicMaterial({ color: 0x0a0a0c }), 0.1, 2.0, 0.27));
       var drape = mesh(new THREE.PlaneGeometry(0.4, 0.8), cloth, 0.1, 1.45, -0.05); drape.rotation.y = 0.2; t3.add(drape);
-      // v0.16.1 Altare dei Trofei (scelta di Nicholas): tutto raccolto su una piattaforma di pietra illuminata, separata dal resto del villaggio
-      var AX = 3.6, AZ = -5.6;
+      // v0.16.2 Santuario della Tribù (Nicholas: «una parte della mappa, ma bella visibile»): monumento fisso dietro il Falò,
+      // sempre presente anche vuoto, piattaforma a gradoni, cerchio di menhir, due bracieri accesi, Trofei su piedistalli alti
+      var AX = SANCTUARY.x, AZ = SANCTUARY.z;
       tribeAltar = new THREE.Group(); tribeAltar.position.set(AX, groundH(AX, AZ), AZ); tribeGrp.add(tribeAltar);
-      var plat = mesh(new THREE.CylinderGeometry(2.5, 2.75, 0.32, 8), stone, 0, 0.16, 0); plat.receiveShadow = true; tribeAltar.add(plat);
-      var step = mesh(new THREE.CylinderGeometry(2.85, 3.0, 0.12, 8), new THREE.MeshStandardMaterial({ color: 0x6a645c, roughness: 1 }), 0, 0.06, 0); tribeAltar.add(step);
-      var halo = new THREE.Mesh(new THREE.RingGeometry(2.7, 4.1, 48), new THREE.MeshBasicMaterial({ color: 0xffa94a, transparent: true, opacity: 0.2, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
-      halo.rotation.x = -Math.PI/2; halo.position.y = 0.05; tribeAltar.add(halo); tribeHalo = halo;
-      var SLOT = [[-1.6, 0.35], [-0.55, 1.05], [0.55, 1.05], [1.6, 0.35]];
+      var stone2 = new THREE.MeshStandardMaterial({ color: 0x6a645c, roughness: 1 });
+      var stone3 = new THREE.MeshStandardMaterial({ color: 0xa49c90, roughness: 0.95 });
+      var b0 = mesh(new THREE.CylinderGeometry(3.7, 3.9, 0.22, 10), stone2, 0, 0.11, 0); b0.receiveShadow = true; tribeAltar.add(b0);
+      var b1 = mesh(new THREE.CylinderGeometry(3.15, 3.35, 0.26, 10), stone, 0, 0.34, 0); b1.receiveShadow = true; tribeAltar.add(b1);
+      var b2 = mesh(new THREE.CylinderGeometry(1.5, 1.65, 0.3, 8), stone3, 0, 0.62, -1.3); tribeAltar.add(b2);
+      for (var mh = 0; mh < 9; mh++){ // cerchio di menhir, aperto verso il Falò
+        var ma = Math.PI * 0.18 + mh / 8 * Math.PI * 1.64, mr = 3.45, mH = 1.1 + (mh % 3) * 0.35;
+        var men = mesh(new THREE.BoxGeometry(0.42, mH, 0.32), mh % 2 ? stone : stone2, Math.sin(ma + Math.PI) * mr, 0.2 + mH/2, Math.cos(ma + Math.PI) * mr);
+        men.rotation.y = ma; men.rotation.z = (mh % 2 ? 0.05 : -0.06); tribeAltar.add(men);
+      }
+      var halo = new THREE.Mesh(new THREE.RingGeometry(3.3, 5.6, 56), new THREE.MeshBasicMaterial({ color: 0xffa94a, transparent: true, opacity: 0.22, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide }));
+      halo.rotation.x = -Math.PI/2; halo.position.y = 0.06; tribeAltar.add(halo); tribeHalo = halo;
+      tribeBraziers = [];
+      [-1, 1].forEach(function(sd){ // bracieri ai lati del Totem
+        var bz = new THREE.Group(); bz.position.set(sd * 1.75, 0.47, -1.35);
+        bz.add(mesh(new THREE.CylinderGeometry(0.12, 0.18, 1.1, 7), iron, 0, 0.55, 0));
+        bz.add(mesh(new THREE.CylinderGeometry(0.42, 0.24, 0.3, 10), bronze, 0, 1.2, 0));
+        var fl = new THREE.Mesh(new THREE.ConeGeometry(0.3, 0.9, 8), new THREE.MeshBasicMaterial({ color: 0xffa040, transparent: true, opacity: 0.9, blending: THREE.AdditiveBlending, depthWrite: false }));
+        fl.position.y = 1.7; bz.add(fl);
+        var fl2 = new THREE.Mesh(new THREE.ConeGeometry(0.17, 0.6, 7), new THREE.MeshBasicMaterial({ color: 0xffe0a0, transparent: true, opacity: 0.95, blending: THREE.AdditiveBlending, depthWrite: false }));
+        fl2.position.y = 1.6; bz.add(fl2);
+        var gl = new THREE.Mesh(new THREE.CircleGeometry(1.6, 24), new THREE.MeshBasicMaterial({ color: 0xff9a3a, transparent: true, opacity: 0.28, blending: THREE.AdditiveBlending, depthWrite: false }));
+        gl.rotation.x = -Math.PI/2; gl.position.y = -0.4; bz.add(gl);
+        tribeAltar.add(bz); tribeBraziers.push({ g: bz, fl: fl, fl2: fl2, gl: gl, ph: sd * 1.7 });
+      });
+      var SLOT = [[-2.35, 0.55], [-0.85, 1.55], [0.85, 1.55], [2.35, 0.55]];
       [t0, t1, t2, t3].forEach(function(t, k){
-        var ped = mesh(new THREE.CylinderGeometry(0.38, 0.44, 0.22, 8), new THREE.MeshStandardMaterial({ color: 0x9a9286, roughness: 0.95 }), SLOT[k][0], 0.43, SLOT[k][1]); tribeAltar.add(ped);
-        var glow = new THREE.Mesh(new THREE.CircleGeometry(0.62, 24), new THREE.MeshBasicMaterial({ color: 0xffc070, transparent: true, opacity: 0.32, depthWrite: false, blending: THREE.AdditiveBlending }));
-        glow.rotation.x = -Math.PI/2; glow.position.set(SLOT[k][0], 0.55, SLOT[k][1]); tribeAltar.add(glow); t.userData.glow = glow;
-        t.position.set(SLOT[k][0], 0.54, SLOT[k][1]); t.rotation.y = 0; t.scale.setScalar(0.95); tribeAltar.add(t);
+        var ped = mesh(new THREE.CylinderGeometry(0.42, 0.5, 0.9, 8), stone3, SLOT[k][0], 0.92, SLOT[k][1]); tribeAltar.add(ped);
+        var cap2 = mesh(new THREE.CylinderGeometry(0.55, 0.55, 0.1, 8), stone2, SLOT[k][0], 1.4, SLOT[k][1]); tribeAltar.add(cap2);
+        var glow = new THREE.Mesh(new THREE.CircleGeometry(0.75, 24), new THREE.MeshBasicMaterial({ color: 0xffc070, transparent: true, opacity: 0.4, depthWrite: false, blending: THREE.AdditiveBlending }));
+        glow.rotation.x = -Math.PI/2; glow.position.set(SLOT[k][0], 1.47, SLOT[k][1]); tribeAltar.add(glow); t.userData.glow = glow;
+        t.position.set(SLOT[k][0], 1.45, SLOT[k][1]); t.rotation.y = 0; t.scale.setScalar(1.3); tribeAltar.add(t);
       });
       tribeTroph = [t0, t1, t2, t3];
       // Totem della Tribù: palo dietro al Falò, un anello inciso per ogni vittoria (max 12), poi bagliore ambra
@@ -8710,18 +8741,26 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         var a = n / 5 * Math.PI * 2, notch = mesh(new THREE.BoxGeometry(0.09, 0.22, 0.05), new THREE.MeshBasicMaterial({ color: 0xb8401e }), Math.sin(a)*0.29, 2.95, Math.cos(a)*0.29);
         notch.rotation.y = a; notch.visible = false; tt.add(notch); tribeNotches.push(notch);
       }
-      tribeTop = mesh(new THREE.ConeGeometry(0.36, 0.6, 10), new THREE.MeshStandardMaterial({ color: 0x5a3a22, roughness: 0.8, emissive: 0xff9a3a, emissiveIntensity: 0 }), 0, 3.7, 0);
-      tt.add(tribeTop);
-      tt.position.set(0, 0.32, -1.25); tribeAltar.add(tt); // il Totem in fondo all'altare
+      // testa intagliata in cima: si legge come un totem, non come un palo (occhi ambra che si accendono con le vittorie)
+      var head = mesh(new THREE.BoxGeometry(0.78, 0.66, 0.62), darkWood, 0, 3.62, 0); tt.add(head);
+      var brow = mesh(new THREE.BoxGeometry(0.86, 0.12, 0.7), wood, 0, 3.86, 0.02); tt.add(brow);
+      tribeTop = new THREE.MeshStandardMaterial({ color: 0x5a3a22, roughness: 0.6, emissive: 0xff9a3a, emissiveIntensity: 0.25 });
+      [-0.18, 0.18].forEach(function(ex){ tt.add(mesh(new THREE.BoxGeometry(0.14, 0.08, 0.06), tribeTop, ex, 3.7, 0.32)); });
+      tt.add(mesh(new THREE.BoxGeometry(0.4, 0.06, 0.06), new THREE.MeshBasicMaterial({ color: 0x140c08 }), 0, 3.45, 0.32));
+      [-2, -1, 0, 1, 2].forEach(function(k){ var fang = mesh(new THREE.ConeGeometry(0.09, 0.62, 7), bone, k*0.17, 4.18 - Math.abs(k)*0.06, 0); fang.rotation.z = -k*0.32; tt.add(fang); });
+      var arms = mesh(new THREE.BoxGeometry(1.9, 0.16, 0.22), wood, 0, 3.12, 0); tt.add(arms);
+      [-1, 1].forEach(function(sd){ var tip = mesh(new THREE.ConeGeometry(0.1, 0.42, 6), bone, sd*1.02, 3.12, 0); tip.rotation.z = -sd*Math.PI/2; tt.add(tip); });
+      tribeTop = { material: tribeTop };
+      tt.position.set(0, 0.76, -1.3); tt.scale.setScalar(1.35); tribeAltar.add(tt); // il Totem al centro, sul gradone alto
     }
     function updateTribe3D(){
       buildTribe3D();
       tribeTroph.forEach(function(t, k){ t.visible = !!META.trophies[k]; if (t.userData.glow) t.userData.glow.visible = !!META.trophies[k]; });
-      tribeAltar.visible = META.trophies.some(function(v){ return v; }) || META.wins > 0; // l'altare compare con il primo Trofeo o la prima vittoria
+      tribeAltar.visible = true; // v0.16.2: il Santuario fa parte della mappa, anche vuoto
       var rings = Math.min(12, META.wins);
       tribeRings.forEach(function(r, i){ r.visible = i < rings; });
       tribeNotches.forEach(function(nn, i){ nn.visible = i < META.pacts.length; });
-      tribeTop.material.emissiveIntensity = rings >= 12 ? 0.9 : rings * 0.04;
+      tribeTop.material.emissiveIntensity = rings >= 12 ? 1.6 : 0.25 + rings * 0.08; // gli occhi del Totem si accendono con le vittorie
     }
 
     /* --- Totem della Tribù: pannello Origini, Patti, Trofei --- */
@@ -12491,7 +12530,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         renderGems(t);
         renderProjs();
         updateCamera(dt, t);
-        updateSlash(stopped ? 0 : dt); updateAimRing(t); updateBossFx(dt);
+        updateSlash(stopped ? 0 : dt); updateAimRing(t); updateBossFx(dt); updateTribeFx(t);
         cicloLightTick(dt);
         if (!(introActive && PAINT_ACTIVE)) renderer.render(scene, camera); // durante l'intro dipinta la scena 3D non serve: si risparmia la scheda video
         }
@@ -12605,7 +12644,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.16.1',
+      version: 'v0.16.2',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
