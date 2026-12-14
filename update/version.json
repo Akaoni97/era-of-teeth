@@ -1,12 +1,12 @@
 {
-  "version": "0.16.2",
+  "version": "0.16.3",
   "released": "2026-12-14",
-  "notes": "Il Santuario della Tribù: il Totem e i Trofei diventano un luogo della mappa sempre presente dietro il Falò, con piattaforma a gradoni, menhir, bracieri accesi e Totem intagliato; non ci si costruisce sopra.",
+  "notes": "La Grotta degli Antenati: il Totem e i Trofei lasciano il centro del villaggio e si spostano fuori, a nord-ovest, all'imbocco di una grotta di roccia con bracieri, Trofei su sporgenze di pietra e un sentiero di pietre dal villaggio.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "4623ab672b3af10cac655208d8c631dfc16221dc8cf8574e39d3df604795dd2e",
-      "size": 24318684
+      "sha256": "9b66f3cb122bb16d9fb0b5eb6952fb3c027c104f9ef106535896cd9818eb066e",
+      "size": 24320668
     }
   }
 }
