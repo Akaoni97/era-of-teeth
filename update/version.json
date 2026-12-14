@@ -1,12 +1,12 @@
 {
-  "version": "0.14.0",
-  "released": "2026-12-13",
-  "notes": "L'HUD Reliquia: nuovo HUD in materiali veri per ogni era (medaglione del Campione, Bussola, Altare del Falò che pulsa Sotto assedio, castoni attacco/scatto-magia, binario dell'esperienza); avviso predatorio all'arrivo dell'Apex e barra in ossidiana con tacche di fase; FPS ora nelle Opzioni, spento di base.",
+  "version": "0.14.1",
+  "released": "2026-12-14",
+  "notes": "Giocabilità e Camera Solida: camera ferma sul Campione (opzione Anticipo mira camera, spenta di base); scena del tutto ferma con la Slot aperta, rotella compresa, niente tasti incastrati; arco del fendente col raggio vero dell'arma, micro-pausa sui colpi pesanti, slancio; comandi in memoria 120 ms e scatto che interrompe l'attacco; anello di mira a terra; movimento più pronto che scivola lungo muri ed edifici.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "38e67b37a052c463d6339ab10902edebd1eb53500e6d8fd6fe7747fc92341aab",
-      "size": 24120763
+      "sha256": "49db335e99d875219ed0c8decee7124f834db568893fa4e618292dcc9788b7eb",
+      "size": 24133412
     }
   }
 }
