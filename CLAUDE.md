@@ -6,9 +6,22 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 **ERA OF TEETH** — *Evolve or be eaten.* Un survivors game PC-first in cui difendi un villaggio che evolve attraverso **4 ere storiche vere** (Età della Pietra → Bronzo → Ferro → Feudale) mentre **l'orda impara come giochi e si evolve per fermarti** (sistema **Horde DNA**). Se spammi fuoco, l'orda sviluppa la Pelle di Cenere e diventa immune; se usi armi ad area, arriva in formazione larga con portascudo; se campeggi, i Fossori attaccano gli edifici. Ogni mutazione è annunciata e la contromossa è sempre garantita alla scelta successiva.
 
-## Stato attuale (12 dicembre 2026)
+## Stato attuale (14 dicembre 2026)
 
-- **v0.9.2 live** («Le Rune», pubblicata da Claude il 12/12: slot a rune di pietra, carte di legno/pietra, 29 illustrazioni, movimento senza pattinamento, cursore); prima **v0.9.0** («Il Campione», modelli 3D Quaternius CC0, Bubu); prima ancora: **v0.8.0** sul canale di aggiornamento GitHub (vedi sotto): combattimento manuale (click sinistro attacco, destro scatto/magia), percorso mago (carta Scintilla Arcana → 20 incantesimi, Mana), roster di **100 carte** in 5 categorie da 20 (Edifici, Armi, Magie, Alleati e Difese, Potenziamenti), run a **12 ondate** con pause per costruire, Slot delle Scoperte con sinergie e pity, posizionamento edifici libero con abitanti che costruiscono in fasi, respawn protetto, nemici leggibili per era, cambio era cinematografico, intro e menù materiale, 40 effetti audio CC0 incorporati, numeri di danno flottanti.
+- **v0.14.1 live** («Giocabilità e Camera Solida», Claude 14/12): camera ancorata al Campione (opzione «Anticipo mira camera», spenta di base), scena del tutto ferma con la Slot aperta, arco del fendente col raggio vero dell'arma, micro hitstop, input buffer 120 ms, dash-cancel, anello di mira a terra, movimento con micro-rampa e scivolamento sui muri.
+- **Tappe recenti** (tutte del 13–14/12, dettagli in `IN-CORSO.md` → "Finito di recente"):
+  - v0.14.0 «L'HUD Reliquia»: HUD in materiali veri per ogni era; avviso predatorio dell'Apex; FPS nelle Opzioni.
+  - v0.13.x: carte Reliquia (cornici di Codex) e **100/100 carte illustrate**.
+  - v0.13.0 «L'Orda Bestiale»: solo bestie vere animate in 3D (CC0/CC BY, licenze in `assets/models/ORDA-BESTIALE-LICENZE.md`).
+  - v0.12.0 «Le Mura»: collisioni vere, muri trascinati, assedio, percorso dell'orda.
+  - v0.11.x: Slot delle Scoperte riparata, stemma, Ciclo Ancestrale.
+- **Base di gioco** (dalla v0.8.0):
+  - combattimento manuale (sinistro attacco, destro scatto/magia) e percorso Mago (20 incantesimi, Mana);
+  - **100 carte** in 5 categorie;
+  - run a **12 ondate** (classica) o 12 notti (Ciclo Ancestrale);
+  - costruzione libera con abitanti;
+  - Horde DNA.
+- **Robot di collaudo:** `npm run playtest` (run classica + Ciclo intere, con aiuti) va lanciato prima di ogni release.
 - Sito ufficiale con gioco incorporato giocabile e 4 lingue (IT/EN/FR/ES): https://muse.ai/s/era-of-teeth-sito-ufficiale-ki6ohl9tx03xa/21hwj-5axvJZYVxQgfScFb73fdfUhDZPxMWc9zaLBIQ
 - Modelli 3D: scelti **Quaternius CC0** (v0.9.0). Aperto: lo stile della mappa e del campione stona con le carte dipinte (vedi `IN-CORSO.md`, "In attesa").
 - **Regola di lancio (decisa da Nicholas il 12/12/2026): il gioco non esce prima del 2027.** Obiettivo indicativo: inizio 2027, per avere tempo di lavorare bene e uscire con un progetto ben fatto. La vecchia proposta (18/26 dicembre 2026) è superata. Restano i 6 cancelli di qualità (divertimento primi 3 minuti, mutazione Horde DNA capita al volo, FPS stabili a ondata piena, audio equilibrato, zero blocchi in una run intera, prima impressione che regge lo sguardo di uno sconosciuto). Social bilingui: **inglese primario, italiano secondario** (TikTok motore, Reels/Shorts moltiplicatori, Discord casa, sito+itch.io destinazione).
@@ -45,7 +58,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 ### Regole per tutti (Bubu, Claude e Codex)
 
 1. **Release.** *(Aggiornata il 12/12/2026 su decisione di Nicholas: «Pubblica tutto tu, assolutamente, anche le cose grosse».)* **Claude pubblica in autonomia**, anche le modifiche grandi, senza aspettare il via libera; poi avvisa Nicholas con cosa è uscito e cosa va provato sul suo PC. Prima di pubblicare Claude: (a) controlla `IN-CORSO.md` e che nessun altro stia preparando una release, (b) fa il test automatico di avvio e delle parti toccate, senza errori, (c) aggiorna versione e note. Dopo: verifica live (manifest + hash del payload scaricato da GitHub). Se qualcosa si rompe, Claude ripubblica subito la versione precedente. **Bubu** pubblica ancora solo dopo il "pubblica" di Nicholas, oppure chiede a Claude di pubblicare. I lavori di design ancora da decidere (proposte in `docs/proposte/` in stato PROPOSTA) non si pubblicano finché Nicholas non sceglie.
-2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.9.2 pubblicata il 12/12/2026.)*
+2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.14.1 pubblicata il 14/12/2026.)*
 3. **Leggi `IN-CORSO.md` prima di ogni lavoro.** Prima di iniziare aggiungi la tua riga (chi, cosa, area/file) e fai push; quando finisci spostala in "Finito di recente". Se qualcuno sta già lavorando sulla stessa area, non lavorarci in parallelo: scegli altro, oppure offri aiuto nella sua riga e avvisa Nicholas.
 4. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
 5. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".

@@ -2471,7 +2471,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div>
             <h1>ERA OF <span class="teeth">TEETH</span></h1>
             <div class="tagline">Evolve or be eaten.</div>
-            <div class="menu-meta"><span class="ver-badge">v0.14.0 «L'HUD Reliquia»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
+            <div class="menu-meta"><span class="ver-badge">v0.14.1 «Giocabilità e Camera Solida»</span><span>Daily Seed: <b id="dailySeedTxt"></b></span><span id="menuMusicState">♪ Musica del menù: in attesa del primo clic</span></div>
           </div>
         </div>
         <p class="menu-desc">Dalla scoperta del fuoco al castello feudale: la tua civiltà ripercorre la storia vera intorno al falò — e l'orda studia le tue tattiche e si evolve contro di te. Attacca col <b>click sinistro</b>, scatta col <b>destro</b>, difendi il cuore del villaggio in 12 ondate e gira la Slot delle Scoperte: <b>100 carte</b> in 5 categorie — e dal Bronzo, se impari la <b>Scintilla Arcana</b>, diventi mago.</p>
@@ -2627,6 +2627,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           <div class="opt-row"><div class="lab"><b>Dimensione numeri</b><span>Quanto sono grandi i numeri di danno e cura</span></div><div class="ctl"><select class="optsel" id="optDmgSize"><option value="small">Piccoli</option><option value="normal">Normali</option><option value="large">Grandi</option></select></div></div>
           <div class="opt-row"><div class="lab"><b>Vignettatura danno</b><span>I bordi rossi quando subisci danni o sei sotto il 30% di vita</span></div><div class="ctl"><button class="toggle on" id="optVig" aria-pressed="true">On</button></div></div>
           <div class="opt-row"><div class="lab"><b>Screen shake</b><span>Scossa della camera su colpi, esplosioni e cariche</span></div><div class="ctl"><select class="optsel" id="optShake"><option value="off">Off</option><option value="light">Leggera</option><option value="normal">Normale</option></select></div></div>
+          <div class="opt-row"><div class="lab"><b>Anticipo mira camera</b><span>La visuale si sposta un poco (max 1,8 m) verso il lato dello schermo dove tieni il mouse. Spento: camera ferma sul Campione</span></div><div class="ctl"><select class="optsel" id="optCamLead"><option value="off">Spento</option><option value="light">Leggero</option></select></div></div>
           <div class="opt-row"><div class="lab"><b>Cap nemici massimo</b><span>Quante bestie possono esserci insieme. Nota: il cap adattivo può abbassarlo da solo se gli FPS calano, per tenere il gioco fluido.</span></div><div class="ctl"><input type="range" id="optCap" min="100" max="800" step="20"><span class="opt-val" id="optCapVal">420</span></div></div>
         </div>
         <div class="scr-sec"><h3>Avvio</h3>
@@ -2664,6 +2665,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         <p><b>Orso Alfa</b> (mini-boss) — «Monster Bear» di <b>Khyoocumber</b>, sketchfab.com/3d-models/monster-bear-c8a66dc8d77542e4853d494f0e86f61b, licenza <b>CC BY 4.0</b> (creativecommons.org/licenses/by/4.0). Modifiche: animazioni ridotte, texture compresse, tinte d'era e occhi rossi.</p>
         <p> Stesso uomo in tutte le ere, con cresta di zanne, cicatrice, mantello e occhi ambra; Cinghiale di Ferro e Cavaliere Nero sono composti dai modelli disponibili. Le ere Ferro e Feudale usano l'outfit Ranger con corazze, tinte e tabarro nostri (gli outfit gratuiti sono Peasant e Ranger).</p>
         <p>Musiche di Nicholas, create con Google Gemini: <b>«The Sleeping Bastion»</b> (menù principale) e <b>«Weight of the Fallen Realm»</b> (ondate).</p>
+        <p>v0.14.1 «Giocabilità e Camera Solida»: la camera resta ferma sul Campione e non si fa più trascinare dal mouse (nuova opzione «Anticipo mira camera», spenta di base); con la Slot delle Scoperte aperta la scena è del tutto ferma, rotella compresa, e nessun tasto resta incastrato; arco del fendente sul terreno con il raggio vero dell'arma, micro-pausa sui colpi pesanti, critici e uccisioni multiple, slancio in avanti; comandi tenuti in memoria per 120 ms, lo scatto interrompe l'attacco; anello di mira a terra; movimento più pronto che scivola lungo muri ed edifici.</p>
         <p>v0.14.0 «L'HUD Reliquia»: nuovo HUD in materiali veri per ogni era (cornici ricavate dalle carte Reliquia): medaglione del Campione con runa del Mago, Bussola con ondata, tempo ed era, Altare del Falò che pulsa «Sotto assedio», castoni per attacco e scatto/magia, binario dell'esperienza in basso; l'Apex entra con un avviso predatorio (squarci, corona di zanne, presagio d'era) e ha una barra in ossidiana con due tacche di fase. FPS ora tra le Opzioni, spento di base.</p>
         <p>v0.13.3 «Le Cornici Giuste»: sulle carte Reliquia il testo resta dentro il pannello scuro di ogni cornice (misurato era per era, lontano dal sigillo feudale) e si rimpicciolisce da solo solo se serve; categoria e rarità diventano targhette sull'illustrazione.</p>
       <p>v0.13.2 «Le Cento Carte»: le 21 illustrazioni dell'Età Feudale di Codex: tutte e 100 le carte ora hanno il loro quadro.</p>
@@ -2809,7 +2811,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     function dailySeed(){ var d=new Date(); function p(n){return ('0'+n).slice(-2);} return 'EOT-'+d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate()); }
 
     /* ---------- Audio procedurale (WebAudio) ---------- */
-    var SETTINGS = { musicVol: 70, sfxVol: 80, muteAll: false, quality: 'high', showFPS: false, dmgNumbers: true, dmgSize: 'normal', dmgVignette: true, shake: 'normal', enemyCap: 420, skipIntro: false };
+    var SETTINGS = { musicVol: 70, sfxVol: 80, muteAll: false, quality: 'high', showFPS: false, dmgNumbers: true, dmgSize: 'normal', dmgVignette: true, shake: 'normal', camLead: 'off', enemyCap: 420, skipIntro: false };
     var SETTINGS_DEFAULTS = JSON.parse(JSON.stringify(SETTINGS));
     try { var _sv = localStorage.getItem('eot-settings-v3'); if (_sv){ var _pj = JSON.parse(_sv); for (var _k in SETTINGS) if (_pj && _pj[_k] !== undefined) SETTINGS[_k] = _pj[_k]; } } catch(e){}
     function saveSettings(){ try { localStorage.setItem('eot-settings-v3', JSON.stringify(SETTINGS)); } catch(e){} }
@@ -6983,6 +6985,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var critCh = 0.12 + cardLvl('occhioLesto')*0.06 + (G.falcoT > 0 ? 0.25 : 0)
         + (G.weaponId === 'lamaOssidiana' ? 0.23 : 0);
       var crit = dmg >= 6 && Math.random() < critCh;
+      if (crit) G.critFlag = true;
       var applied = dmg * (crit ? 1.8 : 1);
       if (cat === 'fire' && mutActive('ash')) applied *= 0.3;
       if (en.type === 'shield' && cat === 'proj'){
@@ -7229,6 +7232,62 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       }
       return hitSet.length;
     }
+    /* v0.14.1: arco del fendente sul terreno (raggio e cono veri dell'arma), anello di mira, hitstop */
+    var slashT = 1, slashCache = {}, hitstopT = 0, hitstopCd = 0, frozenRendered = false;
+    var slashGroup = new THREE.Group(); slashGroup.visible = false; slashGroup.renderOrder = 3; scene.add(slashGroup);
+    var slashFillMat = new THREE.MeshBasicMaterial({ color: 0xffd9a0, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
+    var slashRimMat = new THREE.MeshBasicMaterial({ color: 0xfff1d6, transparent: true, opacity: 0, depthWrite: false, side: THREE.DoubleSide });
+    var slashFill = new THREE.Mesh(new THREE.BufferGeometry(), slashFillMat), slashRim = new THREE.Mesh(new THREE.BufferGeometry(), slashRimMat);
+    slashGroup.add(slashFill); slashGroup.add(slashRim);
+    function slashGeoms(w){ // settore: raggio w.range, mezzo-angolo acos(w.arc) — la stessa prova usata da doAttack
+      var key = w.range + ':' + w.arc;
+      if (!slashCache[key]){
+        var half = Math.acos(clamp(w.arc, -1, 1)), segs = Math.max(12, Math.round(half * 22));
+        var f = new THREE.RingGeometry(0.55, w.range, segs, 1, -half, half*2); f.rotateX(-Math.PI/2);
+        var r = new THREE.RingGeometry(w.range - 0.16, w.range, segs, 1, -half, half*2); r.rotateX(-Math.PI/2);
+        slashCache[key] = { fill: f, rim: r };
+      }
+      return slashCache[key];
+    }
+    function showSlash(w, d){
+      var gs = slashGeoms(w);
+      slashFill.geometry = gs.fill; slashRim.geometry = gs.rim;
+      var fire = w.cat === 'fire';
+      slashFillMat.color.setHex(fire ? 0xff8a3d : 0xffd9a0); slashRimMat.color.setHex(fire ? 0xffc27a : 0xfff1d6);
+      slashGroup.rotation.y = Math.atan2(-d.z, d.x); // il settore nasce lungo +X: lo giro sulla direzione di mira
+      slashT = 0; slashGroup.visible = true; updateSlash(0);
+    }
+    function updateSlash(dt){
+      if (!slashGroup.visible) return;
+      slashT += dt / 0.2;
+      if (slashT >= 1 || !G || !G.player){ slashGroup.visible = false; return; }
+      var p = G.player, e = 1 - slashT;
+      slashGroup.position.set(p.x, groundH(p.x, p.z) + 0.07, p.z);
+      slashGroup.scale.setScalar(0.9 + 0.1 * Math.min(1, slashT * 4));
+      slashFillMat.opacity = 0.26 * e; slashRimMat.opacity = 0.85 * e;
+    }
+    function hitstop(sec){ if (hitstopCd > 0) return; hitstopT = Math.max(hitstopT, sec); hitstopCd = 0.16; }
+    // anello di mira: discreto a terra, non illuminato (leggibile anche nella notte del Ciclo). Tre stili.
+    var aimRing = new THREE.Group(); aimRing.visible = false; scene.add(aimRing);
+    function aimMat(col, op){ return new THREE.MeshBasicMaterial({ color: col, transparent: true, opacity: op, depthWrite: false, depthTest: false, side: THREE.DoubleSide }); }
+    function flatRing(a, b, segs, t0, tl, mat){ var g = new THREE.RingGeometry(a, b, segs, 1, t0 || 0, tl || Math.PI*2); g.rotateX(-Math.PI/2); var m = new THREE.Mesh(g, mat); m.renderOrder = 20; return m; }
+    var aimShadow = flatRing(0.34, 0.66, 32, 0, 0, aimMat(0x000000, 0.42)); aimRing.add(aimShadow);
+    var aimMelee = new THREE.Group(), aimRanged = new THREE.Group(), aimMagic = new THREE.Group();
+    for (var _aq = 0; _aq < 4; _aq++) aimMelee.add(flatRing(0.40, 0.56, 8, _aq*Math.PI/2 + 0.32, Math.PI/2 - 0.64, aimMat(0xffd28a, 0.9))); // corona spezzata: corpo a corpo
+    aimRanged.add(flatRing(0.44, 0.52, 32, 0, 0, aimMat(0xf4ead6, 0.85))); aimRanged.add(flatRing(0, 0.09, 12, 0, 0, aimMat(0xf4ead6, 0.95))); // anello + punto: distanza
+    aimMagic.add(flatRing(0.44, 0.51, 32, 0, 0, aimMat(0x9cc4ff, 0.85))); aimMagic.add(flatRing(0.26, 0.31, 24, 0, 0, aimMat(0x9cc4ff, 0.7))); // doppio anello: magia
+    aimRing.add(aimMelee); aimRing.add(aimRanged); aimRing.add(aimMagic);
+    function updateAimRing(t){
+      var show = G && G.state === 'playing' && !G.slotOpen && !G.placing && !G.cine && G.phase === 'wave' && !touchMode && G.player && !G.player.dead && !window.__EOT_BOT;
+      aimRing.visible = !!show;
+      if (!show) return;
+      var w = weaponDef(), style = G.mage ? 'magic' : (w.kind === 'melee' ? 'melee' : 'ranged');
+      aimMelee.visible = style === 'melee'; aimRanged.visible = style === 'ranged'; aimMagic.visible = style === 'magic';
+      aimRing.position.set(aimX, groundH(aimX, aimZ) + 0.06, aimZ);
+      var pulse = attackHeld() ? 0.88 : 1;
+      aimRing.scale.setScalar(pulse);
+      aimMelee.rotation.y = t * 0.6;
+    }
     function doAttack(){
       var p = G.player, w = weaponDef(), d = aimDir();
       p.face = Math.atan2(d.x, d.z);
@@ -7236,7 +7295,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var dmg = weaponDmg(w);
       glog('attack', { weapon: G.weaponId, kind: w.kind, n: G.atkCount });
       if (w.kind === 'melee'){
-        var hits = 0;
+        var hits = 0, killsBefore = G.kills; G.critFlag = false;
+        p.lungeT = 0.085; p.lungeX = d.x; p.lungeZ = d.z; // slancio in avanti (~0,55 m)
+        showSlash(w, d);
         for (var i=0;i<enemies.length;i++){ var en = enemies[i];
           if (!en.active || en.dead) continue;
           var dx = en.x - p.x, dz = en.z - p.z, dd = Math.sqrt(dx*dx + dz*dz);
@@ -7247,6 +7308,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
             if (w.burn && en.active && !en.dead) en.burn = Math.max(en.burn, w.burn);
           }
         }
+        // micro hitstop (25–35 ms) sui colpi pesanti, critici o uccisioni multiple
+        var multiKill = G.kills - killsBefore >= 2, heavyHit = hits && (w.stun || dmg > 60 || w.cd >= 0.78);
+        if (hits && (G.critFlag || multiKill || heavyHit)) hitstop(multiKill || (G.critFlag && heavyHit) ? 0.035 : (G.critFlag ? 0.03 : 0.025));
         shockT = 0; shockMesh.position.set(p.x + d.x*1.6, groundH(p.x, p.z)+0.3, p.z + d.z*1.6);
         spawnParticles(p.x + d.x*2.6, groundH(p.x,p.z)+1, p.z + d.z*2.6, hits ? 9 : 4,
           w.cat === 'fire' ? 0xff7a2f : 0xffe1a8, 2.8, 0.32, 0.4, 0.9);
@@ -7554,9 +7618,11 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (G.falcoT > 0) G.falcoT -= dt;
       if (G.mage) G.mana = Math.min(G.manaMax, G.mana + (6.5 + (G.synergy.magie||0)*1.2) * dt);
       // ATTACCO SOLO MANUALE: senza click il campione non picchia mai a vuoto
-      if (G.phase === 'wave' && !p.dead && attackHeld() && G.atkCd <= 0){
+      if (G.bufAtk > 0) G.bufAtk -= dt;
+      if (G.phase === 'wave' && !p.dead && (attackHeld() || G.bufAtk > 0) && G.atkCd <= 0 && p.dashT <= 0){
         var w = weaponDef();
         G.atkCd = w.cd / (1 + cardLvl('fervore')*0.11 + cardLvl('tamburoGuerra')*0.1);
+        G.bufAtk = 0;
         doAttack();
       }
       // effetti ritardati: meteoriti e fulmini della Tempesta
@@ -8428,7 +8494,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     }
     function openSlot(){
       if (!G || G.phase !== 'pause' || G.state !== 'playing') return;
-      G.slotOpen = true;
+      G.slotOpen = true; clearHeldInput(); frozenRendered = false;
       document.getElementById('banner').classList.remove('on');
       var lvlOv = document.getElementById('lvlOv');
       lvlOv.classList.add('on');
@@ -9546,6 +9612,15 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
        ============================================================ */
     var keys = {};
     var mouseNX = 0, mouseNY = 0, mouseSeen = false;
+    // v0.14.1: azzera tasti e attacchi tenuti (Slot, pausa, finestra che perde il focus): niente input incastrati alla chiusura
+    function clearHeldInput(){
+      keys = {}; mouseAttack = false; touchAttack = false; padAttack = false;
+      if (G){ G.bufAtk = 0; G.bufDash = 0; G.bufCast = 0; G.moveX = 0; G.moveZ = 0; if (G.player){ G.player.vx = 0; G.player.vz = 0; } }
+    }
+    var INPUT_BUFFER = 0.12; // s: un comando premuto poco prima che sia pronto non va perso
+    function inputDash(){ if (!G || G.state !== 'playing' || G.slotOpen) return; if (!tryDash()) G.bufDash = INPUT_BUFFER; else G.bufDash = 0; }
+    function inputCast(){ if (!G || G.state !== 'playing' || G.slotOpen) return; if (!castSpell() && G.mage && G.spellCd > 0) G.bufCast = INPUT_BUFFER; else G.bufCast = 0; }
+    function inputAttackPress(){ if (G && G.state === 'playing' && !G.slotOpen) G.bufAtk = INPUT_BUFFER; }
     window.addEventListener('keydown', function(e){
       keys[e.code] = true;
       if (['Space','ArrowUp','ArrowDown','ArrowLeft','ArrowRight'].indexOf(e.code) >= 0) e.preventDefault();
@@ -9558,8 +9633,8 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       if (e.code === 'KeyB' && G && G.state === 'playing' && G.phase === 'pause' && G.hand.length && !G.placing) startPlacement(G.hand[0]);
       if (e.code === 'Enter' && G && G.placing) confirmPlacement();
       if (!e.repeat && G && G.state === 'playing' && !G.slotOpen){
-        if (e.code === 'Space' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') tryDash();
-        else if (e.code === 'KeyQ') castSpell();
+        if (e.code === 'Space' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') inputDash();
+        else if (e.code === 'KeyQ') inputCast();
         else if (e.code === 'KeyR') cycleSpell();
       }
       audioInit();
@@ -9571,7 +9646,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       mouseSeen = true;
     });
     window.addEventListener('wheel', function(e){
-      if (G && G.state === 'playing') G.camZoom = clamp(G.camZoom + (e.deltaY > 0 ? 0.09 : -0.09), 0.65, 1.6);
+      if (G && G.state === 'playing' && !G.slotOpen) G.camZoom = clamp(G.camZoom + (e.deltaY > 0 ? 0.09 : -0.09), 0.65, 1.6); // con la Slot aperta la rotella non tocca la camera
     }, { passive: true });
     var raycaster = new THREE.Raycaster();
     var aimPlane = new THREE.Plane(new THREE.Vector3(0, 1, 0), -1);
@@ -9604,9 +9679,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         knobEl.style.left = (35 + dx*32) + 'px'; knobEl.style.top = (35 + dy*32) + 'px';
       }
     }
-    document.getElementById('dashBtn').addEventListener('touchstart', function(e){ e.preventDefault(); touchMode = true; if (G && G.mage) castSpell(); else tryDash(); }, { passive: false });
+    document.getElementById('dashBtn').addEventListener('touchstart', function(e){ e.preventDefault(); touchMode = true; if (G && G.mage) inputCast(); else inputDash(); }, { passive: false });
     var atkBtnEl = document.getElementById('atkBtn');
-    atkBtnEl.addEventListener('touchstart', function(e){ e.preventDefault(); touchMode = true; touchAttack = true; audioInit(); }, { passive: false });
+    atkBtnEl.addEventListener('touchstart', function(e){ e.preventDefault(); touchMode = true; touchAttack = true; inputAttackPress(); audioInit(); }, { passive: false });
     atkBtnEl.addEventListener('touchend', function(e){ e.preventDefault(); touchAttack = false; }, { passive: false });
     atkBtnEl.addEventListener('touchcancel', function(){ touchAttack = false; });
     document.getElementById('spellHud').addEventListener('click', function(){ cycleSpell(); });
@@ -9623,11 +9698,11 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         else if (e.button === 0) confirmPlacement();
         return;
       }
-      if (e.button === 0) mouseAttack = true;              // click sinistro: attacco (tenuto = cadenza arma)
-      else if (e.button === 2){ if (G.mage) castSpell(); else tryDash(); } // destro: scatto o magia
+      if (e.button === 0){ mouseAttack = true; inputAttackPress(); } // click sinistro: attacco (tenuto = cadenza arma; buffer 120 ms)
+      else if (e.button === 2){ if (G.mage) inputCast(); else inputDash(); } // destro: scatto o magia
     });
     window.addEventListener('pointerup', function(e){ if (e.button === 0) mouseAttack = false; });
-    window.addEventListener('blur', function(){ mouseAttack = false; touchAttack = false; padAttack = false; });
+    window.addEventListener('blur', function(){ clearHeldInput(); });
     renderer.domElement.addEventListener('contextmenu', function(e){ e.preventDefault(); });
     // gamepad (opzionale): dentro un iframe senza permesso "gamepad" la chiamata
     // getGamepads() lancia un'eccezione — mai lasciarla rompere il loop.
@@ -9644,7 +9719,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         return [];
       }
     }
-    var padPrevBtn = { lt: false, y: false, a: false };
+    var padPrevBtn = { lt: false, y: false, a: false, rt: false };
     function pollGamepad(){
       var pads = safeGetGamepads();
       var gp = null;
@@ -9656,18 +9731,21 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var yb = !!(gp.buttons[3] && gp.buttons[3].pressed);               // Y: magia
       var ab = !!(gp.buttons[0] && gp.buttons[0].pressed);               // A: scatto alternativo
       if (G && G.state === 'playing' && !G.slotOpen){
-        if ((lt && !padPrevBtn.lt) || (ab && !padPrevBtn.a)) tryDash();
-        if (yb && !padPrevBtn.y) castSpell();
+        if ((lt && !padPrevBtn.lt) || (ab && !padPrevBtn.a)) inputDash();
+        if (yb && !padPrevBtn.y) inputCast();
+        if (padAttack && !padPrevBtn.rt) inputAttackPress();
       }
-      padPrevBtn = { lt: lt, y: yb, a: ab };
+      padPrevBtn = { lt: lt, y: yb, a: ab, rt: padAttack };
       return { mx: dz(gp.axes[0]||0), my: dz(gp.axes[1]||0), ax: dz(gp.axes[2]||0), ay: dz(gp.axes[3]||0) };
     }
 
     /* ---------- Giocatore ---------- */
     function tryDash(){
-      if (!G || G.state !== 'playing' || G.slotOpen) return;
+      if (!G || G.state !== 'playing' || G.slotOpen) return false;
       var p = G.player;
-      if (p.dead || p.dashCd > 0) return;
+      if (p.dead || p.dashCd > 0) return false;
+      // v0.14.1 dash-cancel: lo scatto interrompe subito fendente/tiro e slancio, per schivare all'ultimo
+      G.atkAnimT = 0; p.lungeT = 0; slashT = 1;
       var cdBase = 2.3 * (1 - Math.min(0.62, cardLvl('stivali')*0.12 + cardLvl('passoLeggero')*0.08
         + cardLvl('stalla')*0.1 + cardLvl('menteLucida')*0.1));
       p.dashCd = cdBase; p.dashMax = cdBase; p.dashT = 0.19;
@@ -9678,6 +9756,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       glog('dash', { n: G.dashCount });
       sfx('dash');
       spawnParticles(p.x, groundH(p.x, p.z)+0.5, p.z, 12, 0xc9b8ff, 2.2, 0.35, -1, 0.6);
+      return true;
     }
     function updatePlayer(dt){
       var p = G.player;
@@ -9726,17 +9805,35 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       G.moveX = mx; G.moveZ = mz;
       var spd = 9 * (1 + cardLvl('stivali')*0.08 + cardLvl('passoLeggero')*0.06 + (G.auraT > 0 ? 0.12 : 0)) * (p.dashT > 0 ? 3.1 : 1);
       if (p.dashT > 0) spawnParticles(p.x, groundH(p.x,p.z)+0.55, p.z, 2, 0xc9b8ff, 0.7, 0.32, 0.2, 0.5); // scia dello scatto
+      // buffer d'ingresso: scatto premuto poco prima della ricarica
+      if (G.bufDash > 0){ G.bufDash -= dt; if (p.dashCd <= 0 && tryDash()) G.bufDash = 0; }
+      if (G.bufCast > 0){ G.bufCast -= dt; if (G.spellCd <= 0){ G.bufCast = 0; castSpell(); } }
+      // v0.14.1 movimento: micro-rampa di ~50 ms (scatto istantaneo), poi scivolamento pulito su muri ed edifici
+      if (p.vx === undefined){ p.vx = 0; p.vz = 0; }
+      if (ml > 0.05){ p.dashDirX = mx; p.dashDirZ = mz; }
+      if (p.dashT > 0 && p.dashDirX !== undefined){
+        if (ml > 0.05){ p.vx = mx * spd; p.vz = mz * spd; } // scatto: velocità piena subito, come prima
+        else { p.vx = p.dashDirX * spd; p.vz = p.dashDirZ * spd; }
+      } else {
+        var tvx = mx * spd, tvz = mz * spd, vl = Math.sqrt(p.vx*p.vx + p.vz*p.vz);
+        if (vl > spd * 1.001){ p.vx *= spd/vl; p.vz *= spd/vl; } // fine scatto: niente scivolata lunga
+        var acc = spd * dt / (ml > 0.05 ? 0.05 : 0.04), dvx = tvx - p.vx, dvz = tvz - p.vz, dvl = Math.sqrt(dvx*dvx + dvz*dvz);
+        if (dvl <= acc || dvl < 1e-4){ p.vx = tvx; p.vz = tvz; } else { p.vx += dvx/dvl*acc; p.vz += dvz/dvl*acc; }
+      }
       var _ox = p.x, _oz = p.z;
-      if (ml > 0.05){
-        p.dashDirX = mx; p.dashDirZ = mz;
-        p.x += mx * spd * dt; p.z += mz * spd * dt;
-      } else if (p.dashT > 0 && p.dashDirX !== undefined){
-        p.x += p.dashDirX * spd * dt; p.z += p.dashDirZ * spd * dt;
+      p.x += p.vx * dt; p.z += p.vz * dt;
+      if (p.lungeT > 0 && p.dashT <= 0){ // slancio del fendente: breve passo in avanti
+        var lk = Math.min(dt, p.lungeT); p.lungeT -= dt;
+        p.x += p.lungeX * 6.5 * lk; p.z += p.lungeZ * 6.5 * lk;
       }
       if (solids.length){ // a piccoli passi: anche lo scatto si ferma o scivola sul muro
-        var mvx = p.x - _ox, mvz = p.z - _oz, nst = Math.max(1, Math.ceil(Math.sqrt(mvx*mvx + mvz*mvz) / 0.3));
+        var mvx = p.x - _ox, mvz = p.z - _oz, nst = Math.max(1, Math.ceil(Math.sqrt(mvx*mvx + mvz*mvz) / 0.3)), bumped = false;
         p.x = _ox; p.z = _oz;
-        for (var st = 0; st < nst; st++){ p.x += mvx/nst; p.z += mvz/nst; pushOut(p, 0.45, 'hero'); }
+        for (var st = 0; st < nst; st++){ p.x += mvx/nst; p.z += mvz/nst; if (pushOut(p, 0.45, 'hero').o) bumped = true; }
+        if (bumped && dt > 0 && p.dashT <= 0){ // la velocità resta solo lungo il muro: niente spinta accumulata contro la parete
+          var rvx = (p.x - _ox)/dt, rvz = (p.z - _oz)/dt, rvl = Math.sqrt(rvx*rvx + rvz*rvz), cvl = Math.sqrt(p.vx*p.vx + p.vz*p.vz);
+          if (rvl < cvl){ p.vx = rvx; p.vz = rvz; }
+        }
       }
       var rr3 = Math.sqrt(p.x*p.x + p.z*p.z);
       if (rr3 > ARENA_R){ p.x *= ARENA_R/rr3; p.z *= ARENA_R/rr3; }
@@ -9757,8 +9854,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var heroYawMax = (heroAimLock ? 24 : 13) * dt;
       p.bodyYaw += Math.max(-heroYawMax, Math.min(heroYawMax, heroYawDiff));
       hero.rotation.y = p.bodyYaw;
-      G.heroGroundSpeed = ml > 0.05 ? spd * ml : 0; // velocità reale sul terreno, per il ritmo del passo
-      animateHumanoid(hero, performance.now()/1000, ml > 0.05 ? spd*0.55 : 0, false);
+      var gsp = Math.sqrt(p.vx*p.vx + p.vz*p.vz);
+      G.heroGroundSpeed = gsp > 0.4 ? gsp : 0; // velocità reale sul terreno, per il ritmo del passo
+      animateHumanoid(hero, performance.now()/1000, gsp > 0.4 ? gsp*0.55 : 0, false);
       // animazioni: fendente/tiro sincronizzati col click, gesto magico, inclinazione in scatto
       var hu = hero.userData;
       if (G.castAnimT > 0){
@@ -9792,6 +9890,9 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     var camPos = new THREE.Vector3(0, 30, 26);
     var menuCamA = 0.35, camDive = null; // orbita menù + discesa intro/menù -> partita
     var introActive = false, introT = 0, introFired = {}, introLastNow = 0;
+    var camFocus = new THREE.Vector3(), camFocusOk = false, camLead = { x: 0, z: 0 }, camBlend = null, camBlendPrev = new THREE.Vector3();
+    var _rmCam = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+    function reducedMotionCam(){ return !!(_rmCam && _rmCam.matches); }
     function updateCamera(dt, t){
       var p = G.player;
       if (G.state === 'intro'){ introCamera(); return; }
@@ -9810,30 +9911,56 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         camera.position.set(Math.sin(cAng)*cRad, cH, Math.cos(cAng)*cRad);
         camera.lookAt(lerp(0, p.x, ct*0.55), 1.6, lerp(0, p.z, ct*0.55));
         sun.position.set(30, 46, 18); sun.target.position.set(0, 0, 0);
+        camBlendPrev.copy(camera.position);
+        camBlend = { t: 0, from: null }; // all'uscita dalla cinematica si rientra con una dissolvenza di posizione
         return;
       }
-      var lookX = p.x, lookZ = p.z;
-      if (!p.dead){ lookX = p.x + (aimX - p.x)*0.22; lookZ = p.z + (aimZ - p.z)*0.22; }
-      var dist = 25 * G.camZoom, hgt = 21 * G.camZoom;
-      camPos.set(lookX, groundH(lookX, lookZ) + hgt, lookZ + dist);
+      // v0.14.1 CAMERA SOLIDA: niente più spostamento verso aimX/aimZ (il raycaster della mira dipende dalla camera:
+      // muovere la camera verso la mira creava un anello di retroazione, la visuale "trascinata" dal mouse).
+      // Un solo punto di fuoco interpolato: la camera ci sta sopra con un offset fisso e guarda esattamente lì,
+      // quindi orientamento costante, mai inclinazioni o oscillazioni muovendo il mouse.
+      // «Anticipo mira camera» (Opzioni, spento di base) usa SOLO la posizione del mouse normalizzata sullo schermo.
+      var leadTX = 0, leadTZ = 0;
+      if (G.state !== 'playing'){ leadTX = camLead.x; leadTZ = camLead.z; } // in pausa la visuale resta dov'è
+      else if (SETTINGS.camLead === 'light' && !p.dead && mouseSeen && !touchMode){
+        leadTX = clamp(mouseNX, -1, 1) * 1.8; leadTZ = -clamp(mouseNY, -1, 1) * 1.8; // schermo in alto = verso nord (-z)
+        var leadL = Math.sqrt(leadTX*leadTX + leadTZ*leadTZ); if (leadL > 1.8){ leadTX *= 1.8/leadL; leadTZ *= 1.8/leadL; }
+      }
+      var kRate = reducedMotionCam() ? 13 : 5.5, kk = 1 - Math.exp(-dt * kRate);
+      camLead.x += (leadTX - camLead.x) * (1 - Math.exp(-dt * 4));
+      camLead.z += (leadTZ - camLead.z) * (1 - Math.exp(-dt * 4));
+      if (G.camZoomS === undefined) G.camZoomS = G.camZoom;
+      G.camZoomS += (G.camZoom - G.camZoomS) * (1 - Math.exp(-dt * 9));
+      var fx = p.x + camLead.x, fz = p.z + camLead.z, fy = groundH(p.x, p.z) + 0.8;
+      if (!camFocusOk){ camFocus.set(fx, fy, fz); camFocusOk = true; }
+      var dist = 25 * G.camZoomS, hgt = 21 * G.camZoomS;
       if (camDive){ // la camera scende nel villaggio quando premi Gioca
+        camFocus.set(fx, fy, fz);
+        camPos.set(fx, fy - 0.8 + hgt, fz + dist);
         camDive.t += dt / 1.5;
         var df = clamp(camDive.t, 0, 1); df = df*df*(3 - 2*df);
         camera.position.lerpVectors(camDive.from, camPos, df);
-        camera.lookAt(lerp(0, lookX, df), lerp(1.9, groundH(lookX, lookZ) + 0.8, df), lerp(0, lookZ, df));
+        camera.lookAt(lerp(0, fx, df), lerp(1.9, fy, df), lerp(0, fz, df));
         if (camDive.t >= 1) camDive = null;
         sun.position.set(p.x + 30, 46, p.z + 18); sun.target.position.set(p.x, 0, p.z);
         return;
       }
-      var k = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 0.2 : 0.085;
-      camera.position.lerp(camPos, k);
-      if (G.shake > 0){
+      camFocus.x += (fx - camFocus.x) * kk; camFocus.y += (fy - camFocus.y) * kk; camFocus.z += (fz - camFocus.z) * kk;
+      camera.position.set(camFocus.x, camFocus.y - 0.8 + hgt, camFocus.z + dist);
+      if (camBlend){ // rientro morbido dopo la cinematica d'era (0,9 s)
+        if (!camBlend.from) camBlend.from = camBlendPrev.clone();
+        camBlend.t += dt / 0.9;
+        var bf = clamp(camBlend.t, 0, 1); bf = bf*bf*(3 - 2*bf);
+        camera.position.lerpVectors(camBlend.from, camera.position.clone(), bf);
+        if (camBlend.t >= 1) camBlend = null;
+      }
+      camera.lookAt(camFocus.x, camFocus.y, camFocus.z);
+      if (G.shake > 0){ // scossa: solo traslazione, dopo l'orientamento (la visuale non si inclina)
         G.shake -= dt;
         var _sm = SETTINGS.shake === 'off' ? 0 : SETTINGS.shake === 'light' ? 0.45 : 1;
         camera.position.x += rr(-1,1) * G.shake * 0.5 * _sm;
         camera.position.y += rr(-1,1) * G.shake * 0.35 * _sm;
       }
-      camera.lookAt(lookX, groundH(lookX, lookZ) + 0.8, lookZ);
       sun.position.set(p.x + 30, 46, p.z + 18);
       sun.target.position.set(p.x, 0, p.z);
     }
@@ -10102,7 +10229,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
     }
     function pauseGame(){
       if (G.state !== 'playing') return;
-      G.state = 'paused'; musicDuck = true; applyAudioGains();
+      G.state = 'paused'; musicDuck = true; applyAudioGains(); clearHeldInput();
       document.getElementById('pauseStats').textContent = 'Tempo ' + fmtTime(G.time) + ' · Era ' + ERAS[G.era].short + ' · Uccisioni ' + G.kills + ' · Carte ' + G.cardsChosen + ' · ' + (G.ciclo ? 'Notte ' : 'Ondata ') + G.wave + '/12 · Seed ' + G.seed;
       document.getElementById('pauseOv').classList.add('on');
     }
@@ -11068,6 +11195,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       document.getElementById('optDmgSize').value = SETTINGS.dmgSize;
       setToggle(document.getElementById('optVig'), SETTINGS.dmgVignette);
       document.getElementById('optShake').value = SETTINGS.shake;
+      document.getElementById('optCamLead').value = SETTINGS.camLead === 'light' ? 'light' : 'off';
       document.getElementById('optCap').value = SETTINGS.enemyCap;
       document.getElementById('optCapVal').textContent = SETTINGS.enemyCap;
       setToggle(document.getElementById('optSkipIntro'), SETTINGS.skipIntro);
@@ -11085,6 +11213,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       document.getElementById('optDmgSize').addEventListener('change', function(){ SETTINGS.dmgSize = this.value; saveSettings(); uiSound('confirm'); });
       document.getElementById('optVig').addEventListener('click', function(){ SETTINGS.dmgVignette = !SETTINGS.dmgVignette; saveSettings(); syncOptionsUI(); uiSound('hover'); });
       document.getElementById('optShake').addEventListener('change', function(){ SETTINGS.shake = this.value; saveSettings(); uiSound('confirm'); });
+      document.getElementById('optCamLead').addEventListener('change', function(){ SETTINGS.camLead = this.value === 'light' ? 'light' : 'off'; saveSettings(); uiSound('confirm'); });
       document.getElementById('optCap').addEventListener('input', function(){ SETTINGS.enemyCap = parseInt(this.value, 10); document.getElementById('optCapVal').textContent = this.value; if (G && !G.endless){ G.capMax = SETTINGS.enemyCap; if (G.cap > G.capMax) G.cap = G.capMax; } saveSettings(); });
       document.getElementById('optResetBtn').addEventListener('click', function(){
         for (var k in SETTINGS_DEFAULTS) SETTINGS[k] = SETTINGS_DEFAULTS[k];
@@ -11271,6 +11400,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       camera.aspect = window.innerWidth/window.innerHeight;
       camera.updateProjectionMatrix();
       renderer.setSize(window.innerWidth, window.innerHeight);
+      frozenRendered = false;
     });
 
     /* ---------- Loop principale ---------- */
@@ -11288,7 +11418,15 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       var dt = Math.min(0.05, (now - lastNow)/1000); lastNow = now;
       var t = now/1000;
       try {
-        if (G.state === 'playing'){
+        var frozen = G.state === 'playing' && G.slotOpen; // v0.14.1: Slot aperta = scena del tutto immobile
+        if (hitstopCd > 0) hitstopCd -= dt;
+        var stopped = false;
+        if (G.state === 'playing' && !frozen && hitstopT > 0){ hitstopT -= dt; stopped = true; } // micro hitstop: logica ferma, render vivo
+        if (frozen){
+          updateHUD(dt);
+        } else if (G.state === 'playing' && stopped){
+          updateHUD(dt);
+        } else if (G.state === 'playing'){
           updateEraCinematic(dt);
           var dtG = dt * (G.cine ? G.timeScale : 1);
           G.time += dtG;
@@ -11331,7 +11469,10 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
           }
         }
         audioTick(dt); // musica e audio restano vivi anche nel menù
-        if (G.state !== 'menu'){ // effetti e render 3D: spenti dietro la key art del menù
+        if (frozen){ // un solo render della scena ferma (anello di mira nascosto), poi più niente finché la Slot è aperta
+          if (!frozenRendered){ updateAimRing(t); slashGroup.visible = false; renderer.render(scene, camera); frozenRendered = true; }
+        } else if (G.state !== 'menu'){ // effetti e render 3D: spenti dietro la key art del menù
+        frozenRendered = false;
         fireFlames(dt, t);
         updateParticles(dt);
         updateDmgFeedback(dt, t);
@@ -11344,6 +11485,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         renderGems(t);
         renderProjs();
         updateCamera(dt, t);
+        updateSlash(stopped ? 0 : dt); updateAimRing(t);
         cicloLightTick(dt);
         if (!(introActive && PAINT_ACTIVE)) renderer.render(scene, camera); // durante l'intro dipinta la scena 3D non serve: si risparmia la scheda video
         }
@@ -11391,10 +11533,11 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
         spellCd: Math.round(G.spellCd*100)/100, attackHeld: attackHeld(), shieldHp: Math.round(G.shieldHp) }; },
       setAttack: function(on){ mouseAttack = !!on; },
       /* robot di collaudo (tools/playtest-bot.mjs): logica di gioco accelerata, senza render */
-      sim: function(steps, dt){
+      sim: function(steps, dt, aid){ // aid (robot con aiuti): il cuore viene riempito a ogni passo, il danno si misura con heartDmgTotal
         dt = dt || 1/30; var worst = 0, t0 = performance.now();
         for (var k = 0; k < (steps || 1); k++){
-          if (!G || G.state !== 'playing') break;
+          if (!G || G.state !== 'playing' || G.slotOpen) break; // Slot aperta: simulazione congelata
+          if (aid) G.heart = Math.max(G.heart, G.heartMax || 500);
           var a = performance.now();
           updateEraCinematic(dt);
           var dtG = dt * (G.cine ? G.timeScale : 1);
@@ -11456,7 +11599,7 @@ body.carte-pietra #lvlPanel .card-choose .go{ color:#6a2a06; text-shadow:0 1px 0
       closeOptions: function(){ closeOptions(); },
       selectMenu: function(i){ selectMenu(i, true); },
       menuSel: function(){ return menuSel; },
-      version: 'v0.14.0',
+      version: 'v0.14.1',
       models: function(){
         var byModel = {};
         Q.entries.forEach(function(e){ if (e.en) byModel[e.model] = (byModel[e.model]||0)+1; });
