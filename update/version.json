@@ -1,12 +1,12 @@
 {
-  "version": "0.14.1",
+  "version": "0.15.0",
   "released": "2026-12-14",
-  "notes": "Giocabilità e Camera Solida: camera ferma sul Campione (opzione Anticipo mira camera, spenta di base); scena del tutto ferma con la Slot aperta, rotella compresa, niente tasti incastrati; arco del fendente col raggio vero dell'arma, micro-pausa sui colpi pesanti, slancio; comandi in memoria 120 ms e scatto che interrompe l'attacco; anello di mira a terra; movimento più pronto che scivola lungo muri ed edifici.",
+  "notes": "I Signori dell'Orda e le Forgiature: Apex a 3 fasi con attacchi telegrafati a terra da schivare con lo scatto, furia a 66% e 33%, rallentatore e Forziere Reliquia alla morte (Scintille + carta Rara o migliore garantita); 8 Forgiature tra carte del mazzo con effetti in 3D, etichetta FORGIA nella Slot e sezione nel Codex.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "49db335e99d875219ed0c8decee7124f834db568893fa4e618292dcc9788b7eb",
-      "size": 24133412
+      "sha256": "8bb1bbccfba3a3713d605bb4289ccbaa647e80ba1c2ec2a9e1e3531babf5e150",
+      "size": 24177306
     }
   }
 }
