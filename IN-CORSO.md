@@ -17,6 +17,7 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Claude | **v0.14.1 «Giocabilità e Camera Solida»** (playtest Nicholas): camera ancorata al Campione + opzione «Anticipo mira camera», congelamento vero con Slot aperta, fendente visibile, hitstop, input buffer, dash-cancel, anello di mira, movimento reattivo; CLAUDE.md stato attuale | `src/index.html`: camera, input, player, combattimento, Opzioni; `CLAUDE.md` | 14/12 12:55 | release dopo verifica + robot |
+| Bubu | **Sito ufficiale v0.14.1 «Giocabilità e Camera Solida»** (ok Nicholas 14/12): gioco incorporato payload live hash manifest, devlog 4 lingue | Spazio Muse `era-of-teeth-sito-ufficiale` (src/index.html NON toccato) | 14/12 13:27 | link pubblico NON ripubblicato senza ok separato |
 
 
 ## In attesa / da decidere
