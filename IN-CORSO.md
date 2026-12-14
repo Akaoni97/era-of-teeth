@@ -18,7 +18,6 @@
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
-| Claude | **v0.17.2 anelli del Totem in tono col dipinto** (feedback Nicholas 14/12: «fuori tono»): gli anelli diventano brace dentro le fasce scolpite del Totem dipinto, niente più linee gialle sovrapposte | `src/index.html`: CSS `.ts-rings` e `buildTotemScene` | 14/12 17:15 | release dopo verifica + robot |
 
 ## In attesa / da decidere
 
@@ -53,6 +52,8 @@
 
 
 ## Finito di recente
+
+- **Claude — v0.17.2 «Brace nel Totem» pubblicata 14/12** (live verificato: manifest 0.17.2, sha256 dd7e00bf…cefa5, 24.777.408 byte). Feedback Nicholas «anelli fuori tono»: le 12 linee dorate larghe con alone sono diventate brace dentro le fasce scolpite del dipinto (centri misurati sul quadro 24,07–56,13%, larghezza che segue la rastremazione, nucleo arancio e bordi rosso scuro, ombreggiatura cilindrica, alone tenue, respiro lento disattivato con «riduci movimento»); sigilli Patti spostati a 58,7% per non coprire la fascia più bassa. Robot classica 12/12 e Ciclo 12/12, 0 errori. MANUAL TEST REQUIRED: giudizio di Nicholas sul tono.
 
 - **Claude — v0.17.1 «Il Santuario Dipinto» pubblicata 14/12** (live verificato: manifest 0.17.1, sha256 0364d43d…bf2c, 24.776.050 byte = 23,63 MiB). Pannello Totem = scena Codex 007 a tutto schermo con coordinate della sezione 3: badge Anelli con stemma, banner bronzo, targa Zanne con castone; 12 anelli d'ambra dal basso (`screen`), sigilli Patti alla base; 4 Trofei (256 px) nelle nicchie con ombra di contatto, maschera, bagliore del falò, targa incisa, stato «Non domato» a bassorilievo + tooltip; plancia Reliquia con 4 Origini sui materiali HUD delle ere e castoni con icone, 6 sigilli Patto con regola sotto, Indietro e Gioca ▸ forgiato. Verificato: screenshot 1920×1080 e 1366×768 con 0/2/4 Trofei, 0/5/12 anelli, Origini bloccate/attive, Patto attivo, zero scroll e zero testi tagliati; acquisto Origine, scelta Patto, Gioca e Indietro da clic veri; robot classica 12/12 e Ciclo 12/12, 0 errori. MANUAL TEST REQUIRED: prima impressione di Nicholas, Trofei che sembrano davvero incassati, finestre non 16:9.
 
