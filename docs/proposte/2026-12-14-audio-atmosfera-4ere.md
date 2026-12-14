@@ -80,3 +80,7 @@ Dentro audit peso (tetto duro 26 MiB, target ≤18 dopo Payload snello): **audio
 ## Cosa serve da Nicholas
 
 Ok su: direzione (firme per era + telegrafi sonori), ordine dei passi (mix prima degli asset), tetto peso 0,35 MiB, eventuali sample nuovi (archibugio/balestra/campana/coro) prima di cercarli/scaricarli.
+
+## Esito v0.18.1 (Claude, 14/12)
+
+Passi 1–6 in sintesi WebAudio, **0 sample nuovi** (delta audio nel payload ≈ 0 byte di asset, solo codice). Archibugio, balestra, campana del castello e coro del Patto sono sintetizzati o derivati da `bell-01`/`fire-weapon-01`: se a orecchio suonano finti, il passo successivo è cercare sample CC0 con l'ok di Nicholas. Il battito parte sotto il 30% del Campione **o** del cuore del villaggio. Verifica a orecchio (test era a occhi chiusi, schivata guidata dal suono): MANUAL TEST REQUIRED.

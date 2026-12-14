@@ -61,3 +61,7 @@ Nessun cambio a ondate 4–12, bilanciamento robot invariato fuori dai primi 3 m
 ## Cosa cambia per il giocatore / perché meglio
 
 Lo sconosciuto capisce il gesto in 10 secondi, il gancio Horde DNA entro 2 minuti e il Boss entro 3 — senza leggere niente. È la differenza tra "altro survivors" e "l'orda impara": il nostro unico vero differenziatore, finalmente in vetrina subito.
+
+## Esito v0.18.1 (Claude, 14/12)
+
+Fatti i passi 1–4 (il 5, menù semplificato alla prima apertura, resta fuori). Differenze: la prima Slot preferisce la **Trappola** (il Muro si traccia in due clic e il fantasma pre-agganciato vale solo per gli edifici a un punto); nella prima partita niente eventi ai margini prima dell'ondata 5, per non sovrapporli a gesto, scelta e Apex; il presagio sceglie il tratto con la stessa logica della mutazione vera (fuoco → Pelle di Cenere, proiettili → Formazione Larga, lontano → Fossori, altrimenti Corazza di Ferro). L'annuncio in 3 battiti vale per tutti, non solo per la prima partita. Da verificare: test sconosciuto con 3 persone.
