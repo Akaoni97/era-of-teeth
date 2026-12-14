@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.16.0 «Il Totem della Tribù»** (brief approvato da Nicholas): asset PR #14/#15 (overlay rarità, sigilli Contromossa e Forgiata, 4 Trofei Apex) + meta-progressione Zanne Trofeo, 3 Origini, Trofei 3D e Totem attorno al Falò, 5 Patti di Sfida | `src/index.html`: carte/Slot/Codex, menù, Opzioni, villaggio, fine run, HUD | 14/12 14:25 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
