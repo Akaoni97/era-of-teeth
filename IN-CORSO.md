@@ -76,6 +76,7 @@
 | Codex | Serie completa Forgiata, Horde DNA 2.0 e trofei Apex | [PR #15](https://github.com/Akaoni97/era-of-teeth/pull/15) · Tre prove approvate da Nicholas, Corazza di Ferro e gli altri tre trofei consegnati con tavola e registro. |
 | Codex | Serie completa icone Origini, Eventi e Meteo | Tre prove approvate da Nicholas e tre icone aggiuntive, con WebP trasparenti e tavola a 128 e 40 px, sul branch `codex/icone-origini-eventi`. |
 | Codex | Villaggio pittorico: tre materiali pilota Pietra | Pelli cucite, palizzata e muro a secco, con tavola 2×2 e registro sul branch `codex/materiali-villaggio-pietra`. In attesa dell’approvazione di Nicholas. |
+| Codex | Villaggio pittorico: materiali Bronzo, Ferro e Feudale | Nove WebP ripetibili con tre tavole 2×2 e registro sul branch `codex/materiali-villaggio-3ere`. In attesa dell’approvazione di Nicholas. |
 | Codex | Serie Feudale completa: 21 illustrazioni | [PR #13](https://github.com/Akaoni97/era-of-teeth/pull/13) · Tre prove approvate e 18 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Bubu | **Brief Campione unico Quaternius in repo** (ok Nicholas 13/12): proposta approvata in `docs/proposte/`, catalogo Sketchfab aggiornato sezione personaggi ere | In repo 13/12 per controllo Claude/OpenBot; prove visive prima integrazione · src/index.html non toccato |
