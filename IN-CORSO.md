@@ -16,7 +16,6 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
-| Codex | Natura pittorica: quattro texture della mappa | `assets/textures`: corteccia, chioma, roccia e ciuffo, anteprime e registro | 14/12/2026 | Branch `codex/natura-pittorica` |
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
 | Claude | **v0.18.2 «English & Italiano»** (bug trovato da Nicholas sull'.exe: con English solo l'intro era in inglese): localizzazione completa IT + EN con `SETTINGS.lang`, `tr()` e `applyLanguage()`, bandiere solo IT/EN, selettore Lingua in Opzioni | `src/index.html` (tutti i testi visibili), `content/*.json` | 14/12 19:52 | release dopo verifica + robot |
@@ -76,6 +75,7 @@
 | Claude | **Release v0.13.1 «Le Reliquie del Ferro»**: cornici Reliquia di Codex verificate e corrette (alone di focus e bagliore contromossa sulla cornice), 26 illustrazioni del Ferro nel gioco (79/100), andatura delle bestie dalla velocità vera (fermo/passo/corsa, zampe a ritmo, curve morbide), nuovo suono dei colpi sintetizzato. Nuovo **robot di collaudo** `tools/playtest-bot.mjs` (`npm run playtest`): run classica + Ciclo intere senza errori né blocchi | Pubblicata 13/12, verificata live. **MANUAL TEST REQUIRED**: suono dei colpi, movimento delle bestie |
 | Codex | Serie completa Forgiata, Horde DNA 2.0 e trofei Apex | [PR #15](https://github.com/Akaoni97/era-of-teeth/pull/15) · Tre prove approvate da Nicholas, Corazza di Ferro e gli altri tre trofei consegnati con tavola e registro. |
 | Codex | Serie completa icone Origini, Eventi e Meteo | Tre prove approvate da Nicholas e tre icone aggiuntive, con WebP trasparenti e tavola a 128 e 40 px, sul branch `codex/icone-origini-eventi`. |
+| Codex | Natura pittorica: quattro texture della mappa | Corteccia, chioma, granito e ciuffo con alpha, due tavole di verifica e registro sul branch `codex/natura-pittorica`. In attesa dell’approvazione di Nicholas. |
 | Codex | Villaggio pittorico: tre materiali pilota Pietra | Pelli cucite, palizzata e muro a secco, con tavola 2×2 e registro sul branch `codex/materiali-villaggio-pietra`. In attesa dell’approvazione di Nicholas. |
 | Codex | Serie Feudale completa: 21 illustrazioni | [PR #13](https://github.com/Akaoni97/era-of-teeth/pull/13) · Tre prove approvate e 18 carte aggiuntive, con archivio, copie da gioco e anteprima. |
 | Codex | Età del Ferro, 26 illustrazioni | [PR #10](https://github.com/Akaoni97/era-of-teeth/pull/10) · Tre prove approvate e 23 carte aggiuntive, con archivio, copie da gioco e anteprima. |
