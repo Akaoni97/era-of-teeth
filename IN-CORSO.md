@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Bubu | Piano tecnico «Payload snello» (musica esterna/cache, gzip update, target <18–20 MiB) | docs/proposte/2026-12-14-payload-snello-audio.md + IN-CORSO.md | 14/12 | Specifica per Claude prima Campione 4 ere v0.18.0; src/index.html non toccato (Claude v0.16.0) |
 | Bubu | Registrazione giudizio Nicholas v0.14.1 (test camera/gioco) | IN-CORSO.md | 14/12 | Solo nota per Claude/OpenBot, src/index.html non toccato |
 | Bubu | Sito ufficiale v0.15.0 «I Signori dell'Orda e le Forgiature» | spazio era-of-teeth-sito-ufficiale + IN-CORSO.md | 14/12 | Incorporato payload live + devlog 4 lingue; link pubblico NON ripubblicato senza ok Nicholas; src/index.html non toccato |
 
