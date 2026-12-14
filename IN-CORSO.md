@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 006: overlay rarità e sigillo Contromossa | assets/frames, assets/ASSETS.md | 14/12/2026 | Prove Slot e Codex sul branch codex/reliquia-rarita-sigillo |
 | Claude | **v0.14.1 «Giocabilità e Camera Solida»** (playtest Nicholas): camera ancorata al Campione + opzione «Anticipo mira camera», congelamento vero con Slot aperta, fendente visibile, hitstop, input buffer, dash-cancel, anello di mira, movimento reattivo; CLAUDE.md stato attuale | `src/index.html`: camera, input, player, combattimento, Opzioni; `CLAUDE.md` | 14/12 12:55 | release dopo verifica + robot |
 | Bubu | **Audit budget peso payload** v0.14.0: ripartizione MB e piano tetto per Campione 4 ere + edifici Sketchfab | `docs/proposte/2026-12-14-budget-peso-payload.md` (sola lettura di `src/index.html`) | 14/12 | src/index.html non toccato |
 | Bubu | **Sito ufficiale v0.14.0**: gioco incorporato payload live, testi/devlog v0.12–v0.14 in 4 lingue | spazio Muse `era-of-teeth-sito-ufficiale` (src/index.html NON toccato) | 14/12 | link pubblico NON ripubblicato senza ok Nicholas |
