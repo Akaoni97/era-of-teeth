@@ -96,7 +96,7 @@ async function playRun(modo) {
         const rr = Math.hypot(p.x, p.z); if (rr > 20){ mx = -p.x/rr; mz = -p.z/rr; }
         __EOT.botMove(mx, mz);
         const before = G.heartDmgTotal || 0;
-        const out = __EOT.sim(step, dt);
+        const out = __EOT.sim(step, dt, !mortale);
         out.lost = (G.heartDmgTotal || 0) - before; if (!mortale) G.heart = G.heartMax || 500;
         return out;
       }, [MORTALE, STEP, DT]);
@@ -116,6 +116,8 @@ async function playRun(modo) {
           __EOT.chooseOffer(i);
         });
         await page.waitForTimeout(150);
+        // v0.14.1: con la Slot aperta la simulazione è congelata; se nessuna carta è stata scelta la si chiude
+        if (await page.evaluate(() => __EOT.G().slotOpen)) await page.keyboard.press('Escape');
         // costruisce quello che ha in mano (muri compresi: tratto tangente al villaggio)
         await page.evaluate(() => {
           const G = __EOT.G(); let tries = 0;
@@ -133,7 +135,7 @@ async function playRun(modo) {
     }
     const r = await page.evaluate(([mortale, n, dt]) => { // fuori dall'ondata (pausa, giorno, tramonto) valgono gli stessi aiuti
       const G = __EOT.G(); if (!mortale) G.heart = 1e6;
-      const before = G.heartDmgTotal || 0, out = __EOT.sim(n, dt);
+      const before = G.heartDmgTotal || 0, out = __EOT.sim(n, dt, !mortale);
       out.lost = (G.heartDmgTotal || 0) - before; if (!mortale && G.state === 'playing') G.heart = G.heartMax || 500;
       return out;
     }, [MORTALE, STEP, DT]);

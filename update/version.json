@@ -1,12 +1,12 @@
 {
-  "version": "0.14.0",
-  "released": "2026-12-13",
-  "notes": "L'HUD Reliquia: nuovo HUD in materiali veri per ogni era (medaglione del Campione, Bussola, Altare del Falò che pulsa Sotto assedio, castoni attacco/scatto-magia, binario dell'esperienza); avviso predatorio all'arrivo dell'Apex e barra in ossidiana con tacche di fase; FPS ora nelle Opzioni, spento di base.",
+  "version": "0.15.0",
+  "released": "2026-12-14",
+  "notes": "I Signori dell'Orda e le Forgiature: Apex a 3 fasi con attacchi telegrafati a terra da schivare con lo scatto, furia a 66% e 33%, rallentatore e Forziere Reliquia alla morte (Scintille + carta Rara o migliore garantita); 8 Forgiature tra carte del mazzo con effetti in 3D, etichetta FORGIA nella Slot e sezione nel Codex.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "38e67b37a052c463d6339ab10902edebd1eb53500e6d8fd6fe7747fc92341aab",
-      "size": 24120763
+      "sha256": "8bb1bbccfba3a3713d605bb4289ccbaa647e80ba1c2ec2a9e1e3531babf5e150",
+      "size": 24177306
     }
   }
 }
