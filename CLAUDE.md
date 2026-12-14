@@ -8,7 +8,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 ## Stato attuale (14 dicembre 2026)
 
-- **v0.16.2 live** («Il Santuario della Tribù», Claude 14/12: Totem e Trofei come luogo fisso e ben visibile dietro il Falò). Base v0.16.0 «Il Totem della Tribù»: meta-progressione con Zanne Trofeo (`localStorage` `era-of-teeth-meta-v1`), 3 Origini, Trofei e Totem attorno al Falò, 5 Patti di Sfida; overlay rarità e sigilli Reliquia di Codex. Peso 23,19 MiB (tetto 26 MiB, vedi `docs/proposte/2026-12-14-budget-peso-payload.md`).
+- **v0.16.3 live** («La Grotta degli Antenati», Claude 14/12: Totem e Trofei fuori dal villaggio, a nord-ovest, all'imbocco di una grotta). Base v0.16.0 «Il Totem della Tribù»: meta-progressione con Zanne Trofeo (`localStorage` `era-of-teeth-meta-v1`), 3 Origini, Trofei e Totem attorno al Falò, 5 Patti di Sfida; overlay rarità e sigilli Reliquia di Codex. Peso 23,19 MiB (tetto 26 MiB, vedi `docs/proposte/2026-12-14-budget-peso-payload.md`).
 - **Tappe recenti** (tutte del 13–14/12, dettagli in `IN-CORSO.md` → "Finito di recente"):
   - v0.15.0 «I Signori dell'Orda e le Forgiature»: Apex a 3 fasi telegrafati, Forziere Reliquia, 8 Forgiature.
   - v0.14.1 «Giocabilità e Camera Solida»: camera ancorata, Slot che congela la scena, fendente visibile, hitstop, input buffer, dash-cancel, anello di mira.
@@ -60,7 +60,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 ### Regole per tutti (Bubu, Claude e Codex)
 
 1. **Release.** *(Aggiornata il 12/12/2026 su decisione di Nicholas: «Pubblica tutto tu, assolutamente, anche le cose grosse».)* **Claude pubblica in autonomia**, anche le modifiche grandi, senza aspettare il via libera; poi avvisa Nicholas con cosa è uscito e cosa va provato sul suo PC. Prima di pubblicare Claude: (a) controlla `IN-CORSO.md` e che nessun altro stia preparando una release, (b) fa il test automatico di avvio e delle parti toccate, senza errori, (c) aggiorna versione e note. Dopo: verifica live (manifest + hash del payload scaricato da GitHub). Se qualcosa si rompe, Claude ripubblica subito la versione precedente. **Bubu** pubblica ancora solo dopo il "pubblica" di Nicholas, oppure chiede a Claude di pubblicare. I lavori di design ancora da decidere (proposte in `docs/proposte/` in stato PROPOSTA) non si pubblicano finché Nicholas non sceglie.
-2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.16.2 pubblicata il 14/12/2026.)*
+2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.16.3 pubblicata il 14/12/2026.)*
 3. **Leggi `IN-CORSO.md` prima di ogni lavoro.** Prima di iniziare aggiungi la tua riga (chi, cosa, area/file) e fai push; quando finisci spostala in "Finito di recente". Se qualcuno sta già lavorando sulla stessa area, non lavorarci in parallelo: scegli altro, oppure offri aiuto nella sua riga e avvisa Nicholas.
 4. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
 5. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".
