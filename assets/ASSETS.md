@@ -277,6 +277,21 @@
 | `assets/hud/anteprima-ferro.webp` | Anteprima HUD Reliquia · Età del Ferro + Notte + Assedio | 1187 × 698 | 48626 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-feudale.webp` | Anteprima HUD Reliquia · Età Feudale + Pausa costruzione | 1187 × 698 | 54872 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-apex-arrivo.webp` | Anteprima sequenza predatoria arrivo Apex | 1536 × 731 | 34628 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/frames/sigillo-forgiata.webp` | Sigillo Forgiata, incudine in metallo rovente | 160 × 160 | 10246 | OpenAI ImageGen | 2026-12-14 | [succo-forgiata](#succo-forgiata) |
+| `assets/branco-accerchiante.webp` | Branco Accerchiante, avviso Horde DNA 2.0, archivio | 800 × 600 | 62714 | OpenAI ImageGen | 2026-12-14 | [succo-branco](#succo-branco) |
+| `assets/branco-accerchiante@game.webp` | Branco Accerchiante, avviso Horde DNA 2.0, copia di gioco | 400 × 300 | 17462 | OpenAI ImageGen | 2026-12-14 | [succo-branco](#succo-branco) |
+| `assets/trophies/trofeo-lupo-pietra.webp` | Trofeo Apex Lupo di Pietra, archivio | 256 × 256 | 13956 | OpenAI ImageGen | 2026-12-14 | [succo-lupo-pietra](#succo-lupo-pietra) |
+| `assets/trophies/trofeo-lupo-pietra@game.webp` | Trofeo Apex Lupo di Pietra, copia di gioco | 128 × 128 | 5488 | OpenAI ImageGen | 2026-12-14 | [succo-lupo-pietra](#succo-lupo-pietra) |
+| `assets/anteprima-succo-boss-dna.webp` | Tre prove su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 450 | 35914 | Montaggio raster (Pillow) | 2026-12-14 | [succo-tavola](#succo-tavola) |
+| `assets/corazza-di-ferro.webp` | Corazza di Ferro, avviso Horde DNA 2.0, archivio | 800 × 600 | 101168 | OpenAI ImageGen | 2026-12-14 | [succo-corazza](#succo-corazza) |
+| `assets/corazza-di-ferro@game.webp` | Corazza di Ferro, avviso Horde DNA 2.0, copia di gioco | 400 × 300 | 29464 | OpenAI ImageGen | 2026-12-14 | [succo-corazza](#succo-corazza) |
+| `assets/trophies/trofeo-toro-bronzo.webp` | Trofeo Apex Toro di Bronzo, corno inciso con verderame, archivio | 256 × 256 | 14930 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-toro-bronzo@game.webp` | Trofeo Apex Toro di Bronzo, corno inciso con verderame, copia di gioco | 128 × 128 | 5178 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cinghiale-ferro.webp` | Trofeo Apex Cinghiale di Ferro, coppia di zanne in ferro battuto e rivettato, archivio | 256 × 256 | 14892 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cinghiale-ferro@game.webp` | Trofeo Apex Cinghiale di Ferro, coppia di zanne in ferro battuto e rivettato, copia di gioco | 128 × 128 | 7476 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cavaliere-nero.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, archivio | 256 × 256 | 14798 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/trophies/trofeo-cavaliere-nero@game.webp` | Trofeo Apex Cavaliere Nero, elmo spezzato con drappo rosso scuro, copia di gioco | 128 × 128 | 7374 | OpenAI ImageGen | 2026-12-14 | [succo-trofei-serie](#succo-trofei-serie) |
+| `assets/anteprima-succo-boss-dna-serie.webp` | Serie completa su fondo scuro a dimensione nativa delle copie da gioco | 1144 × 674 | 71494 | Montaggio raster (Pillow) | 2026-12-14 | [succo-serie-tavola](#succo-serie-tavola) |
 
 ## Prompt di generazione
 
@@ -687,6 +702,48 @@ Riquadri in ordine di lettura: `ecoEre`, `destinoScritto`, `cuoreDrago`.
 > TOP RIGHT: An open weathered parchment on a stone lectern below a medieval arched window, a few painted simple golden constellation points and connecting strokes only, one rough quill, red wax, restrained candle reflection. No handwriting, letters, numerals, or modern astrology marks.
 > BOTTOM LEFT: One carved obsidian-and-russet heart-shaped talisman, with faceted dark red crystal and an orange ember glow through fine cracks, supported by dark metal prongs above a textured stone altar. No bodily anatomy, no gore, no actual dragon, dark right foreground.
 > BOTTOM RIGHT: solid pure black empty rectangular cell.
+
+### succo-forgiata
+
+> One isolated UI stamp for the original hand-painted historical fantasy game ERA OF TEETH, icon for a card forged from two cards. Square canvas with true transparent background. An opaque, hand-hammered dark iron wax-stamp-shaped medallion, slightly chipped irregular hexagonal-circular perimeter, with one large clearly silhouetted blacksmith's ANVIL relief at its center, flat horn and stout short base readable from across the room. Raised surface and bevel reflect warm amber like glowing iron within a cooling patina. Two simple abstract amber chisel notches near the perimeter, a few dim warm embers close to the icon, warm rust orange and ochre gold, charcoal forged metal shadows. Large blocks of tone, visibly brushed mature oil and drybrush gouache like a weathered treasure in a medieval card game. Strong quiet silhouette optimized for 32–64 px. Strict straight-on view, complete object with centered even space. No pedestal, no background, no cast shadow outside, no rendered letters, no readable runes or text, no neon, no purple, no cartoon, no glossy 3D.
+
+WebP RGBA 160 × 160. Sovrapposizione per le carte fuse.
+
+### succo-branco
+
+> One 4:3 landscape finished illustration for ERA OF TEETH, original mature painterly Horde DNA mutation art in the same visual tradition as Pelle di Cenere: heavily stylized dry-brush gouache, broken angular planar masses, three tones per form, large silhouette, concise texture. In a prehistoric forest clearing by night, a coordinated ring of five or six normal wolves and slender foxes is visibly closing in: one broad dark wolf comes in from the left in clear low silhouette, one slim fox flanks from the right, several silhouettes and tiny red eyes lock the ring from the far side. Body directions and animal footprints arc inwards towards an empty patch of misty charcoal soil under faint olive-gray moonlight. Low-mid elevated 3/4 viewpoint so a tightening circle is clear, no human figure, no pictogram. Red eyes sparse but immediately readable, strictly natural animal anatomy, dark olive, charcoal, bone gray, ochre haze and oxidized ember-red eyes only. Contrast the animal silhouettes with readable edge light at small HUD size, restrain detailed vegetation, keep the focal left/center silhouettes clear. Keep lower right quiet. No injured animals, gore, neon, lettering, frame, interface or modern detail. Clean full-bleed painting, not a photo or cartoon.
+
+Due risoluzioni 4:3 come l’avviso Pelle di Cenere (`assets/horde-dna-ash*.webp`).
+
+### succo-lupo-pietra
+
+> One isolated original square game inventory trophy icon on TRUE TRANSPARENCY, for ERA OF TEETH Stone Age Apex wolf trophy. An unmistakable single long jagged hooked wolf fang chipped out of warm gray flint or pale bone-colored stone, broad angled facets that read as STRUCK STONE, one chipped edge, curved pointed tip. At the fat upper end two thick dark soft leather lashings crossed around it with a short secure knot, slightly frayed but no long tail or round ring. Strong faceted crooked tooth silhouette angled gently from upper-left to lower-right, complete centered object with margin on all sides. Earthy ochre, slate brown, bone ash, old umber leather. Mature stylized gouache and rough oil with visible brush strokes, three big tones, isolated icon readable at 32 or 128 px, simple dramatic soft light, no cartoon, no glossy 3D, no words, no frame, no background or ground, no gore, no floating particles.
+
+Zanna scheggiata e legatura in cuoio. Entrambi i file sono WebP RGBA.
+
+### succo-tavola
+
+> Affianca il sigillo a 160 px, l’avviso a 400 × 300 e il trofeo a 128 px, su fondo antracite con nomi e dimensioni.
+
+Immagine di revisione per Nicholas.
+
+### succo-corazza
+
+> One 4:3 landscape illustration, ERA OF TEETH, Horde DNA mutation CORAZZA DI FERRO. Mature stylized gouache, broken drybrush marks, sculpted angular planes like the current Pelle di Cenere and Branco Accerchiante game art. One enormous powerful realistic bull, three quarter low-angle facing LEFT, with protruding animal horns and an unmistakable actual bull face. Its shoulders and flank are covered in overlapping battered charcoal-black iron scales and broad hand-hammered riveted plates. A few simple wooden arrows glance and deflect off one shoulder with two tiny muted ember sparks: arrows visibly bounce off the hard armor, no injury. Deep charcoal and smoked blue slate with cool moonlight edge lighting, dark olive forest air, earth colored mud, one dark red eye, subtle warm metal at the impact. Shape is broad and central-left, legible at 400px, keep lower right quiet. Historical primitive forged materials, no shiny chrome, armor is on the bull not a mechanized creature. No modern elements, laser, neon, blood, human figure, words, frame, interface or logo. Full bleed brush painted image.
+
+Due risoluzioni 4:3 come l’avviso Pelle di Cenere. Il toro è ripreso di tre quarti, con le placche al centro del quadro.
+
+### succo-trofei-serie
+
+> A transparent 2 by 2 square atlas of isolated individual inventory relics for the original historical fantasy game ERA OF TEETH. True clear alpha around every object and across the entire lower-right quadrant. Four mathematically equal square cells exactly divided at center axes, with no visible grid or backdrop. Each of the first three cells has one fully independent cutout centered at the center of that cell, taking up ~76 percent of its cell and at least 10 percent clear margin to each cell edge. No object or trails crossing the center axes. TOP LEFT: one all-metal curved large ancient ox horn of hammered bronze with warm old ochre metal + visibly dark teal verdigris in recessed geometric incisions, elegant tapered silhouette. TOP RIGHT: a matched pair of thick curved hammered black iron boar tusks, each with a wide iron ferrule secured by large visible rivets, arranged as a compact paired upward arc, cool graphite and smoky blue slate, sharp readable twin tips. BOTTOM LEFT: one late medieval Black Knight's battered broken closed helmet, charcoal gray wrought iron, a visibly chipped jagged bite out of the side, dark burgundy red torn drape tied at rear and descending beside it within frame, simple classic pointed late-medieval visor, no horns or skull. BOTTOM RIGHT: fully transparent empty cell. Mature hand-painted drybrush gouache of precious archaeological objects, natural patina, chunky faded brushstrokes and crisp silhouette readability at 128 or 32 pixels, no cartoon, no glossy 3D, no room, opaque ground, cast shadows outside, strings, frame, hand, lettering, blood or neon. These should be the same visual family as a primitive chipped stone fang bound with dark leather.
+
+Riquadri in ordine di lettura: Toro di Bronzo, Cinghiale di Ferro, Cavaliere Nero. Due WebP trasparenti per ciascun trofeo.
+
+### succo-serie-tavola
+
+> Affianca il sigillo a 160 px e le due mutazioni a 400 × 300. Disponi sotto i quattro trofei a 128 px, su fondo antracite con nomi e dimensioni.
+
+La tavola include le tre prove approvate e i quattro asset conclusivi.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
