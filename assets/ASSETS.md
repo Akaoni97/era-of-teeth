@@ -321,6 +321,15 @@
 | `assets/champion/anteprima-campione-4ere-ravvicinato.webp` | Tavola prova ravvicinata 4 ere + Percorso Mago + dettaglio volto | 1920 × 1020 | 123838 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 | `assets/champion/anteprima-campione-prima-dopo.webp` | Confronto diretto Prima (v0.15.0) vs Dopo (Quaternius potenziato) | 1600 × 920 | 67988 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 | `assets/champion/anteprima-campione-gioco-giorno-notte.webp` | Scala reale di gioco Giorno e Notte al Falò (Ciclo Ancestrale) | 1920 × 960 | 160680 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/keyart/scena-totem-a.webp` | Totem A · Fuoco, archivio | 1920 × 1080 | 149382 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-a@game.webp` | Totem A · Fuoco, copia di gioco | 1920 × 1080 | 91720 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-a-anteprima.webp` | Totem A · Fuoco, anteprima UI | 1366 × 768 | 106632 | Montaggio raster (Pillow) | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-b.webp` | Totem B · Fuoco e luna, archivio | 1920 × 1080 | 163040 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-b@game.webp` | Totem B · Fuoco e luna, copia di gioco | 1920 × 1080 | 101702 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-b-anteprima.webp` | Totem B · Fuoco e luna, anteprima UI | 1366 × 768 | 114146 | Montaggio raster (Pillow) | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-c.webp` | Totem C · Braci e fumo, archivio | 1920 × 1080 | 162096 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-c@game.webp` | Totem C · Braci e fumo, copia di gioco | 1920 × 1080 | 101230 | OpenAI ImageGen + composizione raster | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
+| `assets/keyart/scena-totem-c-anteprima.webp` | Totem C · Braci e fumo, anteprima UI | 1366 × 768 | 113714 | Montaggio raster (Pillow) | 2026-12-14 | [totem-007-prove](#totem-007-prove) |
 
 ## Prompt di generazione
 
@@ -813,6 +822,20 @@ Atlante in ordine di lettura: Fabbro del Falò, Altare del Patto, Pioggia e Fulm
 ### origini-eventi-serie-tavola
 
 > Mostra le tre Origini e le tre icone di eventi e meteo in due righe su fondo scuro. Mostra ogni WebP da gioco a 128 e 40 px, con nomi e dimensioni fuori dalle icone.
+
+### totem-007-prove
+
+Fondale e oggetti dipinti in passaggi separati, riusati nelle tre prove. Fusto: centro x 50%, y 18–60%, larghezza 5%. Cima: y 12–18%. Dodici scanalature vuote con centri equidistanti tra y 24% e 56%. Il piano di ogni piedistallo è ancorato al proprio centro, da sinistra (22%, 50%), (37%, 46%), (63%, 46%), (78%, 50%), con arrotondamento al pixel di destinazione. A 1920 × 1080: (422, 540), (710, 497), (1210, 497) e (1498, 540). A 1366 × 768: (301, 384), (505, 353), (861, 353) e (1065, 384).
+
+**Fondale**
+
+> Wide 16:9 horizontal matte concept oil painting for original ERA OF TEETH, one ancient village ceremonial clearing at night, the BACKGROUND PLATE only for an illustrated menu. Fully atmospheric environment, hand-painted visible rough editorial gouache brushwork, mature historical style, angular broad value planes, cool charcoal slate and muted earth with thin warm indirect firelight on the soil from a bonfire just outside frame below center; subtle side lighting on distant thatched timber huts. Frontal, carefully composed around a level camera seeing shallow ground perspective, an enormous quiet blue charcoal sky from top to upper third, low distant mountain silhouette and thin pines and a handful of humble thatched huts at far left and far right margins, focus in the middle stays clear for other artwork. A few dark archaic stones at very far side, no arbitrary objects in central 80% width. Horizon around y=44%. Middle ground dusty slate courtyard, smoothly quiet shadowed foreground from y=66% all the way to bottom with broad dark earth color barely discernible, since UI will be on it. Upper 0–16% absolutely dim and calm, no bright streaks, no moon, no stars. No totem, no stone pedestals, no altars in this background, no visible flame, no sparks, no smoke, no people, no faces, no animals, no letters, no signage, no frames. No purple/magenta, no fantasy glowing objects, no neon, no glossy game render, no photo. Enchanting understated stillness and deeply recognizable prehistoric material surfaces.
+
+**Elementi isolati**
+
+> One transparent 2 by 2 square technical sprite atlas of four ORIGINAL painted scene props for historical fantasy ERA OF TEETH. Truly transparent alpha outside each prop. Exact 2 by 2 equal quadrants, invisible seams, 9 percent alpha padding around each prop, meticulous visual center. Same mature painterly gouache as rough Stone Age oil paintings, chunky sculpted three-tone planes, aged brown carved oak, ochre ivory bone, subdued cool gray stone. Neutral directional lighting, slight amber edge on low surfaces and cool slate shadows. No characters, animals, faces, writing, shadow-flats, cartoon, neon, magenta or backgrounds. TOP LEFT a TALL and very SLENDER upright dark wood ritual post shaft, a thick rectangular vertical oak beam with tight inward taper, about 5-6 times taller than wide; frontal nearly straight-on, flat wooden front plane with beautiful long grain and small chips; no crown and ABSOLUTELY NO stripe, no carvings, symbols or rings on this plain shaft because the bands will be laid manually. Fully upright on vertical axis, trimmed flat top and roughly flat base. TOP RIGHT one symmetrical ritual bone crest emblem only, composed of short solid pale bone brow on the middle and two enormous curved white beast fangs rising outward and upward on either side like a wide crown, centers symmetrical, wider than tall, no skull and no timber pole or human face. BOTTOM LEFT one single stone pedestal with wide rectangular FLAT empty top visibly seen from a slightly elevated frontal viewpoint, broad shallow trapezoid top centered with its four corners clearly defined, roughly 2.2 times wider than tall overall, squat masonry plinth with one vertical front plane and coarse stone chisel chips, no items on top, no writing. BOTTOM RIGHT a wisp of soft clear semi-transparent smoky amber charcoal haze from a small offscreen fire, soft vertical stretched plume, accent subtle, with a handful of tiny ochre glowing embers suspended at different heights, no flame, no opaque backing. The atlas must be completely alpha-transparent between and behind each element.
+
+**Luce e anteprime.** A: fuoco caldo fuori quadro e notte profonda. B: stesso fuoco con luna fredda a sinistra. C: luce di brace più calda con fumo e braci centrali. Le anteprime partono dalla copia di gioco, con i quattro `assets/trophies/trofeo-*@game.webp` a 128 px e segnaposto UI. Gli anelli sono volutamente spenti.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
