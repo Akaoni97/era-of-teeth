@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Villaggio pittorico: tre materiali pilota Pietra | `assets/textures` (pelli, palizzata, muro), tavola 2×2 e registro | 14/12/2026 | Branch `codex/materiali-villaggio-pietra` |
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
 | Claude | **v0.18.1 «L'Eco delle Quattro Ere»** (approvato da Nicholas: asset Codex PR #21 + brief «Primi 3 minuti» e «Audio e atmosfera 4 ere»): 5/5 mutazioni illustrate, terreni dipinti per era, segnali guida prima run, mix audio anti-saturazione, telegrafi sonori Apex, firme sonore per era, ambience/meteo | `src/index.html` (suolo 3D, Horde DNA, onboarding, modulo audio/SFX, Opzioni) | 14/12 19:20 | release dopo verifica + robot |
