@@ -1,12 +1,12 @@
 {
-  "version": "0.17.1",
+  "version": "0.17.2",
   "released": "2026-12-14",
-  "notes": "Il Santuario Dipinto: il Totem della Tribù ora è la scena dipinta a tutto schermo. I Trofei degli Apex stanno nelle nicchie di pietra (scuri finché non li abbatti), gli anelli del Totem si accendono d'ambra a ogni vittoria, i Patti mantenuti diventano sigilli di ceralacca, e Origini e Patti si scelgono da una plancia in stile Reliquia, senza scorrere.",
+  "notes": "Brace nel Totem: gli anelli delle vittorie ora sono brace accesa dentro le fasce scolpite del Totem dipinto, in tono con il quadro; i sigilli dei Patti scendono alla base del fusto.",
   "files": {
     "index": {
       "url": "https://raw.githubusercontent.com/akaoni97/era-of-teeth/main/update/payload/index.html",
-      "sha256": "0364d43dc87b4daf355a98cd4f9ac62d7c2a4e485072d4fe4670c2c006f3bf2c",
-      "size": 24776050
+      "sha256": "dd7e00bff377e897bb982d74b7fc950ef859fbc4a7d9abf77a86b69de78cefa5",
+      "size": 24777408
     }
   }
 }
