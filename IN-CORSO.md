@@ -18,6 +18,7 @@
 |---|---|---|---|---|
 | Claude | **v0.15.0 «I Signori dell'Orda e le Forgiature»**: Apex veri a 3 fasi (attacchi telegrafati a terra, furia a 66%/33%, rallentatore e Forziere Reliquia alla morte) + 8 Forgiature (fusioni di carte, sezione nel Codex). Solo codice/shader/WebAudio, tetto 26 MiB. Asset PR #14 rinviati (non ancora unita) | `src/index.html`: Apex, nemici, carte/Slot, Codex, audio | 14/12 13:35 | release dopo verifica + robot |
 | Bubu | **Sito ufficiale v0.14.1 «Giocabilità e Camera Solida»** (ok Nicholas 14/12): gioco incorporato payload live hash manifest, devlog 4 lingue | Spazio Muse `era-of-teeth-sito-ufficiale` (src/index.html NON toccato) | 14/12 13:27 | link pubblico NON ripubblicato senza ok separato |
+| Bubu | **Brief design Eventi, Meteo e Horde DNA 2.0** (richiesta Nicholas 14/12): eventi ai margini ogni 2–3 ondate (Reliquia caduta a tempo, Altare del Patto), meteo per era con effetto reale, mutazioni Branco Accerchiante e Corazza di Ferro con contromosse, tetti budget peso | `docs/proposte/2026-12-14-eventi-meteo-dna2.md` (src/index.html NON toccato) | 14/12 13:30 | proposta per Nicholas/Claude/OpenBot, nessuna implementazione |
 
 
 ## In attesa / da decidere
