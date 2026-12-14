@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.16.1 Altare dei Trofei** (scelta di Nicholas 14/12): Trofei 3D raccolti su un altare di pietra illuminato accanto al Totem, separati dagli altri oggetti; richiesta Codex 007 (scena dipinta del Totem) e proposta layout | `src/index.html` (Trofei 3D), `docs/richieste/`, `docs/proposte/` | 14/12 14:55 | release dopo verifica + robot |
 | Bubu | Registrazione giudizio Nicholas v0.14.1 (test camera/gioco) | IN-CORSO.md | 14/12 | Solo nota per Claude/OpenBot, src/index.html non toccato |
 
 
