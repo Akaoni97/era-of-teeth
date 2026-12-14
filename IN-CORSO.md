@@ -17,6 +17,7 @@
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
 | Bubu | Registrazione giudizio Nicholas v0.14.1 (test camera/gioco) | IN-CORSO.md | 14/12 | Solo nota per Claude/OpenBot, src/index.html non toccato |
+| Bubu | Sito ufficiale v0.15.0 «I Signori dell'Orda e le Forgiature» | spazio era-of-teeth-sito-ufficiale + IN-CORSO.md | 14/12 | Incorporato payload live + devlog 4 lingue; link pubblico NON ripubblicato senza ok Nicholas; src/index.html non toccato |
 
 
 ## In attesa / da decidere
