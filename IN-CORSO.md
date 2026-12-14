@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Richiesta 007: tre prove di luce del Totem | assets/totem e assets/ASSETS.md | 14/12/2026 | Branch codex/scena-totem, scena e anteprime senza integrazione |
 
 
 ## In attesa / da decidere
