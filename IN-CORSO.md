@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Codex | Natura pittorica: quattro texture della mappa | `assets/textures`: corteccia, chioma, roccia e ciuffo, anteprime e registro | 14/12/2026 | Branch `codex/natura-pittorica` |
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
 | Claude | **v0.18.2 «English & Italiano»** (bug trovato da Nicholas sull'.exe: con English solo l'intro era in inglese): localizzazione completa IT + EN con `SETTINGS.lang`, `tr()` e `applyLanguage()`, bandiere solo IT/EN, selettore Lingua in Opzioni | `src/index.html` (tutti i testi visibili), `content/*.json` | 14/12 19:52 | release dopo verifica + robot |
