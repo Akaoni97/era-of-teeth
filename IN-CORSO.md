@@ -16,6 +16,7 @@
 
 | Chi | Cosa | Area / file | Dal | Note |
 |---|---|---|---|---|
+| Claude | **v0.14.1 «Giocabilità e Camera Solida»** (playtest Nicholas): camera ancorata al Campione + opzione «Anticipo mira camera», congelamento vero con Slot aperta, fendente visibile, hitstop, input buffer, dash-cancel, anello di mira, movimento reattivo; CLAUDE.md stato attuale | `src/index.html`: camera, input, player, combattimento, Opzioni; `CLAUDE.md` | 14/12 12:55 | release dopo verifica + robot |
 
 
 ## In attesa / da decidere
