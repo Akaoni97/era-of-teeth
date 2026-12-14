@@ -8,7 +8,10 @@
 - I Trofei 3D sono caotici: si mischiano con gli altri oggetti del villaggio, che a loro volta non si leggono ancora bene.
 - Il resto va bene.
 
-## 1. Altare dei Trofei (v0.16.1, già fatto)
+## 1. Altare dei Trofei (v0.16.1) → Santuario della Tribù (v0.16.2, già fatto)
+
+**Aggiornamento v0.16.2** (Nicholas: «vorrei che fosse una parte della mappa ma bella visibile»): l'altare diventa il **Santuario della Tribù**, un luogo fisso dietro il Falò (0, −8,8), sempre presente anche vuoto. Ha piattaforma a gradoni, cerchio di menhir, due bracieri accesi e un Totem più grande con testa intagliata, braccia e cresta di zanne; gli occhi del Totem si accendono con le vittorie. Non ci si costruisce sopra. Il testo sotto descrive la v0.16.1.
+
 
 **Cosa cambia per il giocatore:**
 - Trofei e Totem non sono più sparsi attorno al Falò.
