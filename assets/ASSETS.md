@@ -932,3 +932,13 @@ Le tavole sono montaggi dei WebP del repository. Horde DNA affianca i cinque fil
 
 Montaggio dei WebP del repository. Quattro copie a 512 × 512 per ciascun materiale, accostate senza linee di griglia.
 I tre nuovi materiali partono dal riferimento visivo `assets/textures/terreno-pietra.webp`. Le ripetizioni vengono raccordate lungo entrambi gli assi prima dell'esportazione.
+
+## Terreni d'era nel gioco v0.18.1 (14/12/2026)
+
+| File (nel gioco) | Uso | Derivata da | Note |
+|---|---|---|---|
+| `#terrBronzoWebp` | Suolo 3D Età del Bronzo, 512×512 ripetibile (×20) | `assets/textures/terreno-bronzo.webp` (Codex, PR #21) | Saturazione ×0,62 e luminosità ×0,92 come il terreno della Pietra già in gioco; WebP q86; ricavata da Claude |
+| `#terrFerroWebp` | Suolo 3D Età del Ferro | `assets/textures/terreno-ferro.webp` (Codex, PR #21) | Saturazione ×0,62, luminosità ×1,10 (la luce fredda del Ferro lo scuriva troppo); ricavata da Claude |
+| `#terrFeudaleWebp` | Suolo 3D Età Feudale | `assets/textures/terreno-feudale.webp` (Codex, PR #21) | Saturazione ×0,62, luminosità ×0,92; ricavata da Claude |
+
+Il rilievo (`#groundBumpWebp`) è condiviso fra le quattro ere, con intensità per era (0,22 · 0,17 · 0,20 · 0,12). Le illustrazioni Horde DNA `horde-dna-ash@game.webp`, `formazione-larga@game.webp` e `fossori@game.webp` sono incorporate così come consegnate.
