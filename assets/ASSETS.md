@@ -277,6 +277,11 @@
 | `assets/hud/anteprima-ferro.webp` | Anteprima HUD Reliquia · Età del Ferro + Notte + Assedio | 1187 × 698 | 48626 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-feudale.webp` | Anteprima HUD Reliquia · Età Feudale + Pausa costruzione | 1187 × 698 | 54872 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
 | `assets/hud/anteprima-apex-arrivo.webp` | Anteprima sequenza predatoria arrivo Apex | 1536 × 731 | 34628 | Composizione da asset del progetto | 2026-12-13 | [hud-reliquia](#hud-reliquia) |
+| `assets/frames/reliquia-rarita-rara.webp` | Overlay rarità Rara, incisioni e borchie sui bordi | 600 × 800 | 10122 | Composizione raster (Pillow) | 2026-12-14 | [reliquia-rarita-rara](#reliquia-rarita-rara) |
+| `assets/frames/reliquia-rarita-epica.webp` | Overlay rarità Epica, riflessi e bagliore ambra ai bordi | 600 × 800 | 19940 | Composizione raster (Pillow) | 2026-12-14 | [reliquia-rarita-epica](#reliquia-rarita-epica) |
+| `assets/frames/reliquia-sigillo-contromossa.webp` | Sigillo Contromossa Horde DNA, zanna su ossidiana | 160 × 160 | 11530 | OpenAI ImageGen | 2026-12-14 | [reliquia-sigillo-contromossa](#reliquia-sigillo-contromossa) |
+| `assets/frames/reliquia-rarita-slot.webp` | Anteprima Slot, tre carte a 339 px di larghezza | 1067 × 534 | 168418 | Montaggio nel renderer (Chromium) | 2026-12-14 | [reliquia-rarita-anteprime](#reliquia-rarita-anteprime) |
+| `assets/frames/reliquia-rarita-codex.webp` | Striscia Codex, tre carte a 210 px di larghezza | 680 × 336 | 78674 | Montaggio nel renderer (Chromium) | 2026-12-14 | [reliquia-rarita-anteprime](#reliquia-rarita-anteprime) |
 
 ## Prompt di generazione
 
@@ -687,6 +692,26 @@ Riquadri in ordine di lettura: `ecoEre`, `destinoScritto`, `cuoreDrago`.
 > TOP RIGHT: An open weathered parchment on a stone lectern below a medieval arched window, a few painted simple golden constellation points and connecting strokes only, one rough quill, red wax, restrained candle reflection. No handwriting, letters, numerals, or modern astrology marks.
 > BOTTOM LEFT: One carved obsidian-and-russet heart-shaped talisman, with faceted dark red crystal and an orange ember glow through fine cracks, supported by dark metal prongs above a textured stone altar. No bodily anatomy, no gore, no actual dragon, dark right foreground.
 > BOTTOM RIGHT: solid pure black empty rectangular cell.
+
+### reliquia-rarita-rara
+
+> Lavora sui bordi comuni alle quattro cornici 600 × 800. Aggiungi borchie a losanga opache con riflessi d’ottone brunito e incisioni a tratti. Lascia trasparenti l’esterno, la targa, la finestra 4:3 e il pannello del testo.
+
+### reliquia-rarita-epica
+
+> Distribuisci sulle rotaie perimetrali riflessi di metallo consumato, incisioni più ricche e luce ambra calda con intensità discontinua. Conserva la lettura del materiale sotto il riflesso e lascia liberi l’esterno, la targa, l’illustrazione e il pannello del testo.
+
+I due overlay RGBA si sovrappongono a filo alla relativa cornice. La Comune usa la cornice opaca da sola; la Rara e l’Epica usano il proprio overlay. La maschera comune è ricavata dall’alfa delle quattro cornici.
+
+### reliquia-sigillo-contromossa
+
+> One game UI countermark for ERA OF TEETH v0.14 Reliquia. Icon asset, centered square cutout on TRUE TRANSPARENT background. A single bold curved antique ivory BEAST FANG impressed in shallow relief into a circular, small irregular chipped obsidian stamp, with a thin dry oxidized blood-red ochre inset ring. One large readable hook shaped fang has a wide bone root at upper left and curves to a clean point lower right, a sculpted ivory center with ragged carved marks. Deep charcoal black obsidian with two broad gray brown brush facets, muted dried red/rust maroon brown red (warm orange-red undertone only, never purple, violet, magenta or pink), bone ivory. A little red in 3 worn gouges and on the rim, not bright. Painterly mature oil/gouache card UI relic, visibly rough ink-and-brush edges, few bold areas, serious and tactile, silhouette clear at 28 pixel size. Near front view, no tilt, no wrist, no 3D perspective backdrop, no object off the round seal, no decorations outside the silhouette, no lettering or other symbols or words, no gore. The disk fills 86% of the square and sits dead center with transparent even padding.
+
+Posizione di prova: angolo superiore destro della cornice, margine destro dell’1%, larghezza pari al 18% della carta. Il sigillo si somma alla rarità.
+
+### reliquia-rarita-anteprime
+
+Composizione di verifica a 1366 × 768 usando il renderer del gioco: Clava (Pietra, Comune), Forgia da Campo (Bronzo, Rara) e Catena di Fulmini (Ferro, Epica e contromossa a Pelle di Cenere). Cornici da 339 px nello Slot e da 210 px nel Codex, misurate nel browser in scala 1:1. Riutilizzate illustrazioni, tipografia e testi delle carte.
 
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
