@@ -933,6 +933,29 @@ Le tavole sono montaggi dei WebP del repository. Horde DNA affianca i cinque fil
 Montaggio dei WebP del repository. Quattro copie a 512 × 512 per ciascun materiale, accostate senza linee di griglia.
 I tre nuovi materiali partono dal riferimento visivo `assets/textures/terreno-pietra.webp`. Le ripetizioni vengono raccordate lungo entrambi gli assi prima dell'esportazione.
 
+## Natura pittorica · Texture della mappa (14/12/2026)
+
+| File | Uso | Dimensioni | Peso (byte) | Modello | Data | Prompt |
+|---|---|---:|---:|---|---|---|
+| `assets/textures/corteccia-dipinta.webp` | Corteccia ripetibile per tronchi | 512 × 512 | 36836 | OpenAI ImageGen + raccordo raster | 2026-12-14 | [natura-superfici](#natura-superfici) |
+| `assets/textures/chioma-dipinta.webp` | Foglie ripetibili per chiome e cespugli | 512 × 512 | 29284 | OpenAI ImageGen + raccordo raster | 2026-12-14 | [natura-superfici](#natura-superfici) |
+| `assets/textures/roccia-muschio.webp` | Granito ripetibile per massi, arena e Grotta degli Antenati | 512 × 512 | 33450 | OpenAI ImageGen + raccordo raster | 2026-12-14 | [natura-superfici](#natura-superfici) |
+| `assets/textures/ciuffo-erba-dipinto.webp` | Ciuffo e felci con alpha per istanze d’erba al vento | 512 × 512 | 33848 | OpenAI ImageGen + esportazione RGBA | 2026-12-14 | [natura-ciuffo](#natura-ciuffo) |
+| `assets/textures/anteprima-natura-pittorica.webp` | Tavola 2×2 delle tre superfici | 3168 × 1185 | 404704 | Pillow, montaggio raster | 2026-12-14 | [natura-anteprime](#natura-anteprime) |
+| `assets/textures/anteprima-ciuffo-erba-dipinto.webp` | Confronto del ciuffo su scuro e su terreno Pietra | 1096 × 673 | 72694 | Pillow, montaggio raster | 2026-12-14 | [natura-anteprime](#natura-anteprime) |
+
+### natura-superfici
+
+> Create one square 2 by 2 source sheet of 3 independent seamless painted outdoor game material textures. A precise 50/50 split in both axes; each quadrant square, full-bleed without gutters, each surface ends exactly at the midline, no contamination. Lower-right quadrant is plain neutral flat grey and unused. Match the attached approved ground and building swatches just for hand-painted brush style, scale and era palette. Mature broad-stroked matte gouache with two or three deliberately painted tone planes per feature, natural soft use of contrast. Albedo tiles for 3D surfaces, straight orthographic surfaces, diffuse even lighting at all edges without a stage, framing, horizon, perspective or strong gradients. Each painted quadrant should repeat invisibly on both axes with feature continuation at opposite edges. TOP LEFT: dark weathered oak/pine bark, warm smoky umber and dark walnut, narrow irregular deep VERTICAL grooves and rugged bark scales running in long columns, sparse low dull olive moss in some cracks, no ends, no log planks, no growth rings or sawcuts. TOP RIGHT: rich packed painted irregular overlapping leaf masses for forest tree canopies and shrub surfaces, entirely filled to all edges, closed leafy foliage wall with no clear branch or visible sky. Deep muted forest greens in shade, soft moss midgreen and tiny warm olive sunlit tips dispersed uniformly; large matte brush planes, no isolated focal clusters, no autumn yellow wash, leave many small individual leaf silhouettes readable without speckle. BOTTOM LEFT: angular craggy granite grey-ochre rock surface with weathered cracks, sparse patches of dark olive moss specifically in seams and recesses, flat seamless rock albedo, clear plane breaks in matte cool grey and warm greige, no straight brickwork or stacked wall, no individual standalone boulder, no hole or landscape. Lower-right flat neutral grey only. Original assets, no photorealism, cartoon, neon, letters, text, watermarks or logos.
+
+### natura-ciuffo
+
+> A single isolated wild grass tuft and one or two small olive fern fronds, side view for a 3D game's billboard grass atlas, rendered like original hand-painted matte gouache. Match the brushwork and scale of the attached approved stone-age material swatches only. Draw a compact joined dark root crown where all grass stalks converge, without soil, rocks, floor, cast shadow, roots trailing, or ground plane. The upright tapered grass blades open in a tousled asymmetric fan, some slightly bent from the breeze, with a couple fern fronds tucked low into the sides. Form a fairly wide, low natural tuft, 1.15 to 1.3 times as wide as tall, with several readable broad green-olive/moss strokes rather than a cloud of fine hairs. Some warm muted straw tips against deeper forest green at the well-defined base. It must remain legible downscaled to a small object. Crisp painterly edges and tips with spaces between blades, no white or grey highlight outline, no halo, no glowing rim, no outline. Center the entire tuft on a true fully transparent PNG alpha background, with clear transparent padding on all four sides. No text, no marks, no backdrop, no neighboring tufts, no photorealism or cartoon.
+
+### natura-anteprime
+
+Montaggi dei WebP del repository. Le superfici sono presentate a dimensione nativa in ripetizione 2×2. Il ciuffo è compositato su due fondi, uno scuro e uno con `assets/textures/terreno-pietra.webp`. Riferimenti di stile: terreno Pietra, palizzata di tronchi e muro a secco approvati.
+
 ## Terreni d'era nel gioco v0.18.1 (14/12/2026)
 
 | File (nel gioco) | Uso | Derivata da | Note |
