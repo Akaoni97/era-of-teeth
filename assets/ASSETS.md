@@ -304,6 +304,23 @@
 | `assets/icons/evento-reliquia.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, archivio | 256 × 256 | 24484 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
 | `assets/icons/evento-reliquia@game.webp` | Evento Reliquia caduta, reliquiario di pietra e bronzo con fascio ambra, copia di gioco | 128 × 128 | 8148 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-prove](#origini-eventi-prove) |
 | `assets/icons/anteprima-origini-eventi.webp` | Tavola delle tre prove su fondo scuro, 128 px e 40 px | 780 × 370 | 24864 | Montaggio raster (Pillow) | 2026-12-14 | [origini-eventi-tavola](#origini-eventi-tavola) |
+| `assets/icons/origine-fabbro.webp` | Origine Fabbro del Falò, martello, pinze e brace, archivio | 256 × 256 | 24058 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/origine-fabbro@game.webp` | Origine Fabbro del Falò, martello, pinze e brace, copia di gioco | 128 × 128 | 9376 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-altare.webp` | Evento Altare del Patto, pietra scolpita e fiamma rosso ossidato, archivio | 256 × 256 | 20106 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-altare@game.webp` | Evento Altare del Patto, pietra scolpita e fiamma rosso ossidato, copia di gioco | 128 × 128 | 7290 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-pioggia-fulmine.webp` | Meteo Pioggia e Fulmine, nuvola, saetta argento-ambra e gocce, archivio | 256 × 256 | 20396 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/evento-pioggia-fulmine@game.webp` | Meteo Pioggia e Fulmine, nuvola, saetta argento-ambra e gocce, copia di gioco | 128 × 128 | 7834 | OpenAI ImageGen | 2026-12-14 | [origini-eventi-completamento](#origini-eventi-completamento) |
+| `assets/icons/anteprima-origini-eventi-serie.webp` | Serie di sei icone su fondo scuro, 128 px e 40 px | 780 × 664 | 47848 | Montaggio raster (Pillow) | 2026-12-14 | [origini-eventi-serie-tavola](#origini-eventi-serie-tavola) |
+| `assets/champion/campione-volto-pelle.webp` | Campione Quaternius CC0 · texture UV volto, cicatrice rossa, occhi ambra e sottotunica, archivio | 512 × 512 | 12336 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-volto-pelle@game.webp` | Campione Quaternius CC0 · texture UV volto/pelle, copia di gioco | 256 × 256 | 3658 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-pietra@game.webp` | Campione Quaternius CC0 · skin UV Peasant Età della Pietra (ocra, pelle, pino scuro) | 256 × 256 | 10768 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-bronzo@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età del Bronzo (argilla, bronzo, verde acqua) | 256 × 256 | 12492 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-ferro@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età del Ferro (ferro battuto, blu ardesia) | 256 × 256 | 11944 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-feudale@game.webp` | Campione Quaternius CC0 · skin UV Ranger Età Feudale (acciaio, rosso stendardo) | 256 × 256 | 13450 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/campione-mago@game.webp` | Campione Quaternius CC0 · skin UV Ranger + cappuccio Percorso Mago (carbone, ambra) | 256 × 256 | 13468 | Elaborazione pittorica Canvas2D su UV CC0 | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-4ere-ravvicinato.webp` | Tavola prova ravvicinata 4 ere + Percorso Mago + dettaglio volto | 1920 × 1020 | 123838 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-prima-dopo.webp` | Confronto diretto Prima (v0.15.0) vs Dopo (Quaternius potenziato) | 1600 × 920 | 67988 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
+| `assets/champion/anteprima-campione-gioco-giorno-notte.webp` | Scala reale di gioco Giorno e Notte al Falò (Ciclo Ancestrale) | 1920 × 960 | 160680 | Render 3D Three.js (Chromium) | 2026-12-14 | [campione-quaternius-4ere](#campione-quaternius-4ere) |
 
 ## Prompt di generazione
 
@@ -787,6 +804,16 @@ Atlante in ordine di lettura: Cacciatore, Sciamano, Reliquia caduta. Ogni ritagl
 
 > Affianca Cacciatore, Sciamano e Reliquia caduta su fondo scuro. Mostra ogni copia di gioco nel riquadro di 128 px nativo e ridotta a 40 px, con nomi e dimensioni fuori dalle icone.
 
+### origini-eventi-completamento
+
+Atlante in ordine di lettura: Fabbro del Falò, Altare del Patto, Pioggia e Fulmine. Ogni ritaglio è esportato in WebP RGBA da 256 e 128 px.
+
+> One square transparent sprite sheet of THREE ORIGINAL isolated painted UI icons for historical fantasy ERA OF TEETH. Exact invisible 2x2 square grid at x=50% and y=50%, each piece independent and confined within the central 76 percent of its own quadrant, generous clear alpha gutters. Lower right cell FULLY TRANSPARENT. Absolutely no backing discs, words, letters, labels, frame, background, checkerboard, ground or cast shadow. True alpha outside object shapes. Art direction matches existing chipped-flint Hunter, stone-and-amber Shaman and warm bronze Reliquary icons: matte mature old gouache paint and rough oil drybrush, stylized coarse planar chipped facets and discreet brush texture, compressed tonal range, chunky dramatically different silhouettes at 32 to 48 pixels, strong lit edge, subdued earth and metal hues, aged wood and leather, warm amber when applicable. No cartoon/outlined illustration, neon, sheen or photoreal. TOP LEFT — Smith Origin: one iconic squat iron blacksmith hammer crossed in a compact X with a pair of recognizably forked broad-ended iron blacksmith tongs. Hammer head clearly a rectangular hammer and both long tongs arms terminate in two thick jaws, separate silhouettes, no WRENCH or scissors. Warm glow from two tiny contained ember spots where metal meets, slight umber leather wrap, cold hammered iron. TOP RIGHT — Pact Altar event: a broad carved primitive stone altar slab on a short chunky trapezoidal stone pedestal, two simple deep antique chiselled grooves, fountain of symbolic OXIDIZED BLOOD RED fire above the altar, a compact irregular rusty red flame with restrained burnt amber base, never pink or violet, altar with clear flat broad tabletop not a chest, flared bottom. BOTTOM LEFT — Rain and Lightning: one compact dark charcoal layered storm cloud, bold silver-amber jagged bolt emerging downward at center and three SEPARATE thick slate-light-blue stylized rain droplets beneath opposite corners, composition legible at 40px, no gradient background. BOTTOM RIGHT empty transparent.
+
+### origini-eventi-serie-tavola
+
+> Mostra le tre Origini e le tre icone di eventi e meteo in due righe su fondo scuro. Mostra ogni WebP da gioco a 128 e 40 px, con nomi e dimensioni fuori dalle icone.
+
 ## Modelli 3D di terzi · Orda Bestiale (13/12/2026)
 
 Non generati con l'IA: modelli di terzi CC0 e CC BY 4.0. Elenco, ruoli, verifica delle licenze e testo di attribuzione in `assets/models/ORDA-BESTIALE-LICENZE.md`.
@@ -812,3 +839,9 @@ Proposta approvata da Nicholas il 13/12/2026 (`docs/proposte/2026-12-13-hud-reli
 ### hud-reliquia-feudale
 
 > Generate a flat top-down tileable UI background material texture in a mature painterly stylized game art style (visible brushstrokes, bold readable shapes, ~3 tonal values per surface, NOT photorealistic, NO text, NO characters). Material: Medieval Feudal chiseled dark castle stone masonry blocks with mortar joints and subtle carved gothic stonework texture, accented with deep heraldic crimson banner cloth grain and antique dark gold flecks in the stonework crevices. Keep overall value dark stone-charcoal and deep crimson so bright ivory/gold HUD text remains highly legible on top. Square 1:1 composition, flat orthographic texture view, no perspective, no border frame.
+
+## Campione unico Quaternius potenziato · 4 ere + Mago (14/12/2026)
+
+### campione-quaternius-4ere
+
+Prove visive in esecuzione del brief approvato da Nicholas il 13/12/2026 (`docs/proposte/2026-12-13-campione-unico-quaternius.md`) e documentate in `docs/proposte/2026-12-14-prove-campione-quaternius.md`. Non sono generazioni AI: le sei texture UV (`assets/champion/campione-*.webp`) sono rielaborazioni pittoriche su Canvas2D derivate dalle mappe UV CC0 originali di **Quaternius** (`Universal Base Characters` e `Modular Character Outfits: Fantasy` — Peasant e Ranger gratuiti CC0 già in `src/index.html`), con pennellate dry-brush, 4 palette storiche vere (Pietra, Bronzo, Ferro, Feudale) + Mago, volto con cicatrice diagonale dipinta e sottotunica anti-clipping. Le tre tavole di anteprima sono render 3D reali nel motore Three.js del gioco con posa UAL `Idle_Loop`, armature/armi scolpite procedurali, cappuccio riggato `Male_Ranger_Head_Hood` sul Mago e illuminazione diurna e notturna (Falò). Licenza derivata: **CC0 1.0 Universal**.
