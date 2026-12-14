@@ -18,7 +18,6 @@
 |---|---|---|---|---|
 | Bubu | **Allineamento v0.16.3 «La Grotta degli Antenati» (exe + sito, un solo push raggruppato)**: exe payload live esatto 24.320.668 byte sha256 9b66f3cb…066e, icona stemma 7/7, config 0.16.3, updater Payload Snello (zip 129.766.343 byte sha256 ee8ee67f…2af); sito Muse incorporato v0.16.3 hash verificato + devlog Grotta IT/EN/FR/ES, verificato (badge/run/input/0 errori, audit pass) | Zip e sito aggiornati 14/12 · link pubblico NON ripubblicato, attende ok Nicholas · src/update/assets non toccati |
 
-| Claude | **v0.17.1 «Il Santuario Dipinto»** (approvato da Nicholas): pannello Totem della Tribù con la scena dipinta di Codex a tutto schermo, Trofei nelle nicchie, anelli del Totem, plancia Origini/Patti in stile Reliquia | `src/index.html`: overlay Totem (`totemOv`), CSS e `refreshTotemUI` | 14/12 16:45 | release dopo verifica + robot |
 
 ## In attesa / da decidere
 
@@ -53,6 +52,8 @@
 
 
 ## Finito di recente
+
+- **Claude — v0.17.1 «Il Santuario Dipinto» pubblicata 14/12** (live verificato: manifest 0.17.1, sha256 0364d43d…bf2c, 24.776.050 byte = 23,63 MiB). Pannello Totem = scena Codex 007 a tutto schermo con coordinate della sezione 3: badge Anelli con stemma, banner bronzo, targa Zanne con castone; 12 anelli d'ambra dal basso (`screen`), sigilli Patti alla base; 4 Trofei (256 px) nelle nicchie con ombra di contatto, maschera, bagliore del falò, targa incisa, stato «Non domato» a bassorilievo + tooltip; plancia Reliquia con 4 Origini sui materiali HUD delle ere e castoni con icone, 6 sigilli Patto con regola sotto, Indietro e Gioca ▸ forgiato. Verificato: screenshot 1920×1080 e 1366×768 con 0/2/4 Trofei, 0/5/12 anelli, Origini bloccate/attive, Patto attivo, zero scroll e zero testi tagliati; acquisto Origine, scelta Patto, Gioca e Indietro da clic veri; robot classica 12/12 e Ciclo 12/12, 0 errori. MANUAL TEST REQUIRED: prima impressione di Nicholas, Trofei che sembrano davvero incassati, finestre non 16:9.
 
 - **Claude — v0.17.0 «Il Campione e la Tempesta» pubblicata 14/12** (live verificato: manifest 0.17.0, sha256 f68d3025…e71e, 24.572.496 byte = 23,43 MiB). Campione Quaternius 4 ere + Mago con texture Codex (PR #17) e 4 fix; 6 icone Codex; Reliquia caduta + Altare del Patto; meteo per era + opzione Meteo; Horde DNA 2.0 Branco Accerchiante + Corazza di Ferro (solo run classica; il Ciclo mantiene la sua analisi notturna). Fix: voce TOTEM nel menu cliccabile (in v0.16.x il pulsante era coperto). Robot: classica 12/12 e Ciclo 12/12, 0 errori, nessun blocco. `content/*.json` rigenerati. MANUAL TEST REQUIRED: look Campione 4 ere/Mago giorno e notte, cresta, mantello/cappuccio nelle animazioni, leggibilità eventi e Patto, raffiche di vento, pioggia+fulmini, zone di cenere, tenaglia del Branco, placche che si crepano, FPS con meteo a ondata piena.
 
