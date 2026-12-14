@@ -8,8 +8,9 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 
 ## Stato attuale (14 dicembre 2026)
 
-- **v0.14.1 live** («Giocabilità e Camera Solida», Claude 14/12): camera ancorata al Campione (opzione «Anticipo mira camera», spenta di base), scena del tutto ferma con la Slot aperta, arco del fendente col raggio vero dell'arma, micro hitstop, input buffer 120 ms, dash-cancel, anello di mira a terra, movimento con micro-rampa e scivolamento sui muri.
+- **v0.15.0 live** («I Signori dell'Orda e le Forgiature», Claude 14/12): Apex a 3 fasi con attacchi telegrafati a terra, furia a 66%/33%, Forziere Reliquia alla morte; 8 Forgiature (fusioni di carte) con sezione nel Codex. Peso 23,06 MiB (tetto 26 MiB, vedi `docs/proposte/2026-12-14-budget-peso-payload.md`).
 - **Tappe recenti** (tutte del 13–14/12, dettagli in `IN-CORSO.md` → "Finito di recente"):
+  - v0.14.1 «Giocabilità e Camera Solida»: camera ancorata, Slot che congela la scena, fendente visibile, hitstop, input buffer, dash-cancel, anello di mira.
   - v0.14.0 «L'HUD Reliquia»: HUD in materiali veri per ogni era; avviso predatorio dell'Apex; FPS nelle Opzioni.
   - v0.13.x: carte Reliquia (cornici di Codex) e **100/100 carte illustrate**.
   - v0.13.0 «L'Orda Bestiale»: solo bestie vere animate in 3D (CC0/CC BY, licenze in `assets/models/ORDA-BESTIALE-LICENZE.md`).
@@ -58,7 +59,7 @@ Benvenuto. Questa repo è il progetto di **Nicholas** (GitHub: akaoni97), svilup
 ### Regole per tutti (Bubu, Claude e Codex)
 
 1. **Release.** *(Aggiornata il 12/12/2026 su decisione di Nicholas: «Pubblica tutto tu, assolutamente, anche le cose grosse».)* **Claude pubblica in autonomia**, anche le modifiche grandi, senza aspettare il via libera; poi avvisa Nicholas con cosa è uscito e cosa va provato sul suo PC. Prima di pubblicare Claude: (a) controlla `IN-CORSO.md` e che nessun altro stia preparando una release, (b) fa il test automatico di avvio e delle parti toccate, senza errori, (c) aggiorna versione e note. Dopo: verifica live (manifest + hash del payload scaricato da GitHub). Se qualcosa si rompe, Claude ripubblica subito la versione precedente. **Bubu** pubblica ancora solo dopo il "pubblica" di Nicholas, oppure chiede a Claude di pubblicare. I lavori di design ancora da decidere (proposte in `docs/proposte/` in stato PROPOSTA) non si pubblicano finché Nicholas non sceglie.
-2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.14.1 pubblicata il 14/12/2026.)*
+2. **Un solo sorgente: `src/index.html`.** Il gioco si modifica solo lì (mai `update/payload/` a mano, mai copie locali). Le release si pubblicano da lì: `node tools/publish-update.mjs --version X.Y.Z --notes "..." --html src/index.html --owner akaoni97`. *(`src/index.html` = v0.15.0 pubblicata il 14/12/2026.)*
 3. **Leggi `IN-CORSO.md` prima di ogni lavoro.** Prima di iniziare aggiungi la tua riga (chi, cosa, area/file) e fai push; quando finisci spostala in "Finito di recente". Se qualcuno sta già lavorando sulla stessa area, non lavorarci in parallelo: scegli altro, oppure offri aiuto nella sua riga e avvisa Nicholas.
 4. **Prima di lavorare `git pull`, dopo commit e push.** Prima di pubblicare, controlla che `main` sia aggiornato e che nessun altro stia preparando una release.
 5. **Commit riconoscibili:** i commit di Claude sono firmati "Claude".
